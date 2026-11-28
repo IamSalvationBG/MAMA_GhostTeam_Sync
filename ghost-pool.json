@@ -1,10 +1,61 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1795801107606,
-  "lastSyncDate": "2026-11-27",
-  "totalReadsPerformed": 8188,
+  "lastSyncTimestamp": 1795882963189,
+  "lastSyncDate": "2026-11-28",
+  "totalReadsPerformed": 8321,
   "rounds": {
     "1": [
+      {
+        "slots": [
+          {
+            "attack": 20,
+            "health": 30,
+            "copies": 1,
+            "maxHealth": 30,
+            "templateId": "snack_vendor",
+            "level": 1
+          },
+          {
+            "templateId": "turret_program",
+            "maxHealth": 25,
+            "attack": 20,
+            "health": 25,
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "maxHealth": 35,
+            "health": 35,
+            "attack": 25,
+            "copies": 1,
+            "level": 1,
+            "templateId": "loot_tick"
+          },
+          {
+            "copies": 1,
+            "level": 1,
+            "templateId": "overclocker",
+            "attack": 40,
+            "health": 45,
+            "maxHealth": 45
+          },
+          {
+            "level": 1,
+            "maxHealth": 35,
+            "copies": 1,
+            "templateId": "goldfish",
+            "health": 35,
+            "attack": 20
+          }
+        ],
+        "id": "team_r1_1795871274663_tblu0f",
+        "randomSeed": 0.98659297267896,
+        "round": 1,
+        "timestamp": 1795871274663,
+        "totalAtk": 125,
+        "name": "Berserk Penguin",
+        "totalHp": 170
+      },
       {
         "round": 1,
         "id": "team_r1_1795605041749_5n96r5",
@@ -4899,47 +4950,72 @@
         "randomSeed": 0.8209561145082737,
         "teamFoilId": "foil_prismatic",
         "id": "team_r1_1791976765958_hqpfsc"
-      },
-      {
-        "wins": 1,
-        "battlesCount": 1,
-        "name": "Toxic Muffin",
-        "timestamp": 1790349989750,
-        "round": 1,
-        "lastBattleTime": 1790902858761,
-        "losses": 0,
-        "id": "team_r1_1790349989750_t5y24n",
-        "slots": [
-          null,
-          null,
-          {
-            "maxHealth": 35,
-            "attack": 25,
-            "health": 35,
-            "copies": 2,
-            "level": 1,
-            "templateId": "vanguard_feeder"
-          },
-          {
-            "attack": 15,
-            "level": 1,
-            "maxHealth": 35,
-            "templateId": "glitch_rat",
-            "copies": 1,
-            "health": 35
-          },
-          {
-            "attack": 25,
-            "maxHealth": 25,
-            "level": 1,
-            "templateId": "relay_proxy",
-            "health": 25,
-            "copies": 1
-          }
-        ]
       }
     ],
     "2": [
+      {
+        "totalAtk": 165,
+        "timestamp": 1795871476362,
+        "id": "team_r2_1795871476362_2zvrtm",
+        "slots": [
+          {
+            "copies": 1,
+            "templateId": "snack_vendor",
+            "attack": 25,
+            "level": 1,
+            "maxHealth": 35,
+            "health": 35
+          },
+          {
+            "maxHealth": 35,
+            "mods": [
+              {
+                "name": "Trojan Load",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load"
+              }
+            ],
+            "templateId": "turret_program",
+            "health": 35,
+            "level": 1,
+            "perks": [
+              "trojan_load"
+            ],
+            "attack": 30,
+            "copies": 2
+          },
+          {
+            "attack": 25,
+            "health": 25,
+            "copies": 1,
+            "maxHealth": 25,
+            "templateId": "crypto_staker",
+            "level": 1
+          },
+          {
+            "maxHealth": 65,
+            "templateId": "overclocker",
+            "health": 65,
+            "attack": 60,
+            "level": 1,
+            "copies": 2
+          },
+          {
+            "templateId": "goldfish",
+            "level": 1,
+            "maxHealth": 40,
+            "copies": 1,
+            "health": 40,
+            "attack": 25
+          }
+        ],
+        "round": 2,
+        "totalHp": 200,
+        "randomSeed": 0.5964711557881894,
+        "name": "Berserk Penguin"
+      },
       {
         "round": 2,
         "timestamp": 1795605171691,
@@ -10370,60 +10446,72 @@
         "name": "Frenetic Spatula",
         "totalAtk": 155,
         "id": "team_r2_1791917704164_1xtzdg"
-      },
-      {
-        "id": "team_r2_1791920492011_ehauyc",
-        "timestamp": 1791920492011,
-        "slots": [
-          {
-            "health": 45,
-            "copies": 1,
-            "maxHealth": 45,
-            "attack": 35,
-            "level": 1,
-            "templateId": "shield_proxy"
-          },
-          {
-            "health": 35,
-            "templateId": "weapon_proxy",
-            "copies": 1,
-            "level": 1,
-            "attack": 45,
-            "maxHealth": 35
-          },
-          {
-            "copies": 1,
-            "level": 1,
-            "templateId": "trojan_distributor",
-            "health": 45,
-            "maxHealth": 45,
-            "attack": 30
-          },
-          {
-            "attack": 35,
-            "maxHealth": 35,
-            "templateId": "relay_proxy",
-            "health": 35,
-            "level": 1,
-            "copies": 1
-          },
-          {
-            "health": 35,
-            "templateId": "glitch_rat",
-            "maxHealth": 35,
-            "copies": 1,
-            "attack": 25,
-            "level": 1
-          }
-        ],
-        "totalHp": 195,
-        "randomSeed": 0.24682044368960332,
-        "name": "Crunchy Telescope",
-        "round": 2,
-        "totalAtk": 170
       }
     ],
     "3": [
+      {
+        "timestamp": 1795871567745,
+        "id": "team_r3_1795871567745_x0u2je",
+        "totalAtk": 180,
+        "name": "Berserk Penguin",
+        "round": 3,
+        "totalHp": 215,
+        "randomSeed": 0.27247592686141486,
+        "slots": [
+          {
+            "attack": 25,
+            "maxHealth": 35,
+            "health": 35,
+            "copies": 1,
+            "level": 1,
+            "templateId": "snack_vendor"
+          },
+          {
+            "perks": [
+              "trojan_load"
+            ],
+            "level": 1,
+            "templateId": "turret_program",
+            "copies": 2,
+            "attack": 30,
+            "mods": [
+              {
+                "name": "Trojan Load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "bonusHealth": 0,
+                "id": "trojan_load",
+                "bonusAttack": 0
+              }
+            ],
+            "health": 35,
+            "maxHealth": 35
+          },
+          {
+            "level": 1,
+            "maxHealth": 25,
+            "copies": 1,
+            "health": 25,
+            "templateId": "crypto_staker",
+            "attack": 25
+          },
+          {
+            "maxHealth": 80,
+            "templateId": "overclocker",
+            "attack": 75,
+            "health": 80,
+            "level": 1,
+            "copies": 2
+          },
+          {
+            "copies": 1,
+            "templateId": "goldfish",
+            "attack": 25,
+            "health": 40,
+            "level": 1,
+            "maxHealth": 40
+          }
+        ]
+      },
       {
         "randomSeed": 0.2011633793960922,
         "slots": [
@@ -15947,60 +16035,60 @@
         "totalHp": 195,
         "round": 3,
         "randomSeed": 0.0011513803006505396
-      },
-      {
-        "randomSeed": 0.014741915917877102,
-        "totalHp": 225,
-        "name": "Clumsy Watermelon",
-        "round": 3,
-        "totalAtk": 185,
-        "slots": [
-          {
-            "maxHealth": 40,
-            "copies": 2,
-            "level": 1,
-            "attack": 30,
-            "health": 40,
-            "templateId": "shield_proxy"
-          },
-          {
-            "copies": 1,
-            "maxHealth": 45,
-            "templateId": "overclocker",
-            "level": 1,
-            "attack": 35,
-            "health": 45
-          },
-          {
-            "maxHealth": 50,
-            "attack": 40,
-            "health": 50,
-            "copies": 2,
-            "templateId": "byte_donor",
-            "level": 1
-          },
-          {
-            "templateId": "wasp",
-            "health": 35,
-            "attack": 35,
-            "level": 1,
-            "maxHealth": 35,
-            "copies": 2
-          },
-          {
-            "level": 1,
-            "maxHealth": 55,
-            "copies": 2,
-            "health": 55,
-            "attack": 45,
-            "templateId": "crypto_staker"
-          }
-        ],
-        "id": "team_r3_1791820923643_qj5bps",
-        "timestamp": 1791820923643
       }
     ],
     "4": [
+      {
+        "name": "Berserk Penguin",
+        "totalAtk": 255,
+        "totalHp": 275,
+        "round": 4,
+        "slots": [
+          {
+            "copies": 1,
+            "level": 1,
+            "health": 25,
+            "attack": 25,
+            "templateId": "router_rooster",
+            "maxHealth": 25
+          },
+          {
+            "attack": 25,
+            "health": 25,
+            "copies": 1,
+            "maxHealth": 25,
+            "templateId": "crypto_staker",
+            "level": 1
+          },
+          {
+            "templateId": "overclocker",
+            "level": 1,
+            "copies": 2,
+            "maxHealth": 85,
+            "health": 85,
+            "attack": 80
+          },
+          {
+            "level": 2,
+            "templateId": "trex",
+            "copies": 3,
+            "health": 100,
+            "attack": 100,
+            "maxHealth": 100
+          },
+          {
+            "templateId": "goldfish",
+            "level": 1,
+            "copies": 1,
+            "health": 40,
+            "maxHealth": 40,
+            "attack": 25
+          }
+        ],
+        "id": "team_r4_1795871723394_8cgq0u",
+        "timestamp": 1795871723394,
+        "randomSeed": 0.78000981264778
+      },
       {
         "name": "Glitchy Pineapple",
         "id": "team_r4_1795605479012_b2d1lf",
@@ -21583,6 +21671,57 @@
     ],
     "5": [
       {
+        "timestamp": 1795871830845,
+        "totalAtk": 295,
+        "randomSeed": 0.043149148405350446,
+        "name": "Berserk Penguin",
+        "slots": [
+          {
+            "templateId": "router_rooster",
+            "level": 1,
+            "copies": 1,
+            "attack": 25,
+            "maxHealth": 25,
+            "health": 25
+          },
+          {
+            "copies": 1,
+            "attack": 25,
+            "level": 1,
+            "health": 25,
+            "maxHealth": 25,
+            "templateId": "crypto_staker"
+          },
+          {
+            "maxHealth": 85,
+            "level": 1,
+            "copies": 2,
+            "attack": 80,
+            "templateId": "overclocker",
+            "health": 85
+          },
+          {
+            "templateId": "trex",
+            "maxHealth": 110,
+            "attack": 140,
+            "health": 110,
+            "level": 2,
+            "copies": 3
+          },
+          {
+            "health": 40,
+            "templateId": "goldfish",
+            "attack": 25,
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 40
+          }
+        ],
+        "id": "team_r5_1795871830845_hl324o",
+        "totalHp": 285,
+        "round": 5
+      },
+      {
         "randomSeed": 0.01023065633216802,
         "name": "Glitchy Pineapple",
         "round": 5,
@@ -27046,6 +27185,69 @@
       }
     ],
     "6": [
+      {
+        "slots": [
+          {
+            "copies": 1,
+            "maxHealth": 25,
+            "attack": 25,
+            "templateId": "router_rooster",
+            "level": 1,
+            "health": 25
+          },
+          {
+            "maxHealth": 25,
+            "copies": 1,
+            "attack": 25,
+            "level": 1,
+            "health": 25,
+            "templateId": "crypto_staker"
+          },
+          {
+            "level": 1,
+            "templateId": "overclocker",
+            "copies": 2,
+            "attack": 80,
+            "maxHealth": 85,
+            "health": 85
+          },
+          {
+            "mods": [
+              {
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "bonusHealth": 0,
+                "id": "temp_buffer",
+                "bonusAttack": 0,
+                "name": "Temp Buffer"
+              }
+            ],
+            "health": 120,
+            "maxHealth": 120,
+            "attack": 150,
+            "copies": 3,
+            "perks": [
+              "temp_buffer"
+            ],
+            "templateId": "trex",
+            "level": 2
+          },
+          {
+            "attack": 25,
+            "health": 40,
+            "copies": 1,
+            "maxHealth": 40,
+            "templateId": "goldfish",
+            "level": 1
+          }
+        ],
+        "round": 6,
+        "randomSeed": 0.23751783654180048,
+        "name": "Berserk Penguin",
+        "totalHp": 295,
+        "totalAtk": 305,
+        "timestamp": 1795871934949,
+        "id": "team_r6_1795871934949_7rq3l2"
+      },
       {
         "id": "team_r6_1795605861081_1dmanp",
         "slots": [
@@ -32920,6 +33122,82 @@
       }
     ],
     "7": [
+      {
+        "id": "team_r7_1795872098332_xln5jp",
+        "name": "Berserk Penguin",
+        "totalAtk": 320,
+        "round": 7,
+        "totalHp": 310,
+        "timestamp": 1795872098332,
+        "slots": [
+          {
+            "attack": 25,
+            "health": 25,
+            "copies": 1,
+            "maxHealth": 25,
+            "templateId": "router_rooster",
+            "level": 1
+          },
+          {
+            "templateId": "crypto_staker",
+            "maxHealth": 25,
+            "copies": 1,
+            "level": 1,
+            "health": 25,
+            "attack": 25
+          },
+          {
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker"
+              }
+            ],
+            "health": 90,
+            "copies": 3,
+            "level": 2,
+            "attack": 85,
+            "templateId": "overclocker",
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 90
+          },
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "name": "Cascade Trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 130,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "copies": 3,
+            "health": 130,
+            "templateId": "trex",
+            "attack": 160
+          },
+          {
+            "maxHealth": 40,
+            "attack": 25,
+            "health": 40,
+            "level": 1,
+            "templateId": "goldfish",
+            "copies": 1
+          }
+        ],
+        "randomSeed": 0.22469754039869405
+      },
       {
         "slots": [
           {
@@ -39089,64 +39367,85 @@
             "copies": 1
           }
         ]
-      },
-      {
-        "lastBattleTime": 1791919050867,
-        "timestamp": 1791887238840,
-        "name": "Haunted Waffle",
-        "losses": 1,
-        "totalHp": 225,
-        "wins": 0,
-        "id": "team_r7_1791887238840_y49b3q",
-        "totalAtk": 190,
-        "randomSeed": 0.06674374184552367,
-        "round": 7,
-        "battlesCount": 1,
-        "slots": [
-          {
-            "health": 20,
-            "level": 1,
-            "maxHealth": 20,
-            "templateId": "turret_program",
-            "copies": 2,
-            "attack": 40
-          },
-          {
-            "health": 85,
-            "level": 1,
-            "templateId": "hard_freeze",
-            "maxHealth": 85,
-            "attack": 65,
-            "copies": 2
-          },
-          {
-            "copies": 3,
-            "attack": 30,
-            "maxHealth": 40,
-            "templateId": "vanguard_feeder",
-            "level": 2,
-            "health": 40
-          },
-          {
-            "copies": 3,
-            "attack": 25,
-            "maxHealth": 40,
-            "templateId": "berserk_node",
-            "level": 2,
-            "health": 40
-          },
-          {
-            "health": 40,
-            "level": 2,
-            "maxHealth": 40,
-            "templateId": "goldfish",
-            "attack": 30,
-            "copies": 3
-          }
-        ]
       }
     ],
     "8": [
+      {
+        "totalHp": 485,
+        "id": "team_r8_1795872232962_p9veys",
+        "slots": [
+          {
+            "templateId": "router_rooster",
+            "level": 1,
+            "copies": 1,
+            "maxHealth": 25,
+            "health": 25,
+            "attack": 25
+          },
+          {
+            "level": 1,
+            "maxHealth": 90,
+            "copies": 1,
+            "health": 90,
+            "templateId": "mitm_proxy",
+            "attack": 90
+          },
+          {
+            "attack": 95,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 100,
+            "templateId": "overclocker",
+            "copies": 3,
+            "level": 2,
+            "health": 100,
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "id": "pop_up_blocker",
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ],
+            "shieldValue": 200
+          },
+          {
+            "mods": [
+              {
+                "name": "Cascade Trigger",
+                "bonusHealth": 0,
+                "id": "cascade_trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "bonusAttack": 0
+              }
+            ],
+            "level": 2,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "templateId": "trex",
+            "copies": 3,
+            "maxHealth": 140,
+            "health": 140,
+            "attack": 170
+          },
+          {
+            "maxHealth": 130,
+            "attack": 100,
+            "health": 130,
+            "copies": 1,
+            "level": 1,
+            "templateId": "holo_triceratops"
+          }
+        ],
+        "totalAtk": 480,
+        "round": 8,
+        "timestamp": 1795872232962,
+        "name": "Berserk Penguin",
+        "randomSeed": 0.8664888696821008
+      },
       {
         "round": 8,
         "id": "team_r8_1795606298104_iv9zf8",
@@ -45234,6 +45533,95 @@
     ],
     "9": [
       {
+        "timestamp": 1795872317590,
+        "round": 9,
+        "randomSeed": 0.4313879896239555,
+        "slots": [
+          {
+            "maxHealth": 25,
+            "attack": 25,
+            "health": 25,
+            "copies": 1,
+            "templateId": "router_rooster",
+            "level": 1
+          },
+          {
+            "level": 1,
+            "maxHealth": 90,
+            "copies": 1,
+            "health": 90,
+            "templateId": "mitm_proxy",
+            "attack": 90
+          },
+          {
+            "templateId": "overclocker",
+            "perks": [
+              "shield"
+            ],
+            "attack": 105,
+            "maxHealth": 110,
+            "copies": 3,
+            "level": 2,
+            "shieldValue": 200,
+            "health": 110,
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker",
+                "bonusHealth": 0
+              }
+            ]
+          },
+          {
+            "copies": 3,
+            "attack": 180,
+            "level": 2,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "health": 150,
+            "templateId": "trex",
+            "maxHealth": 150,
+            "mods": [
+              {
+                "name": "Cascade Trigger",
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "bonusHealth": 0,
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice."
+              }
+            ]
+          },
+          {
+            "maxHealth": 130,
+            "attack": 100,
+            "level": 1,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusAttack": 0
+              }
+            ],
+            "shieldValue": 200,
+            "health": 130,
+            "copies": 1,
+            "perks": [
+              "shield"
+            ],
+            "templateId": "holo_triceratops"
+          }
+        ],
+        "name": "Berserk Penguin",
+        "totalAtk": 500,
+        "id": "team_r9_1795872317590_52qt8b",
+        "totalHp": 505
+      },
+      {
         "round": 9,
         "timestamp": 1795606594062,
         "id": "team_r9_1795606594062_tdtrpa",
@@ -51019,6 +51407,95 @@
       }
     ],
     "10": [
+      {
+        "name": "Berserk Penguin",
+        "totalAtk": 560,
+        "totalHp": 565,
+        "round": 10,
+        "randomSeed": 0.33667961685522807,
+        "slots": [
+          {
+            "maxHealth": 25,
+            "health": 25,
+            "attack": 25,
+            "level": 1,
+            "templateId": "router_rooster",
+            "copies": 1
+          },
+          {
+            "templateId": "mitm_proxy",
+            "maxHealth": 90,
+            "attack": 90,
+            "health": 90,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "copies": 3,
+            "perks": [
+              "shield"
+            ],
+            "health": 140,
+            "shieldValue": 200,
+            "templateId": "overclocker",
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker",
+                "bonusAttack": 0
+              }
+            ],
+            "level": 2,
+            "attack": 135,
+            "maxHealth": 140
+          },
+          {
+            "copies": 3,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "templateId": "trex",
+            "attack": 210,
+            "health": 180,
+            "maxHealth": 180,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "name": "Cascade Trigger",
+                "bonusHealth": 0,
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice."
+              }
+            ]
+          },
+          {
+            "health": 130,
+            "copies": 1,
+            "templateId": "holo_triceratops",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker",
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "attack": 100,
+            "maxHealth": 130,
+            "shieldValue": 200,
+            "level": 1
+          }
+        ],
+        "id": "team_r10_1795872422595_6osrdz",
+        "timestamp": 1795872422595
+      },
       {
         "timestamp": 1795606943263,
         "slots": [
@@ -57158,6 +57635,107 @@
       }
     ],
     "11": [
+      {
+        "totalHp": 640,
+        "id": "team_r11_1795872517737_219wh6",
+        "slots": [
+          {
+            "maxHealth": 80,
+            "level": 1,
+            "templateId": "ddos_daemon",
+            "copies": 1,
+            "attack": 60,
+            "health": 80
+          },
+          {
+            "maxHealth": 90,
+            "attack": 90,
+            "health": 90,
+            "level": 1,
+            "perks": [
+              "frontload"
+            ],
+            "templateId": "mitm_proxy",
+            "copies": 1,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "frontload",
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0
+              }
+            ]
+          },
+          {
+            "health": 150,
+            "copies": 3,
+            "maxHealth": 150,
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "attack": 145,
+            "templateId": "overclocker",
+            "shieldValue": 200,
+            "level": 2
+          },
+          {
+            "templateId": "trex",
+            "attack": 220,
+            "health": 190,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "id": "cascade_trigger",
+                "bonusHealth": 0,
+                "name": "Cascade Trigger"
+              }
+            ],
+            "maxHealth": 190,
+            "copies": 3,
+            "level": 2,
+            "perks": [
+              "cascade_trigger"
+            ]
+          },
+          {
+            "level": 1,
+            "templateId": "holo_triceratops",
+            "attack": 100,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusAttack": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 130,
+            "copies": 1,
+            "health": 130
+          }
+        ],
+        "name": "Berserk Penguin",
+        "timestamp": 1795872517737,
+        "randomSeed": 0.941536776429033,
+        "totalAtk": 615,
+        "round": 11
+      },
       {
         "id": "team_r11_1795607542169_elnvex",
         "round": 11,
@@ -63619,6 +64197,107 @@
       }
     ],
     "12": [
+      {
+        "randomSeed": 0.0635218034547187,
+        "id": "team_r12_1795872664101_js0w2c",
+        "timestamp": 1795872664101,
+        "totalAtk": 625,
+        "slots": [
+          {
+            "attack": 70,
+            "health": 90,
+            "copies": 3,
+            "maxHealth": 90,
+            "templateId": "ddos_daemon",
+            "level": 2
+          },
+          {
+            "mods": [
+              {
+                "id": "frontload",
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "frontload"
+            ],
+            "level": 1,
+            "copies": 1,
+            "maxHealth": 90,
+            "templateId": "mitm_proxy",
+            "health": 90,
+            "attack": 90
+          },
+          {
+            "attack": 145,
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "templateId": "overclocker",
+            "health": 150,
+            "copies": 3,
+            "level": 2,
+            "shieldValue": 200,
+            "maxHealth": 150
+          },
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "bonusHealth": 0,
+                "name": "Cascade Trigger",
+                "id": "cascade_trigger"
+              }
+            ],
+            "maxHealth": 190,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "copies": 3,
+            "health": 190,
+            "templateId": "trex",
+            "attack": 220
+          },
+          {
+            "health": 130,
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "templateId": "holo_triceratops",
+            "copies": 1,
+            "perks": [
+              "shield"
+            ],
+            "shieldValue": 200,
+            "attack": 100,
+            "level": 1,
+            "maxHealth": 130
+          }
+        ],
+        "name": "Berserk Penguin",
+        "totalHp": 650,
+        "round": 12
+      },
       {
         "totalHp": 595,
         "name": "Glitchy Pineapple",
@@ -70480,9 +71159,532 @@
         "randomSeed": 0.9978397034687235,
         "wins": 1,
         "timestamp": 1791770828020
+      },
+      {
+        "randomSeed": 0.024021070205820783,
+        "totalAtk": 945,
+        "name": "Bionic Avocado",
+        "id": "team_r12_1791920194534_whwuoa",
+        "timestamp": 1791920194534,
+        "totalHp": 705,
+        "round": 12,
+        "slots": [
+          {
+            "attack": 160,
+            "health": 85,
+            "copies": 1,
+            "templateId": "action_jackson",
+            "maxHealth": 85,
+            "level": 1
+          },
+          {
+            "level": 2,
+            "maxHealth": 145,
+            "copies": 3,
+            "health": 145,
+            "attack": 120,
+            "templateId": "tank"
+          },
+          {
+            "attack": 365,
+            "health": 275,
+            "copies": 2,
+            "templateId": "scrap_goat",
+            "level": 1,
+            "maxHealth": 275
+          },
+          {
+            "copies": 9,
+            "level": 4,
+            "templateId": "defrag_otter",
+            "health": 145,
+            "attack": 100,
+            "maxHealth": 145
+          },
+          {
+            "level": 2,
+            "copies": 5,
+            "health": 55,
+            "attack": 200,
+            "templateId": "buffer_bug",
+            "maxHealth": 55
+          }
+        ]
+      },
+      {
+        "totalHp": 445,
+        "timestamp": 1791918342677,
+        "id": "team_r12_1791918342677_226yv9",
+        "slots": [
+          {
+            "maxHealth": 65,
+            "perks": [
+              "blockchain"
+            ],
+            "level": 1,
+            "copies": 1,
+            "mods": [
+              {
+                "name": "Blockchain",
+                "bonusAttack": 0,
+                "id": "blockchain",
+                "bonusHealth": 0,
+                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits."
+              }
+            ],
+            "attack": 65,
+            "health": 65,
+            "templateId": "defrag_otter"
+          },
+          {
+            "attack": 70,
+            "health": 40,
+            "maxHealth": 40,
+            "copies": 2,
+            "templateId": "bandwidth_spider",
+            "level": 1
+          },
+          {
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "bonusHealth": 0,
+                "name": "Trojan Load",
+                "bonusAttack": 0,
+                "id": "trojan_load"
+              }
+            ],
+            "level": 1,
+            "perks": [
+              "trojan_load"
+            ],
+            "maxHealth": 35,
+            "templateId": "glitch_rat",
+            "copies": 1,
+            "health": 35,
+            "attack": 65
+          },
+          {
+            "attack": 55,
+            "health": 55,
+            "copies": 1,
+            "maxHealth": 55,
+            "templateId": "glitch_rat",
+            "level": 1,
+            "perks": [
+              "trojan_load"
+            ],
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "Trojan Load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load",
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "health": 250,
+            "attack": 300,
+            "templateId": "trex",
+            "copies": 9,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload"
+              },
+              {
+                "id": "frontload",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload"
+              },
+              {
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "id": "frontload",
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              },
+              {
+                "name": "Frontload",
+                "bonusAttack": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusHealth": 0
+              },
+              {
+                "name": "Frontload",
+                "bonusAttack": 0,
+                "id": "frontload",
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              },
+              {
+                "bonusHealth": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusAttack": 0
+              },
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              },
+              {
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusAttack": 0
+              },
+              {
+                "bonusAttack": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusHealth": 0
+              },
+              {
+                "id": "frontload",
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0
+              },
+              {
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusAttack": 0
+              },
+              {
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "id": "frontload"
+              },
+              {
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "id": "frontload",
+                "bonusAttack": 0
+              },
+              {
+                "bonusHealth": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusAttack": 0
+              },
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              },
+              {
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Frontload"
+              },
+              {
+                "bonusAttack": 0,
+                "id": "frontload",
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0
+              },
+              {
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "frontload"
+              },
+              {
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "id": "frontload"
+              },
+              {
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "bonusHealth": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              },
+              {
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusHealth": 0
+              },
+              {
+                "id": "frontload",
+                "bonusAttack": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusHealth": 0
+              },
+              {
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "name": "Frontload",
+                "bonusAttack": 0
+              },
+              {
+                "bonusHealth": 0,
+                "id": "frontload",
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusAttack": 0
+              },
+              {
+                "id": "frontload",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              },
+              {
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusHealth": 0
+              },
+              {
+                "id": "frontload",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload"
+              },
+              {
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "id": "frontload",
+                "bonusAttack": 0,
+                "name": "Frontload"
+              },
+              {
+                "bonusHealth": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusAttack": 0,
+                "name": "Frontload"
+              },
+              {
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "bonusAttack": 0
+              },
+              {
+                "bonusHealth": 0,
+                "id": "frontload",
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusAttack": 0
+              },
+              {
+                "bonusAttack": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "frontload"
+            ],
+            "level": 4,
+            "maxHealth": 250
+          }
+        ],
+        "randomSeed": 0.029501770460120702,
+        "round": 12,
+        "totalAtk": 555,
+        "name": "Frenetic Spatula"
+      },
+      {
+        "totalHp": 1100,
+        "timestamp": 1791921053205,
+        "losses": 0,
+        "lastBattleTime": 1791974574376,
+        "wins": 2,
+        "totalAtk": 1170,
+        "id": "team_r12_1791921053205_cbkwjp",
+        "slots": [
+          {
+            "health": 80,
+            "attack": 190,
+            "copies": 9,
+            "maxHealth": 80,
+            "level": 4,
+            "templateId": "buffer_bug"
+          },
+          {
+            "templateId": "defrag_otter",
+            "level": 4,
+            "maxHealth": 245,
+            "copies": 9,
+            "attack": 85,
+            "health": 245
+          },
+          {
+            "maxHealth": 280,
+            "health": 280,
+            "level": 1,
+            "attack": 260,
+            "templateId": "berserk_node",
+            "copies": 1
+          },
+          {
+            "health": 145,
+            "templateId": "relay_proxy",
+            "attack": 190,
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 145
+          },
+          {
+            "attack": 445,
+            "maxHealth": 350,
+            "health": 350,
+            "copies": 5,
+            "level": 2,
+            "templateId": "scrap_goat"
+          }
+        ],
+        "randomSeed": 0.04035580635388991,
+        "round": 12,
+        "battlesCount": 2,
+        "name": "Crunchy Telescope"
       }
     ],
     "13": [
+      {
+        "totalHp": 695,
+        "timestamp": 1795872732810,
+        "totalAtk": 670,
+        "slots": [
+          {
+            "copies": 3,
+            "attack": 90,
+            "health": 110,
+            "level": 2,
+            "maxHealth": 110,
+            "templateId": "ddos_daemon"
+          },
+          {
+            "copies": 2,
+            "maxHealth": 95,
+            "perks": [
+              "frontload"
+            ],
+            "level": 1,
+            "attack": 95,
+            "templateId": "mitm_proxy",
+            "health": 95,
+            "mods": [
+              {
+                "name": "Frontload",
+                "bonusAttack": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0
+              }
+            ]
+          },
+          {
+            "copies": 3,
+            "perks": [
+              "shield"
+            ],
+            "health": 150,
+            "shieldValue": 200,
+            "attack": 145,
+            "level": 2,
+            "maxHealth": 150,
+            "templateId": "overclocker",
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "bonusHealth": 0,
+                "name": "Cascade Trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice."
+              }
+            ],
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "copies": 3,
+            "health": 210,
+            "attack": 240,
+            "templateId": "trex",
+            "maxHealth": 210
+          },
+          {
+            "copies": 1,
+            "health": 130,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 130,
+            "shieldValue": 200,
+            "templateId": "holo_triceratops",
+            "attack": 100,
+            "level": 1,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker",
+                "bonusAttack": 0
+              }
+            ]
+          }
+        ],
+        "id": "team_r13_1795872732810_omvswm",
+        "randomSeed": 0.5132236251660721,
+        "round": 13,
+        "name": "Berserk Penguin"
+      },
       {
         "randomSeed": 0.37783951844599295,
         "round": 13,
@@ -76933,6 +78135,119 @@
       }
     ],
     "14": [
+      {
+        "totalAtk": 670,
+        "randomSeed": 0.4707367474813794,
+        "id": "team_r14_1795872817972_kqnxgw",
+        "timestamp": 1795872817972,
+        "slots": [
+          {
+            "templateId": "ddos_daemon",
+            "mods": [
+              {
+                "name": "SNAP",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "snap",
+                "description": "Held Perk: On Attack, discharges 50 direct bonus damage to the second enemy unit (index 1)."
+              }
+            ],
+            "health": 110,
+            "perks": [
+              "snap"
+            ],
+            "level": 2,
+            "attack": 90,
+            "maxHealth": 110,
+            "copies": 3
+          },
+          {
+            "maxHealth": 95,
+            "attack": 95,
+            "health": 95,
+            "templateId": "mitm_proxy",
+            "copies": 2,
+            "perks": [
+              "frontload"
+            ],
+            "level": 1,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "perks": [
+              "shield"
+            ],
+            "copies": 3,
+            "maxHealth": 150,
+            "health": 150,
+            "shieldValue": 200,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "pop_up_blocker",
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ],
+            "level": 2,
+            "templateId": "overclocker",
+            "attack": 145
+          },
+          {
+            "health": 210,
+            "attack": 240,
+            "templateId": "trex",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "id": "cascade_trigger",
+                "name": "Cascade Trigger",
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 3,
+            "maxHealth": 210,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2
+          },
+          {
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker"
+              }
+            ],
+            "maxHealth": 130,
+            "shieldValue": 200,
+            "level": 1,
+            "attack": 100,
+            "health": 130,
+            "perks": [
+              "shield"
+            ],
+            "templateId": "holo_triceratops",
+            "copies": 1
+          }
+        ],
+        "round": 14,
+        "totalHp": 695,
+        "name": "Berserk Penguin"
+      },
       {
         "name": "Glitchy Pineapple",
         "slots": [
@@ -83935,6 +85250,119 @@
     ],
     "15": [
       {
+        "name": "Berserk Penguin",
+        "totalHp": 735,
+        "id": "team_r15_1795872988915_je8u8f",
+        "totalAtk": 710,
+        "slots": [
+          {
+            "health": 110,
+            "attack": 90,
+            "maxHealth": 110,
+            "mods": [
+              {
+                "name": "Temp Buffer",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase."
+              }
+            ],
+            "copies": 3,
+            "level": 2,
+            "perks": [
+              "temp_buffer"
+            ],
+            "templateId": "ddos_daemon"
+          },
+          {
+            "maxHealth": 95,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusHealth": 0
+              }
+            ],
+            "attack": 95,
+            "health": 95,
+            "templateId": "mitm_proxy",
+            "copies": 2,
+            "level": 1,
+            "perks": [
+              "frontload"
+            ]
+          },
+          {
+            "level": 2,
+            "shieldValue": 200,
+            "copies": 3,
+            "health": 150,
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 150,
+            "perks": [
+              "shield"
+            ],
+            "attack": 145,
+            "templateId": "overclocker"
+          },
+          {
+            "mods": [
+              {
+                "id": "cascade_trigger",
+                "name": "Cascade Trigger",
+                "bonusHealth": 0,
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "trex",
+            "health": 230,
+            "attack": 260,
+            "level": 2,
+            "maxHealth": 230,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "copies": 3
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "health": 150,
+            "shieldValue": 200,
+            "templateId": "holo_triceratops",
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 150,
+            "attack": 120
+          }
+        ],
+        "round": 15,
+        "timestamp": 1795872988915,
+        "randomSeed": 0.361109768970611
+      },
+      {
         "slots": [
           {
             "attack": 50,
@@ -89371,6 +90799,119 @@
     ],
     "16": [
       {
+        "totalAtk": 720,
+        "randomSeed": 0.2589293613797444,
+        "timestamp": 1795877534797,
+        "totalHp": 745,
+        "id": "team_r16_1795877534797_7uy734",
+        "name": "Berserk Penguin",
+        "round": 16,
+        "slots": [
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "bonusHealth": 0,
+                "name": "Temp Buffer"
+              }
+            ],
+            "templateId": "ddos_daemon",
+            "perks": [
+              "temp_buffer"
+            ],
+            "level": 2,
+            "maxHealth": 110,
+            "copies": 3,
+            "health": 110,
+            "attack": 90
+          },
+          {
+            "maxHealth": 100,
+            "attack": 100,
+            "mods": [
+              {
+                "name": "Frontload",
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusAttack": 0
+              }
+            ],
+            "health": 100,
+            "copies": 3,
+            "perks": [
+              "frontload"
+            ],
+            "level": 2,
+            "templateId": "mitm_proxy"
+          },
+          {
+            "level": 2,
+            "templateId": "overclocker",
+            "attack": 145,
+            "perks": [
+              "shield"
+            ],
+            "copies": 3,
+            "shieldValue": 200,
+            "maxHealth": 150,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "health": 150
+          },
+          {
+            "templateId": "trex",
+            "maxHealth": 235,
+            "attack": 265,
+            "health": 235,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "copies": 3,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "name": "Cascade Trigger",
+                "bonusHealth": 0
+              }
+            ]
+          },
+          {
+            "attack": 120,
+            "shieldValue": 200,
+            "maxHealth": 150,
+            "perks": [
+              "shield"
+            ],
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "id": "pop_up_blocker",
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ],
+            "health": 150,
+            "copies": 1,
+            "templateId": "holo_triceratops",
+            "level": 1
+          }
+        ]
+      },
+      {
         "totalAtk": 450,
         "randomSeed": 0.5027042798291539,
         "totalHp": 475,
@@ -93645,6 +95186,107 @@
       }
     ],
     "17": [
+      {
+        "totalAtk": 680,
+        "slots": [
+          {
+            "attack": 40,
+            "health": 80,
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 80,
+            "templateId": "load_balancer"
+          },
+          {
+            "attack": 110,
+            "health": 110,
+            "templateId": "mitm_proxy",
+            "perks": [
+              "frontload"
+            ],
+            "maxHealth": 110,
+            "copies": 5,
+            "level": 2,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload"
+              }
+            ]
+          },
+          {
+            "attack": 145,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "pop_up_blocker",
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "shieldValue": 200,
+            "templateId": "overclocker",
+            "health": 150,
+            "copies": 3,
+            "maxHealth": 150,
+            "level": 2
+          },
+          {
+            "mods": [
+              {
+                "name": "Cascade Trigger",
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "bonusHealth": 0
+              }
+            ],
+            "copies": 3,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "maxHealth": 265,
+            "health": 265,
+            "attack": 265,
+            "templateId": "trex"
+          },
+          {
+            "shieldValue": 200,
+            "templateId": "holo_triceratops",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker",
+                "bonusHealth": 0
+              }
+            ],
+            "level": 1,
+            "attack": 120,
+            "maxHealth": 150,
+            "perks": [
+              "shield"
+            ],
+            "health": 150,
+            "copies": 1
+          }
+        ],
+        "round": 17,
+        "name": "Berserk Penguin",
+        "id": "team_r17_1795877746569_x8zjiw",
+        "timestamp": 1795877746569,
+        "randomSeed": 0.623041892664631,
+        "totalHp": 755
+      },
       {
         "totalHp": 480,
         "randomSeed": 0.9207162779961572,
@@ -97933,6 +99575,107 @@
     ],
     "18": [
       {
+        "randomSeed": 0.7000868220046127,
+        "totalAtk": 715,
+        "name": "Berserk Penguin",
+        "timestamp": 1795877835603,
+        "round": 18,
+        "slots": [
+          {
+            "health": 80,
+            "attack": 40,
+            "copies": 1,
+            "maxHealth": 80,
+            "level": 1,
+            "templateId": "load_balancer"
+          },
+          {
+            "health": 110,
+            "templateId": "mitm_proxy",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "id": "frontload",
+                "name": "Frontload"
+              }
+            ],
+            "attack": 110,
+            "copies": 5,
+            "level": 2,
+            "perks": [
+              "frontload"
+            ],
+            "maxHealth": 110
+          },
+          {
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "attack": 145,
+            "templateId": "overclocker",
+            "copies": 3,
+            "level": 2,
+            "health": 150,
+            "maxHealth": 150,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker",
+                "bonusHealth": 0
+              }
+            ]
+          },
+          {
+            "mods": [
+              {
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "id": "cascade_trigger",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Cascade Trigger"
+              }
+            ],
+            "templateId": "trex",
+            "maxHealth": 265,
+            "health": 265,
+            "attack": 265,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "copies": 3
+          },
+          {
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker"
+              }
+            ],
+            "attack": 155,
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 155,
+            "health": 155,
+            "templateId": "holo_triceratops",
+            "copies": 2,
+            "level": 1
+          }
+        ],
+        "id": "team_r18_1795877835603_a3cz6u",
+        "totalHp": 760
+      },
+      {
         "slots": [
           {
             "templateId": "ghost_process",
@@ -101646,6 +103389,107 @@
       }
     ],
     "19": [
+      {
+        "totalAtk": 730,
+        "id": "team_r19_1795877939900_n12658",
+        "slots": [
+          {
+            "templateId": "load_balancer",
+            "attack": 40,
+            "health": 80,
+            "maxHealth": 80,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "attack": 110,
+            "templateId": "mitm_proxy",
+            "health": 110,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "frontload",
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0
+              }
+            ],
+            "copies": 5,
+            "perks": [
+              "frontload"
+            ],
+            "level": 2,
+            "maxHealth": 110
+          },
+          {
+            "copies": 3,
+            "perks": [
+              "shield"
+            ],
+            "health": 150,
+            "shieldValue": 200,
+            "maxHealth": 150,
+            "level": 2,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "attack": 145,
+            "templateId": "overclocker"
+          },
+          {
+            "copies": 3,
+            "attack": 265,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "health": 265,
+            "templateId": "trex",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "bonusHealth": 0,
+                "name": "Cascade Trigger"
+              }
+            ],
+            "maxHealth": 265
+          },
+          {
+            "perks": [
+              "shield"
+            ],
+            "shieldValue": 200,
+            "attack": 170,
+            "templateId": "holo_triceratops",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "bonusHealth": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "level": 2,
+            "copies": 3,
+            "health": 170,
+            "maxHealth": 170
+          }
+        ],
+        "totalHp": 775,
+        "round": 19,
+        "timestamp": 1795877939900,
+        "name": "Berserk Penguin",
+        "randomSeed": 0.7304254497824529
+      },
       {
         "timestamp": 1794872885650,
         "slots": [
