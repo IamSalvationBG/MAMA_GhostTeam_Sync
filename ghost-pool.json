@@ -1,10 +1,54 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1795969739041,
-  "lastSyncDate": "2026-11-29",
-  "totalReadsPerformed": 8449,
+  "lastSyncTimestamp": 1796070568842,
+  "lastSyncDate": "2026-11-30",
+  "totalReadsPerformed": 8580,
   "rounds": {
     "1": [
+      {
+        "round": 1,
+        "timestamp": 1795981741399,
+        "name": "Sloppy Donut",
+        "totalHp": 105,
+        "slots": [
+          {
+            "health": 20,
+            "level": 1,
+            "attack": 40,
+            "copies": 1,
+            "templateId": "turret_program",
+            "maxHealth": 20
+          },
+          {
+            "attack": 40,
+            "copies": 1,
+            "health": 30,
+            "level": 1,
+            "templateId": "data_miner",
+            "maxHealth": 30
+          },
+          null,
+          {
+            "level": 1,
+            "health": 25,
+            "copies": 2,
+            "maxHealth": 25,
+            "attack": 15,
+            "templateId": "glitch_rat"
+          },
+          {
+            "level": 1,
+            "health": 30,
+            "copies": 1,
+            "maxHealth": 30,
+            "attack": 20,
+            "templateId": "goldfish"
+          }
+        ],
+        "id": "team_r1_1795981741399_0bhkau",
+        "randomSeed": 0.08821643232240872,
+        "totalAtk": 115
+      },
       {
         "slots": [
           {
@@ -4893,66 +4937,60 @@
             "templateId": "glitch_rat"
           }
         ]
-      },
-      {
-        "totalAtk": 140,
-        "name": "Cranky Submarine",
-        "timestamp": 1791976765958,
-        "totalHp": 185,
-        "slots": [
-          {
-            "maxHealth": 15,
-            "copies": 1,
-            "health": 15,
-            "templateId": "buffer_bug",
-            "level": 1,
-            "attack": 15,
-            "foil": "foil_prismatic"
-          },
-          {
-            "attack": 30,
-            "templateId": "shield_proxy",
-            "foil": "foil_prismatic",
-            "level": 1,
-            "copies": 1,
-            "health": 35,
-            "maxHealth": 35
-          },
-          {
-            "health": 45,
-            "copies": 1,
-            "level": 1,
-            "templateId": "byte_donor",
-            "maxHealth": 45,
-            "attack": 40,
-            "foil": "foil_prismatic"
-          },
-          {
-            "level": 1,
-            "templateId": "trojan_distributor",
-            "maxHealth": 50,
-            "attack": 35,
-            "copies": 1,
-            "health": 50,
-            "foil": "foil_prismatic"
-          },
-          {
-            "foil": "foil_prismatic",
-            "maxHealth": 40,
-            "copies": 1,
-            "health": 40,
-            "attack": 20,
-            "templateId": "glitch_rat",
-            "level": 1
-          }
-        ],
-        "round": 1,
-        "randomSeed": 0.8209561145082737,
-        "teamFoilId": "foil_prismatic",
-        "id": "team_r1_1791976765958_hqpfsc"
       }
     ],
     "2": [
+      {
+        "totalHp": 145,
+        "totalAtk": 145,
+        "randomSeed": 0.2943570167996551,
+        "id": "team_r2_1795982124915_9fowm1",
+        "slots": [
+          {
+            "level": 1,
+            "health": 20,
+            "templateId": "turret_program",
+            "copies": 1,
+            "maxHealth": 20,
+            "attack": 40
+          },
+          {
+            "health": 30,
+            "templateId": "data_miner",
+            "level": 1,
+            "attack": 40,
+            "maxHealth": 30,
+            "copies": 1
+          },
+          {
+            "level": 1,
+            "maxHealth": 30,
+            "templateId": "vanguard_feeder",
+            "health": 30,
+            "copies": 1,
+            "attack": 20
+          },
+          {
+            "attack": 15,
+            "maxHealth": 25,
+            "copies": 2,
+            "templateId": "glitch_rat",
+            "health": 25,
+            "level": 1
+          },
+          {
+            "attack": 30,
+            "copies": 3,
+            "health": 40,
+            "level": 2,
+            "maxHealth": 40,
+            "templateId": "goldfish"
+          }
+        ],
+        "timestamp": 1795982124915,
+        "name": "Sloppy Donut",
+        "round": 2
+      },
       {
         "totalAtk": 165,
         "timestamp": 1795871476362,
@@ -10395,60 +10433,72 @@
         ],
         "randomSeed": 0.42037018209878063,
         "losses": 0
-      },
-      {
-        "round": 2,
-        "slots": [
-          {
-            "level": 1,
-            "attack": 35,
-            "copies": 1,
-            "health": 45,
-            "maxHealth": 45,
-            "templateId": "shield_proxy"
-          },
-          {
-            "health": 35,
-            "maxHealth": 35,
-            "level": 1,
-            "attack": 45,
-            "templateId": "weapon_proxy",
-            "copies": 1
-          },
-          {
-            "health": 35,
-            "copies": 1,
-            "attack": 25,
-            "templateId": "glitch_rat",
-            "level": 1,
-            "maxHealth": 35
-          },
-          {
-            "maxHealth": 45,
-            "health": 45,
-            "templateId": "glitch_rat",
-            "level": 1,
-            "attack": 25,
-            "copies": 1
-          },
-          {
-            "maxHealth": 35,
-            "templateId": "glitch_rat",
-            "health": 35,
-            "copies": 1,
-            "level": 1,
-            "attack": 25
-          }
-        ],
-        "totalHp": 195,
-        "timestamp": 1791917704164,
-        "randomSeed": 0.3148568040859956,
-        "name": "Frenetic Spatula",
-        "totalAtk": 155,
-        "id": "team_r2_1791917704164_1xtzdg"
       }
     ],
     "3": [
+      {
+        "round": 3,
+        "totalAtk": 150,
+        "id": "team_r3_1795982384047_elozak",
+        "name": "Sloppy Donut",
+        "randomSeed": 0.33681711316127216,
+        "totalHp": 150,
+        "timestamp": 1795982384047,
+        "slots": [
+          {
+            "level": 1,
+            "maxHealth": 20,
+            "health": 20,
+            "templateId": "turret_program",
+            "copies": 1,
+            "attack": 40
+          },
+          {
+            "level": 1,
+            "health": 30,
+            "templateId": "data_miner",
+            "maxHealth": 30,
+            "copies": 1,
+            "attack": 40
+          },
+          {
+            "level": 1,
+            "maxHealth": 30,
+            "health": 30,
+            "copies": 1,
+            "templateId": "vanguard_feeder",
+            "attack": 20
+          },
+          {
+            "health": 30,
+            "attack": 20,
+            "templateId": "glitch_rat",
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "id": "trojan_load",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 30,
+            "level": 2,
+            "copies": 3,
+            "perks": [
+              "trojan_load"
+            ]
+          },
+          {
+            "templateId": "goldfish",
+            "maxHealth": 40,
+            "level": 2,
+            "health": 40,
+            "copies": 3,
+            "attack": 30
+          }
+        ]
+      },
       {
         "timestamp": 1795871567745,
         "id": "team_r3_1795871567745_x0u2je",
@@ -15960,81 +16010,6 @@
         "name": "Spicy Kazoo",
         "round": 3,
         "totalHp": 165
-      },
-      {
-        "name": "Psychic Marmot",
-        "timestamp": 1791806266137,
-        "totalAtk": 155,
-        "slots": [
-          {
-            "templateId": "weapon_proxy",
-            "maxHealth": 45,
-            "copies": 2,
-            "level": 1,
-            "attack": 55,
-            "health": 45
-          },
-          {
-            "copies": 1,
-            "level": 1,
-            "maxHealth": 35,
-            "attack": 25,
-            "health": 35,
-            "templateId": "crypto_staker"
-          },
-          {
-            "copies": 1,
-            "templateId": "byte_donor",
-            "level": 1,
-            "attack": 35,
-            "health": 45,
-            "maxHealth": 45
-          },
-          {
-            "health": 35,
-            "attack": 15,
-            "level": 1,
-            "perks": [
-              "trojan_load"
-            ],
-            "templateId": "glitch_rat",
-            "maxHealth": 35,
-            "copies": 1,
-            "mods": [
-              {
-                "bonusHealth": 0,
-                "bonusAttack": 0,
-                "id": "trojan_load",
-                "name": "Trojan Load",
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
-              }
-            ]
-          },
-          {
-            "maxHealth": 35,
-            "mods": [
-              {
-                "bonusAttack": 0,
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "name": "Trojan Load",
-                "id": "trojan_load",
-                "bonusHealth": 0
-              }
-            ],
-            "attack": 25,
-            "health": 35,
-            "templateId": "relay_proxy",
-            "copies": 1,
-            "level": 1,
-            "perks": [
-              "trojan_load"
-            ]
-          }
-        ],
-        "id": "team_r3_1791806266137_32c573",
-        "totalHp": 195,
-        "round": 3,
-        "randomSeed": 0.0011513803006505396
       }
     ],
     "4": [
