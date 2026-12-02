@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1796070568842,
-  "lastSyncDate": "2026-11-30",
-  "totalReadsPerformed": 8580,
+  "lastSyncTimestamp": 1796187417221,
+  "lastSyncDate": "2026-12-02",
+  "totalReadsPerformed": 8712,
   "rounds": {
     "1": [
       {
@@ -51379,6 +51379,107 @@
         ],
         "randomSeed": 0.015538016913571706,
         "name": "Fluffy Pants"
+      },
+      {
+        "randomSeed": 0.8396771923614242,
+        "totalAtk": 435,
+        "round": 9,
+        "id": "team_r9_1791916275720_xr0ni8",
+        "slots": [
+          {
+            "level": 2,
+            "maxHealth": 95,
+            "attack": 115,
+            "templateId": "weapon_proxy",
+            "health": 95,
+            "copies": 4
+          },
+          {
+            "level": 1,
+            "attack": 80,
+            "health": 90,
+            "templateId": "ghost_process",
+            "maxHealth": 90,
+            "copies": 1
+          },
+          {
+            "perks": [
+              "snap"
+            ],
+            "copies": 5,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "SNAP",
+                "id": "snap",
+                "description": "Held Perk: On Attack, discharges 50 direct bonus damage to the second enemy unit (index 1)."
+              }
+            ],
+            "templateId": "shield_proxy",
+            "attack": 105,
+            "maxHealth": 105,
+            "health": 105,
+            "level": 2
+          },
+          {
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "trojan_load",
+                "name": "Trojan Load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
+              }
+            ],
+            "maxHealth": 60,
+            "level": 1,
+            "templateId": "rootkit_loader",
+            "attack": 70,
+            "health": 60,
+            "perks": [
+              "trojan_load"
+            ],
+            "copies": 2
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits.",
+                "name": "Blockchain",
+                "id": "blockchain"
+              },
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "id": "pop_up_blocker",
+                "bonusHealth": 0
+              },
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Self Replicating Code",
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "id": "self_replicating_code"
+              }
+            ],
+            "perks": [
+              "self_replicating_code"
+            ],
+            "maxHealth": 65,
+            "templateId": "glitch_rat",
+            "attack": 65,
+            "health": 65
+          }
+        ],
+        "totalHp": 415,
+        "name": "Screaming Flamingo",
+        "timestamp": 1791916275720
       }
     ],
     "10": [
