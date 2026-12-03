@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1796187417221,
-  "lastSyncDate": "2026-12-02",
-  "totalReadsPerformed": 8712,
+  "lastSyncTimestamp": 1796289840501,
+  "lastSyncDate": "2026-12-03",
+  "totalReadsPerformed": 8830,
   "rounds": {
     "1": [
       {
@@ -33094,6 +33094,176 @@
             "attack": 35
           }
         ]
+      },
+      {
+        "timestamp": 1791922205680,
+        "lastBattleTime": 1791999960548,
+        "losses": 0,
+        "round": 6,
+        "id": "team_r6_1791922205680_hea525",
+        "name": "Crispy Sandwich",
+        "wins": 1,
+        "randomSeed": 0.6015011903364225,
+        "totalHp": 425,
+        "totalAtk": 375,
+        "battlesCount": 1,
+        "slots": [
+          {
+            "health": 65,
+            "copies": 1,
+            "maxHealth": 65,
+            "level": 1,
+            "attack": 65,
+            "templateId": "crypto_staker"
+          },
+          {
+            "copies": 1,
+            "templateId": "buffer_bug",
+            "health": 25,
+            "maxHealth": 25,
+            "attack": 20,
+            "level": 1
+          },
+          {
+            "maxHealth": 105,
+            "attack": 50,
+            "level": 1,
+            "templateId": "defrag_otter",
+            "copies": 2,
+            "health": 105
+          },
+          {
+            "attack": 100,
+            "maxHealth": 75,
+            "health": 75,
+            "level": 2,
+            "templateId": "trex",
+            "copies": 3
+          },
+          {
+            "copies": 1,
+            "health": 155,
+            "templateId": "scrap_goat",
+            "maxHealth": 155,
+            "attack": 140,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "totalHp": 285,
+        "arenaSkinId": "arena_villa_straylight",
+        "name": "Turbo Waffle",
+        "slots": [
+          {
+            "maxHealth": 60,
+            "foil": "foil_prismatic",
+            "templateId": "bsod",
+            "copies": 1,
+            "level": 1,
+            "health": 60,
+            "attack": 70
+          },
+          {
+            "foil": "foil_prismatic",
+            "attack": 40,
+            "copies": 5,
+            "templateId": "vanguard_feeder",
+            "maxHealth": 50,
+            "health": 50,
+            "level": 2
+          },
+          {
+            "level": 2,
+            "copies": 3,
+            "foil": "foil_prismatic",
+            "health": 50,
+            "maxHealth": 50,
+            "attack": 40,
+            "templateId": "spam_pigeon"
+          },
+          {
+            "templateId": "trojan_exe",
+            "foil": "foil_prismatic",
+            "attack": 75,
+            "copies": 3,
+            "health": 90,
+            "level": 2,
+            "maxHealth": 90
+          },
+          {
+            "copies": 2,
+            "health": 35,
+            "foil": "foil_prismatic",
+            "templateId": "rootkit_loader",
+            "maxHealth": 35,
+            "level": 1,
+            "attack": 25
+          }
+        ],
+        "totalAtk": 250,
+        "teamFoilId": "foil_prismatic",
+        "randomSeed": 0.6120612228538445,
+        "round": 6,
+        "timestamp": 1791999826919,
+        "id": "team_r6_1791999826919_3tzgkc"
+      },
+      {
+        "round": 6,
+        "teamFoilId": "foil_prismatic",
+        "randomSeed": 0.6151737418134474,
+        "totalHp": 385,
+        "id": "team_r6_1791977248901_qv9gqu",
+        "totalAtk": 245,
+        "slots": [
+          {
+            "maxHealth": 50,
+            "attack": 50,
+            "templateId": "buffer_bug",
+            "foil": "foil_prismatic",
+            "health": 50,
+            "level": 2,
+            "copies": 4
+          },
+          {
+            "copies": 3,
+            "health": 80,
+            "foil": "foil_prismatic",
+            "templateId": "siphon_leech",
+            "maxHealth": 80,
+            "level": 2,
+            "attack": 35
+          },
+          {
+            "level": 2,
+            "health": 130,
+            "copies": 4,
+            "foil": "foil_prismatic",
+            "attack": 55,
+            "templateId": "trojan_distributor",
+            "maxHealth": 130
+          },
+          {
+            "maxHealth": 95,
+            "foil": "foil_prismatic",
+            "attack": 70,
+            "copies": 1,
+            "health": 95,
+            "level": 1,
+            "templateId": "scrap_goat"
+          },
+          {
+            "templateId": "vacuum",
+            "copies": 2,
+            "foil": "foil_prismatic",
+            "health": 30,
+            "maxHealth": 30,
+            "level": 1,
+            "attack": 35
+          }
+        ],
+        "timestamp": 1791977248901,
+        "name": "Cranky Submarine"
       }
     ],
     "7": [
