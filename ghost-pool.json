@@ -1,10 +1,67 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1796574853263,
-  "lastSyncDate": "2026-12-06",
-  "totalReadsPerformed": 9148,
+  "lastSyncTimestamp": 1796677152474,
+  "lastSyncDate": "2026-12-07",
+  "totalReadsPerformed": 9256,
   "rounds": {
     "1": [
+      {
+        "name": "Sloppy Waffle",
+        "timestamp": 1796662258015,
+        "totalAtk": 125,
+        "totalHp": 135,
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.6942187988285898,
+        "id": "team_r1_1796662258015_5z8dsl",
+        "round": 1,
+        "slots": [
+          {
+            "copies": 1,
+            "attack": 20,
+            "maxHealth": 20,
+            "health": 20,
+            "templateId": "turret_program",
+            "foil": "foil_neon_pulse",
+            "level": 1
+          },
+          {
+            "maxHealth": 30,
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "health": 30,
+            "templateId": "loot_tick",
+            "copies": 1,
+            "attack": 25
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "templateId": "glitch_rat",
+            "attack": 15,
+            "copies": 1,
+            "health": 25,
+            "maxHealth": 25,
+            "level": 1
+          },
+          {
+            "templateId": "data_miner",
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "health": 30,
+            "maxHealth": 30,
+            "attack": 40,
+            "copies": 1
+          },
+          {
+            "level": 1,
+            "health": 30,
+            "templateId": "network_patcher",
+            "attack": 25,
+            "copies": 1,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 30
+          }
+        ]
+      },
       {
         "round": 1,
         "timestamp": 1795981741399,
@@ -4886,60 +4943,66 @@
         "totalHp": 105,
         "randomSeed": 0.40648489881603844,
         "round": 1
-      },
-      {
-        "round": 1,
-        "timestamp": 1791914261616,
-        "randomSeed": 0.35940758149754104,
-        "totalAtk": 135,
-        "totalHp": 160,
-        "name": "Quantum Spatula",
-        "id": "team_r1_1791914261616_8ddet2",
-        "slots": [
-          {
-            "attack": 35,
-            "copies": 1,
-            "level": 1,
-            "health": 35,
-            "templateId": "weapon_proxy",
-            "maxHealth": 35
-          },
-          {
-            "attack": 25,
-            "copies": 1,
-            "level": 1,
-            "maxHealth": 35,
-            "health": 35,
-            "templateId": "shield_proxy"
-          },
-          {
-            "copies": 1,
-            "attack": 40,
-            "level": 1,
-            "templateId": "malware_injector",
-            "maxHealth": 35,
-            "health": 35
-          },
-          {
-            "copies": 2,
-            "attack": 20,
-            "level": 1,
-            "health": 30,
-            "maxHealth": 30,
-            "templateId": "glitch_rat"
-          },
-          {
-            "health": 25,
-            "maxHealth": 25,
-            "level": 1,
-            "copies": 1,
-            "attack": 15,
-            "templateId": "glitch_rat"
-          }
-        ]
       }
     ],
     "2": [
+      {
+        "randomSeed": 0.42085727148779917,
+        "teamFoilId": "foil_neon_pulse",
+        "slots": [
+          {
+            "foil": "foil_neon_pulse",
+            "templateId": "crypto_staker",
+            "attack": 25,
+            "copies": 1,
+            "health": 25,
+            "maxHealth": 25,
+            "level": 1
+          },
+          {
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "health": 25,
+            "templateId": "turret_program",
+            "maxHealth": 25,
+            "copies": 1,
+            "attack": 20
+          },
+          {
+            "templateId": "glitch_rat",
+            "level": 1,
+            "maxHealth": 35,
+            "foil": "foil_neon_pulse",
+            "health": 35,
+            "attack": 20,
+            "copies": 2
+          },
+          {
+            "templateId": "data_miner",
+            "foil": "foil_neon_pulse",
+            "maxHealth": 40,
+            "attack": 45,
+            "copies": 2,
+            "health": 40,
+            "level": 1
+          },
+          {
+            "templateId": "relay_proxy",
+            "level": 1,
+            "copies": 2,
+            "attack": 30,
+            "maxHealth": 35,
+            "foil": "foil_neon_pulse",
+            "health": 35
+          }
+        ],
+        "round": 2,
+        "id": "team_r2_1796662411167_vfo5l0",
+        "totalHp": 160,
+        "totalAtk": 140,
+        "name": "Sloppy Waffle",
+        "timestamp": 1796662411167
+      },
       {
         "totalHp": 145,
         "totalAtk": 145,
@@ -10378,64 +10441,66 @@
         "timestamp": 1791806200079,
         "totalHp": 175,
         "totalAtk": 135
-      },
-      {
-        "totalAtk": 145,
-        "lastBattleTime": 1791988125851,
-        "id": "team_r2_1791922572588_8fu6o3",
-        "totalHp": 145,
-        "timestamp": 1791922572588,
-        "battlesCount": 2,
-        "name": "Quantum Sandwich",
-        "wins": 2,
-        "round": 2,
-        "slots": [
-          {
-            "maxHealth": 20,
-            "copies": 2,
-            "attack": 40,
-            "health": 20,
-            "templateId": "turret_program",
-            "level": 1
-          },
-          {
-            "copies": 1,
-            "level": 1,
-            "templateId": "data_miner",
-            "attack": 40,
-            "health": 30,
-            "maxHealth": 30
-          },
-          {
-            "templateId": "vanguard_feeder",
-            "attack": 20,
-            "health": 30,
-            "maxHealth": 30,
-            "level": 1,
-            "copies": 1
-          },
-          {
-            "attack": 15,
-            "health": 25,
-            "maxHealth": 25,
-            "level": 1,
-            "templateId": "glitch_rat",
-            "copies": 1
-          },
-          {
-            "maxHealth": 40,
-            "copies": 3,
-            "templateId": "goldfish",
-            "attack": 30,
-            "health": 40,
-            "level": 2
-          }
-        ],
-        "randomSeed": 0.42037018209878063,
-        "losses": 0
       }
     ],
     "3": [
+      {
+        "id": "team_r3_1796662490291_6w4lkw",
+        "randomSeed": 0.769813687340802,
+        "teamFoilId": "foil_neon_pulse",
+        "totalHp": 180,
+        "slots": [
+          {
+            "health": 25,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 25,
+            "copies": 1,
+            "attack": 25,
+            "level": 1,
+            "templateId": "crypto_staker"
+          },
+          {
+            "maxHealth": 40,
+            "templateId": "data_miner",
+            "level": 1,
+            "copies": 2,
+            "attack": 45,
+            "health": 40,
+            "foil": "foil_neon_pulse"
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "templateId": "vanguard_feeder",
+            "copies": 1,
+            "attack": 30,
+            "health": 40,
+            "maxHealth": 40,
+            "level": 1
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "health": 35,
+            "templateId": "glitch_rat",
+            "maxHealth": 35,
+            "attack": 20,
+            "copies": 2
+          },
+          {
+            "maxHealth": 40,
+            "level": 2,
+            "templateId": "relay_proxy",
+            "health": 40,
+            "attack": 35,
+            "copies": 3,
+            "foil": "foil_neon_pulse"
+          }
+        ],
+        "round": 3,
+        "timestamp": 1796662490291,
+        "name": "Sloppy Waffle",
+        "totalAtk": 155
+      },
       {
         "round": 3,
         "totalAtk": 150,
@@ -15959,60 +16024,78 @@
         ],
         "id": "team_r3_1791622556995_gykxfo",
         "timestamp": 1791622556995
-      },
-      {
-        "totalAtk": 165,
-        "slots": [
-          {
-            "attack": 40,
-            "templateId": "turret_program",
-            "maxHealth": 20,
-            "copies": 2,
-            "level": 1,
-            "health": 20
-          },
-          {
-            "copies": 1,
-            "templateId": "data_miner",
-            "attack": 40,
-            "level": 1,
-            "maxHealth": 30,
-            "health": 30
-          },
-          {
-            "attack": 40,
-            "maxHealth": 50,
-            "copies": 1,
-            "templateId": "vanguard_feeder",
-            "level": 1,
-            "health": 50
-          },
-          {
-            "health": 25,
-            "level": 1,
-            "maxHealth": 25,
-            "copies": 1,
-            "templateId": "glitch_rat",
-            "attack": 15
-          },
-          {
-            "health": 40,
-            "level": 2,
-            "maxHealth": 40,
-            "copies": 3,
-            "templateId": "goldfish",
-            "attack": 30
-          }
-        ],
-        "randomSeed": 0.2507590557781141,
-        "timestamp": 1792041023105,
-        "id": "team_r3_1792041023105_knz3xu",
-        "name": "Spicy Kazoo",
-        "round": 3,
-        "totalHp": 165
       }
     ],
     "4": [
+      {
+        "slots": [
+          {
+            "perks": [
+              "blockchain"
+            ],
+            "templateId": "crypto_staker",
+            "maxHealth": 25,
+            "attack": 25,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Blockchain",
+                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits.",
+                "bonusHealth": 0,
+                "id": "blockchain"
+              }
+            ],
+            "level": 1,
+            "health": 25,
+            "foil": "foil_neon_pulse",
+            "copies": 1
+          },
+          {
+            "health": 20,
+            "maxHealth": 20,
+            "foil": "foil_neon_pulse",
+            "copies": 1,
+            "level": 1,
+            "attack": 30,
+            "templateId": "wasp"
+          },
+          {
+            "templateId": "vanguard_feeder",
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "health": 40,
+            "copies": 1,
+            "attack": 30,
+            "maxHealth": 40
+          },
+          {
+            "health": 40,
+            "maxHealth": 40,
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "attack": 25,
+            "copies": 3,
+            "templateId": "glitch_rat"
+          },
+          {
+            "templateId": "relay_proxy",
+            "foil": "foil_neon_pulse",
+            "maxHealth": 40,
+            "copies": 3,
+            "attack": 35,
+            "health": 40,
+            "level": 2
+          }
+        ],
+        "round": 4,
+        "id": "team_r4_1796662657127_1zu91h",
+        "totalHp": 165,
+        "totalAtk": 145,
+        "randomSeed": 0.4111083347890254,
+        "teamFoilId": "foil_neon_pulse",
+        "timestamp": 1796662657127,
+        "name": "Sloppy Waffle"
+      },
       {
         "name": "Berserk Penguin",
         "totalAtk": 255,
@@ -21646,6 +21729,75 @@
     ],
     "5": [
       {
+        "name": "Sloppy Waffle",
+        "totalHp": 175,
+        "id": "team_r5_1796662786294_r92q2m",
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.3270692418619672,
+        "totalAtk": 180,
+        "timestamp": 1796662786294,
+        "slots": [
+          {
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "health": 25,
+            "perks": [
+              "blockchain"
+            ],
+            "attack": 30,
+            "templateId": "crypto_staker",
+            "mods": [
+              {
+                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits.",
+                "bonusHealth": 0,
+                "name": "Blockchain",
+                "id": "blockchain",
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 25,
+            "copies": 1
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "attack": 35,
+            "copies": 1,
+            "templateId": "wasp",
+            "level": 1,
+            "maxHealth": 20,
+            "health": 20
+          },
+          {
+            "level": 2,
+            "maxHealth": 50,
+            "foil": "foil_neon_pulse",
+            "health": 50,
+            "templateId": "vanguard_feeder",
+            "copies": 3,
+            "attack": 45
+          },
+          {
+            "health": 40,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 40,
+            "copies": 3,
+            "attack": 30,
+            "level": 2,
+            "templateId": "glitch_rat"
+          },
+          {
+            "maxHealth": 40,
+            "level": 2,
+            "copies": 3,
+            "attack": 40,
+            "templateId": "relay_proxy",
+            "health": 40,
+            "foil": "foil_neon_pulse"
+          }
+        ],
+        "round": 5
+      },
+      {
         "timestamp": 1795871830845,
         "totalAtk": 295,
         "randomSeed": 0.043149148405350446,
@@ -27160,6 +27312,87 @@
       }
     ],
     "6": [
+      {
+        "name": "Sloppy Waffle",
+        "timestamp": 1796662934567,
+        "randomSeed": 0.46326224670572325,
+        "teamFoilId": "foil_neon_pulse",
+        "totalAtk": 205,
+        "id": "team_r6_1796662934567_mm91gi",
+        "totalHp": 220,
+        "slots": [
+          {
+            "templateId": "drag_n_drop",
+            "foil": "foil_neon_pulse",
+            "attack": 60,
+            "copies": 1,
+            "health": 60,
+            "maxHealth": 60,
+            "level": 1
+          },
+          {
+            "attack": 30,
+            "templateId": "crypto_staker",
+            "health": 25,
+            "maxHealth": 25,
+            "mods": [
+              {
+                "name": "Blockchain",
+                "bonusHealth": 0,
+                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits.",
+                "id": "blockchain",
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 1,
+            "perks": [
+              "blockchain"
+            ],
+            "foil": "foil_neon_pulse",
+            "level": 1
+          },
+          {
+            "copies": 1,
+            "attack": 35,
+            "health": 20,
+            "foil": "foil_neon_pulse",
+            "templateId": "wasp",
+            "level": 1,
+            "maxHealth": 20
+          },
+          {
+            "health": 50,
+            "maxHealth": 50,
+            "level": 2,
+            "templateId": "vanguard_feeder",
+            "foil": "foil_neon_pulse",
+            "copies": 3,
+            "attack": 45
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "health": 65,
+            "maxHealth": 65,
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 35,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "bonusHealth": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "armor_pangolin",
+            "copies": 4
+          }
+        ],
+        "round": 6
+      },
       {
         "slots": [
           {
@@ -33207,66 +33440,90 @@
         "round": 6,
         "timestamp": 1791999826919,
         "id": "team_r6_1791999826919_3tzgkc"
-      },
-      {
-        "round": 6,
-        "teamFoilId": "foil_prismatic",
-        "randomSeed": 0.6151737418134474,
-        "totalHp": 385,
-        "id": "team_r6_1791977248901_qv9gqu",
-        "totalAtk": 245,
-        "slots": [
-          {
-            "maxHealth": 50,
-            "attack": 50,
-            "templateId": "buffer_bug",
-            "foil": "foil_prismatic",
-            "health": 50,
-            "level": 2,
-            "copies": 4
-          },
-          {
-            "copies": 3,
-            "health": 80,
-            "foil": "foil_prismatic",
-            "templateId": "siphon_leech",
-            "maxHealth": 80,
-            "level": 2,
-            "attack": 35
-          },
-          {
-            "level": 2,
-            "health": 130,
-            "copies": 4,
-            "foil": "foil_prismatic",
-            "attack": 55,
-            "templateId": "trojan_distributor",
-            "maxHealth": 130
-          },
-          {
-            "maxHealth": 95,
-            "foil": "foil_prismatic",
-            "attack": 70,
-            "copies": 1,
-            "health": 95,
-            "level": 1,
-            "templateId": "scrap_goat"
-          },
-          {
-            "templateId": "vacuum",
-            "copies": 2,
-            "foil": "foil_prismatic",
-            "health": 30,
-            "maxHealth": 30,
-            "level": 1,
-            "attack": 35
-          }
-        ],
-        "timestamp": 1791977248901,
-        "name": "Cranky Submarine"
       }
     ],
     "7": [
+      {
+        "slots": [
+          {
+            "health": 80,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 80,
+            "attack": 80,
+            "copies": 1,
+            "level": 1,
+            "templateId": "drag_n_drop"
+          },
+          {
+            "attack": 50,
+            "health": 70,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 70,
+            "perks": [
+              "frontload"
+            ],
+            "copies": 2,
+            "templateId": "data_cow",
+            "foil": "foil_neon_pulse",
+            "level": 1
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "templateId": "wasp",
+            "maxHealth": 40,
+            "health": 40,
+            "copies": 1,
+            "attack": 55
+          },
+          {
+            "copies": 3,
+            "attack": 65,
+            "maxHealth": 70,
+            "foil": "foil_neon_pulse",
+            "templateId": "vanguard_feeder",
+            "health": 70,
+            "level": 2
+          },
+          {
+            "copies": 5,
+            "templateId": "armor_pangolin",
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 90,
+            "attack": 60,
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 90,
+            "level": 2,
+            "foil": "foil_neon_pulse"
+          }
+        ],
+        "round": 7,
+        "id": "team_r7_1796663140012_gqgq9m",
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.492591065346362,
+        "totalHp": 350,
+        "name": "Sloppy Waffle",
+        "totalAtk": 310,
+        "timestamp": 1796663140012
+      },
       {
         "id": "team_r7_1795872098332_xln5jp",
         "name": "Berserk Penguin",
@@ -39461,60 +39718,90 @@
         "totalAtk": 280,
         "timestamp": 1791918962008,
         "round": 7
-      },
-      {
-        "randomSeed": 0.9701793207179615,
-        "totalAtk": 250,
-        "totalHp": 215,
-        "timestamp": 1791914157235,
-        "name": "Clumsy Plunger",
-        "round": 7,
-        "id": "team_r7_1791914157235_g1oizy",
-        "slots": [
-          {
-            "copies": 5,
-            "attack": 80,
-            "templateId": "weapon_proxy",
-            "level": 2,
-            "health": 50,
-            "maxHealth": 50
-          },
-          {
-            "maxHealth": 70,
-            "health": 70,
-            "level": 2,
-            "templateId": "shield_proxy",
-            "attack": 80,
-            "copies": 5
-          },
-          {
-            "health": 40,
-            "level": 1,
-            "copies": 1,
-            "attack": 45,
-            "maxHealth": 40,
-            "templateId": "ghost_process"
-          },
-          {
-            "templateId": "rootkit_loader",
-            "maxHealth": 25,
-            "health": 25,
-            "level": 1,
-            "attack": 25,
-            "copies": 1
-          },
-          {
-            "maxHealth": 30,
-            "templateId": "glitch_rat",
-            "health": 30,
-            "level": 1,
-            "attack": 20,
-            "copies": 1
-          }
-        ]
       }
     ],
     "8": [
+      {
+        "totalAtk": 445,
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.7985297403638012,
+        "name": "Sloppy Waffle",
+        "round": 8,
+        "slots": [
+          {
+            "level": 1,
+            "templateId": "drag_n_drop",
+            "maxHealth": 100,
+            "health": 100,
+            "copies": 1,
+            "attack": 100,
+            "foil": "foil_neon_pulse"
+          },
+          {
+            "templateId": "data_cow",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "id": "frontload",
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "frontload"
+            ],
+            "copies": 3,
+            "maxHealth": 95,
+            "level": 2,
+            "foil": "foil_neon_pulse",
+            "attack": 75,
+            "health": 95
+          },
+          {
+            "health": 75,
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "copies": 4,
+            "attack": 90,
+            "maxHealth": 75,
+            "templateId": "wasp"
+          },
+          {
+            "copies": 1,
+            "attack": 100,
+            "templateId": "trex",
+            "maxHealth": 70,
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "health": 70
+          },
+          {
+            "templateId": "armor_pangolin",
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 5,
+            "level": 2,
+            "maxHealth": 110,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0
+              }
+            ],
+            "attack": 80,
+            "foil": "foil_neon_pulse",
+            "health": 110
+          }
+        ],
+        "timestamp": 1796663273497,
+        "id": "team_r8_1796663273497_04n65q",
+        "totalHp": 450
+      },
       {
         "totalHp": 485,
         "id": "team_r8_1795872232962_p9veys",
@@ -45678,6 +45965,87 @@
     ],
     "9": [
       {
+        "slots": [
+          {
+            "foil": "foil_neon_pulse",
+            "attack": 120,
+            "copies": 1,
+            "health": 120,
+            "maxHealth": 120,
+            "level": 1,
+            "templateId": "drag_n_drop"
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "health": 115,
+            "templateId": "data_cow",
+            "attack": 95,
+            "maxHealth": 115,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "name": "Frontload",
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 3,
+            "level": 2,
+            "perks": [
+              "frontload"
+            ]
+          },
+          {
+            "health": 125,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 125,
+            "copies": 4,
+            "attack": 140,
+            "level": 2,
+            "templateId": "wasp"
+          },
+          {
+            "copies": 2,
+            "templateId": "trex",
+            "attack": 155,
+            "health": 125,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 125,
+            "level": 1
+          },
+          {
+            "copies": 6,
+            "foil": "foil_neon_pulse",
+            "level": 3,
+            "health": 135,
+            "attack": 105,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "hardcoded",
+                "name": "Hardcoded"
+              }
+            ],
+            "perks": [
+              "hardcoded"
+            ],
+            "templateId": "armor_pangolin",
+            "maxHealth": 135
+          }
+        ],
+        "round": 9,
+        "id": "team_r9_1796663369806_df4wsg",
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.7142024635409415,
+        "totalHp": 620,
+        "timestamp": 1796663369806,
+        "name": "Sloppy Waffle",
+        "totalAtk": 615
+      },
+      {
         "timestamp": 1795872317590,
         "round": 9,
         "randomSeed": 0.4313879896239555,
@@ -51650,9 +52018,198 @@
         "totalHp": 415,
         "name": "Screaming Flamingo",
         "timestamp": 1791916275720
+      },
+      {
+        "id": "team_r9_1791898197099_77p4gs",
+        "slots": [
+          {
+            "attack": 35,
+            "copies": 5,
+            "foil": "foil_prismatic",
+            "health": 55,
+            "maxHealth": 55,
+            "level": 2,
+            "templateId": "data_cow"
+          },
+          {
+            "maxHealth": 100,
+            "foil": "foil_prismatic",
+            "level": 2,
+            "health": 100,
+            "templateId": "spawn_camper",
+            "attack": 70,
+            "copies": 3
+          },
+          {
+            "health": 70,
+            "foil": "foil_prismatic",
+            "level": 2,
+            "attack": 70,
+            "copies": 5,
+            "maxHealth": 70,
+            "templateId": "david_exe"
+          },
+          {
+            "foil": "foil_prismatic",
+            "templateId": "turret_program",
+            "copies": 5,
+            "attack": 50,
+            "health": 50,
+            "level": 2,
+            "maxHealth": 50
+          },
+          {
+            "foil": "foil_prismatic",
+            "level": 2,
+            "templateId": "goldfish",
+            "maxHealth": 55,
+            "health": 55,
+            "attack": 35,
+            "copies": 4
+          }
+        ],
+        "round": 9,
+        "name": "Sarcastic Hamster",
+        "totalHp": 330,
+        "totalAtk": 260,
+        "teamFoilId": "foil_prismatic",
+        "randomSeed": 0.8709959468178459,
+        "timestamp": 1791898197099
+      },
+      {
+        "timestamp": 1791919108909,
+        "totalAtk": 505,
+        "totalHp": 555,
+        "id": "team_r9_1791919108909_igahbi",
+        "name": "Feral Keyboard",
+        "randomSeed": 0.8991088695640407,
+        "round": 9,
+        "slots": [
+          {
+            "health": 110,
+            "maxHealth": 110,
+            "level": 1,
+            "attack": 110,
+            "copies": 1,
+            "templateId": "drag_n_drop"
+          },
+          {
+            "level": 1,
+            "maxHealth": 95,
+            "templateId": "defrag_otter",
+            "health": 95,
+            "attack": 90,
+            "copies": 2
+          },
+          {
+            "health": 110,
+            "level": 1,
+            "copies": 1,
+            "attack": 100,
+            "templateId": "holo_triceratops",
+            "maxHealth": 110
+          },
+          {
+            "maxHealth": 105,
+            "attack": 70,
+            "copies": 1,
+            "level": 1,
+            "templateId": "armor_pangolin",
+            "health": 105
+          },
+          {
+            "maxHealth": 135,
+            "templateId": "relay_proxy",
+            "level": 2,
+            "health": 135,
+            "copies": 4,
+            "attack": 135
+          }
+        ]
       }
     ],
     "10": [
+      {
+        "totalAtk": 685,
+        "id": "team_r10_1796663459855_yiod6m",
+        "name": "Sloppy Waffle",
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.34830737966864356,
+        "round": 10,
+        "slots": [
+          {
+            "health": 130,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "attack": 130,
+            "copies": 1,
+            "maxHealth": 130,
+            "templateId": "drag_n_drop"
+          },
+          {
+            "health": 125,
+            "attack": 105,
+            "foil": "foil_neon_pulse",
+            "templateId": "data_cow",
+            "level": 2,
+            "maxHealth": 125,
+            "copies": 3,
+            "perks": [
+              "frontload"
+            ],
+            "mods": [
+              {
+                "name": "Frontload",
+                "bonusAttack": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "health": 145,
+            "copies": 4,
+            "attack": 160,
+            "maxHealth": 145,
+            "templateId": "wasp",
+            "foil": "foil_neon_pulse"
+          },
+          {
+            "level": 1,
+            "health": 145,
+            "attack": 175,
+            "copies": 2,
+            "maxHealth": 145,
+            "foil": "foil_neon_pulse",
+            "templateId": "trex"
+          },
+          {
+            "copies": 6,
+            "foil": "foil_neon_pulse",
+            "level": 3,
+            "health": 145,
+            "attack": 115,
+            "templateId": "armor_pangolin",
+            "perks": [
+              "hardcoded"
+            ],
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "name": "Hardcoded",
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 145
+          }
+        ],
+        "totalHp": 690,
+        "timestamp": 1796663459855
+      },
       {
         "name": "Berserk Penguin",
         "totalAtk": 560,
@@ -57881,6 +58438,87 @@
       }
     ],
     "11": [
+      {
+        "id": "team_r11_1796663567651_7sct3w",
+        "totalHp": 810,
+        "slots": [
+          {
+            "templateId": "drag_n_drop",
+            "maxHealth": 150,
+            "attack": 150,
+            "copies": 1,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "health": 150
+          },
+          {
+            "templateId": "data_cow",
+            "attack": 125,
+            "health": 145,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "bonusHealth": 0,
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              }
+            ],
+            "perks": [
+              "frontload"
+            ],
+            "copies": 3,
+            "maxHealth": 145,
+            "foil": "foil_neon_pulse",
+            "level": 2
+          },
+          {
+            "attack": 190,
+            "copies": 4,
+            "health": 175,
+            "foil": "foil_neon_pulse",
+            "templateId": "wasp",
+            "level": 2,
+            "maxHealth": 175
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "templateId": "trex",
+            "maxHealth": 175,
+            "copies": 2,
+            "attack": 205,
+            "health": 175,
+            "level": 1
+          },
+          {
+            "level": 3,
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 6,
+            "foil": "foil_neon_pulse",
+            "templateId": "armor_pangolin",
+            "maxHealth": 165,
+            "health": 165,
+            "attack": 135,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "hardcoded"
+              }
+            ]
+          }
+        ],
+        "round": 11,
+        "name": "Sloppy Waffle",
+        "timestamp": 1796663567651,
+        "totalAtk": 805,
+        "randomSeed": 0.8336583902188744,
+        "teamFoilId": "foil_neon_pulse"
+      },
       {
         "totalHp": 640,
         "id": "team_r11_1795872517737_219wh6",
@@ -64443,6 +65081,87 @@
       }
     ],
     "12": [
+      {
+        "name": "Sloppy Waffle",
+        "totalAtk": 930,
+        "round": 12,
+        "slots": [
+          {
+            "foil": "foil_neon_pulse",
+            "templateId": "drag_n_drop",
+            "attack": 170,
+            "copies": 1,
+            "health": 170,
+            "maxHealth": 170,
+            "level": 1
+          },
+          {
+            "level": 2,
+            "foil": "foil_neon_pulse",
+            "perks": [
+              "frontload"
+            ],
+            "health": 165,
+            "attack": 145,
+            "maxHealth": 165,
+            "templateId": "data_cow",
+            "mods": [
+              {
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "id": "frontload",
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 3
+          },
+          {
+            "templateId": "wasp",
+            "level": 2,
+            "foil": "foil_neon_pulse",
+            "health": 205,
+            "maxHealth": 205,
+            "attack": 220,
+            "copies": 4
+          },
+          {
+            "level": 1,
+            "templateId": "trex",
+            "health": 205,
+            "maxHealth": 205,
+            "attack": 235,
+            "copies": 2,
+            "foil": "foil_neon_pulse"
+          },
+          {
+            "perks": [
+              "hardcoded"
+            ],
+            "templateId": "armor_pangolin",
+            "attack": 160,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded"
+              }
+            ],
+            "maxHealth": 190,
+            "level": 3,
+            "health": 190,
+            "foil": "foil_neon_pulse",
+            "copies": 7
+          }
+        ],
+        "totalHp": 935,
+        "timestamp": 1796663654377,
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.6859360630828941,
+        "id": "team_r12_1796663654377_v7xnf3"
+      },
       {
         "randomSeed": 0.0635218034547187,
         "id": "team_r12_1795872664101_js0w2c",
@@ -71830,6 +72549,87 @@
       }
     ],
     "13": [
+      {
+        "name": "Sloppy Waffle",
+        "timestamp": 1796663747622,
+        "round": 13,
+        "slots": [
+          {
+            "copies": 1,
+            "attack": 190,
+            "health": 190,
+            "foil": "foil_neon_pulse",
+            "templateId": "drag_n_drop",
+            "level": 1,
+            "maxHealth": 190
+          },
+          {
+            "maxHealth": 185,
+            "foil": "foil_neon_pulse",
+            "copies": 3,
+            "health": 185,
+            "level": 2,
+            "attack": 165,
+            "mods": [
+              {
+                "id": "frontload",
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "data_cow",
+            "perks": [
+              "frontload"
+            ]
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "maxHealth": 235,
+            "attack": 250,
+            "copies": 4,
+            "health": 235,
+            "templateId": "wasp",
+            "level": 2
+          },
+          {
+            "maxHealth": 235,
+            "templateId": "trex",
+            "attack": 265,
+            "copies": 2,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "health": 235
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "level": 3,
+            "templateId": "armor_pangolin",
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 8,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "id": "hardcoded"
+              }
+            ],
+            "health": 215,
+            "maxHealth": 215,
+            "attack": 185
+          }
+        ],
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.5193152812463229,
+        "id": "team_r13_1796663747622_azmqig",
+        "totalAtk": 1055,
+        "totalHp": 1060
+      },
       {
         "totalHp": 695,
         "timestamp": 1795872732810,
