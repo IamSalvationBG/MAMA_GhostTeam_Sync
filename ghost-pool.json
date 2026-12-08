@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1796677152474,
-  "lastSyncDate": "2026-12-07",
-  "totalReadsPerformed": 9256,
+  "lastSyncTimestamp": 1796759079096,
+  "lastSyncDate": "2026-12-08",
+  "totalReadsPerformed": 9365,
   "rounds": {
     "1": [
       {
@@ -21725,6 +21725,81 @@
         "timestamp": 1791814119605,
         "id": "team_r4_1791814119605_cjfcj3",
         "randomSeed": 0.7985968753962887
+      },
+      {
+        "id": "team_r4_1791899589310_ndhscr",
+        "timestamp": 1791899589310,
+        "slots": [
+          {
+            "level": 1,
+            "templateId": "weapon_proxy",
+            "health": 50,
+            "maxHealth": 50,
+            "attack": 65,
+            "copies": 2
+          },
+          {
+            "level": 2,
+            "health": 45,
+            "maxHealth": 45,
+            "copies": 3,
+            "attack": 50,
+            "templateId": "overclocker",
+            "perks": [
+              "trojan_load"
+            ],
+            "mods": [
+              {
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "bonusHealth": 0,
+                "name": "Trojan Load",
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "health": 35,
+            "level": 2,
+            "mods": [
+              {
+                "id": "trojan_load",
+                "bonusAttack": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "bonusHealth": 0
+              }
+            ],
+            "templateId": "relay_proxy",
+            "copies": 3,
+            "attack": 50,
+            "perks": [
+              "trojan_load"
+            ],
+            "maxHealth": 35
+          },
+          {
+            "health": 40,
+            "templateId": "trojan_distributor",
+            "level": 1,
+            "attack": 40,
+            "copies": 2,
+            "maxHealth": 40
+          },
+          {
+            "templateId": "goldfish",
+            "level": 1,
+            "maxHealth": 30,
+            "health": 30,
+            "attack": 30,
+            "copies": 1
+          }
+        ],
+        "name": "Spicy Marshmallow",
+        "round": 4,
+        "totalHp": 200,
+        "randomSeed": 0.6836122928051716,
+        "totalAtk": 235
       }
     ],
     "5": [
@@ -27309,6 +27384,57 @@
         "id": "team_r5_1791977155693_tammiv",
         "round": 5,
         "randomSeed": 0.5224051638092865
+      },
+      {
+        "id": "team_r5_1792032049615_lnwhs1",
+        "slots": [
+          {
+            "templateId": "data_miner",
+            "copies": 1,
+            "attack": 40,
+            "level": 1,
+            "health": 60,
+            "maxHealth": 60
+          },
+          {
+            "health": 35,
+            "level": 2,
+            "templateId": "buffer_bug",
+            "copies": 3,
+            "attack": 20,
+            "maxHealth": 35
+          },
+          {
+            "attack": 25,
+            "copies": 2,
+            "health": 105,
+            "templateId": "tank",
+            "level": 1,
+            "maxHealth": 105
+          },
+          {
+            "templateId": "armor_pangolin",
+            "maxHealth": 55,
+            "copies": 1,
+            "attack": 20,
+            "level": 1,
+            "health": 55
+          },
+          {
+            "copies": 1,
+            "attack": 20,
+            "maxHealth": 65,
+            "health": 65,
+            "level": 1,
+            "templateId": "goldfish"
+          }
+        ],
+        "name": "Frenetic Badger",
+        "timestamp": 1792032049615,
+        "totalAtk": 125,
+        "randomSeed": 0.9052656819854069,
+        "round": 5,
+        "totalHp": 320
       }
     ],
     "6": [
