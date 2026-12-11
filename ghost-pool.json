@@ -1,10 +1,67 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1796856280074,
-  "lastSyncDate": "2026-12-09",
-  "totalReadsPerformed": 9475,
+  "lastSyncTimestamp": 1796949382610,
+  "lastSyncDate": "2026-12-11",
+  "totalReadsPerformed": 9597,
   "rounds": {
     "1": [
+      {
+        "randomSeed": 0.40176279800440107,
+        "slots": [
+          {
+            "maxHealth": 25,
+            "attack": 35,
+            "templateId": "weapon_proxy",
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "health": 25,
+            "copies": 1
+          },
+          {
+            "templateId": "turret_program",
+            "health": 20,
+            "copies": 1,
+            "maxHealth": 20,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "attack": 30
+          },
+          {
+            "copies": 1,
+            "health": 35,
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "attack": 45,
+            "maxHealth": 35,
+            "templateId": "byte_donor"
+          },
+          {
+            "maxHealth": 25,
+            "foil": "foil_neon_pulse",
+            "copies": 1,
+            "health": 25,
+            "attack": 35,
+            "level": 1,
+            "templateId": "relay_proxy"
+          },
+          {
+            "attack": 30,
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "maxHealth": 30,
+            "copies": 1,
+            "health": 30,
+            "templateId": "goldfish"
+          }
+        ],
+        "totalHp": 135,
+        "timestamp": 1796863143817,
+        "teamFoilId": "foil_neon_pulse",
+        "round": 1,
+        "totalAtk": 175,
+        "id": "team_r1_1796863143817_rbdjzd",
+        "name": "Sarcastic Potato"
+      },
       {
         "name": "Sloppy Waffle",
         "timestamp": 1796662258015,
@@ -4899,53 +4956,66 @@
             "health": 25
           }
         ]
-      },
-      {
-        "name": "Spicy Marshmallow",
-        "slots": [
-          {
-            "attack": 20,
-            "copies": 2,
-            "health": 20,
-            "level": 1,
-            "maxHealth": 20,
-            "templateId": "turret_program"
-          },
-          {
-            "templateId": "data_miner",
-            "health": 30,
-            "level": 1,
-            "copies": 1,
-            "maxHealth": 30,
-            "attack": 40
-          },
-          null,
-          {
-            "level": 1,
-            "maxHealth": 25,
-            "health": 25,
-            "copies": 1,
-            "templateId": "glitch_rat",
-            "attack": 15
-          },
-          {
-            "health": 30,
-            "level": 1,
-            "copies": 1,
-            "templateId": "goldfish",
-            "maxHealth": 30,
-            "attack": 20
-          }
-        ],
-        "id": "team_r1_1792005083998_524c1j",
-        "timestamp": 1792005083998,
-        "totalAtk": 95,
-        "totalHp": 105,
-        "randomSeed": 0.40648489881603844,
-        "round": 1
       }
     ],
     "2": [
+      {
+        "name": "Sarcastic Potato",
+        "round": 2,
+        "totalHp": 130,
+        "totalAtk": 165,
+        "slots": [
+          {
+            "attack": 35,
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "templateId": "weapon_proxy",
+            "maxHealth": 25,
+            "copies": 1,
+            "health": 25
+          },
+          {
+            "attack": 30,
+            "foil": "foil_neon_pulse",
+            "copies": 1,
+            "maxHealth": 20,
+            "templateId": "turret_program",
+            "level": 1,
+            "health": 20
+          },
+          {
+            "copies": 1,
+            "health": 25,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "templateId": "rootkit_loader",
+            "attack": 30,
+            "maxHealth": 25
+          },
+          {
+            "health": 25,
+            "copies": 1,
+            "templateId": "relay_proxy",
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "attack": 35,
+            "maxHealth": 25
+          },
+          {
+            "maxHealth": 35,
+            "copies": 2,
+            "foil": "foil_neon_pulse",
+            "health": 35,
+            "templateId": "goldfish",
+            "attack": 35,
+            "level": 1
+          }
+        ],
+        "randomSeed": 0.9000131488895383,
+        "id": "team_r2_1796863289707_rywl8d",
+        "timestamp": 1796863289707,
+        "teamFoilId": "foil_neon_pulse"
+      },
       {
         "randomSeed": 0.42085727148779917,
         "teamFoilId": "foil_neon_pulse",
@@ -10366,84 +10436,66 @@
           }
         ],
         "randomSeed": 0.31481422952364224
-      },
-      {
-        "slots": [
-          {
-            "maxHealth": 25,
-            "copies": 1,
-            "attack": 35,
-            "health": 25,
-            "level": 1,
-            "templateId": "weapon_proxy"
-          },
-          {
-            "copies": 1,
-            "templateId": "crypto_staker",
-            "level": 1,
-            "attack": 25,
-            "health": 35,
-            "maxHealth": 35
-          },
-          {
-            "copies": 1,
-            "level": 1,
-            "templateId": "byte_donor",
-            "maxHealth": 45,
-            "attack": 35,
-            "health": 45
-          },
-          {
-            "perks": [
-              "trojan_load"
-            ],
-            "level": 1,
-            "health": 35,
-            "attack": 15,
-            "templateId": "glitch_rat",
-            "copies": 1,
-            "mods": [
-              {
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "bonusAttack": 0,
-                "name": "Trojan Load",
-                "bonusHealth": 0,
-                "id": "trojan_load"
-              }
-            ],
-            "maxHealth": 35
-          },
-          {
-            "perks": [
-              "trojan_load"
-            ],
-            "copies": 1,
-            "templateId": "relay_proxy",
-            "level": 1,
-            "mods": [
-              {
-                "name": "Trojan Load",
-                "bonusHealth": 0,
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "id": "trojan_load",
-                "bonusAttack": 0
-              }
-            ],
-            "maxHealth": 35,
-            "health": 35,
-            "attack": 25
-          }
-        ],
-        "randomSeed": 0.41418334109546295,
-        "name": "Psychic Marmot",
-        "round": 2,
-        "id": "team_r2_1791806200079_h5m27d",
-        "timestamp": 1791806200079,
-        "totalHp": 175,
-        "totalAtk": 135
       }
     ],
     "3": [
+      {
+        "randomSeed": 0.038669553657716516,
+        "slots": [
+          {
+            "maxHealth": 25,
+            "attack": 35,
+            "templateId": "vacuum",
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "health": 25,
+            "copies": 2
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "copies": 1,
+            "health": 25,
+            "maxHealth": 25,
+            "templateId": "rootkit_loader",
+            "attack": 30,
+            "level": 1
+          },
+          {
+            "maxHealth": 30,
+            "copies": 1,
+            "templateId": "berserk_node",
+            "foil": "foil_neon_pulse",
+            "health": 30,
+            "attack": 15,
+            "level": 1
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "attack": 35,
+            "maxHealth": 35,
+            "templateId": "goldfish",
+            "copies": 2,
+            "level": 1,
+            "health": 35
+          },
+          {
+            "copies": 1,
+            "foil": "foil_neon_pulse",
+            "health": 25,
+            "maxHealth": 25,
+            "level": 1,
+            "attack": 35,
+            "templateId": "relay_proxy"
+          }
+        ],
+        "id": "team_r3_1796863400600_kqt55n",
+        "round": 3,
+        "teamFoilId": "foil_neon_pulse",
+        "totalHp": 140,
+        "name": "Sarcastic Potato",
+        "totalAtk": 150,
+        "timestamp": 1796863400600
+      },
       {
         "id": "team_r3_1796662490291_6w4lkw",
         "randomSeed": 0.769813687340802,
@@ -15973,60 +16025,66 @@
         "name": "Furious Waffle",
         "id": "team_r3_1791994635614_dto5k6",
         "round": 3
-      },
-      {
-        "totalHp": 195,
-        "round": 3,
-        "randomSeed": 0.2506901468266849,
-        "totalAtk": 195,
-        "name": "Deranged Muffin",
-        "slots": [
-          {
-            "health": 40,
-            "level": 2,
-            "templateId": "network_patcher",
-            "maxHealth": 40,
-            "copies": 3,
-            "attack": 45
-          },
-          {
-            "health": 20,
-            "level": 1,
-            "copies": 1,
-            "attack": 30,
-            "maxHealth": 20,
-            "templateId": "vacuum"
-          },
-          {
-            "attack": 50,
-            "copies": 1,
-            "maxHealth": 55,
-            "templateId": "berserk_node",
-            "level": 1,
-            "health": 55
-          },
-          {
-            "templateId": "goldfish",
-            "health": 55,
-            "maxHealth": 55,
-            "level": 2,
-            "copies": 4,
-            "attack": 45
-          },
-          {
-            "copies": 1,
-            "level": 1,
-            "attack": 25,
-            "maxHealth": 25,
-            "health": 25,
-            "templateId": "relay_proxy"
-          }
-        ],
-        "id": "team_r3_1791622556995_gykxfo",
-        "timestamp": 1791622556995
       }
     ],
     "4": [
+      {
+        "slots": [
+          {
+            "health": 35,
+            "level": 1,
+            "copies": 2,
+            "maxHealth": 35,
+            "attack": 35,
+            "templateId": "vacuum",
+            "foil": "foil_neon_pulse"
+          },
+          {
+            "health": 35,
+            "maxHealth": 35,
+            "copies": 2,
+            "level": 1,
+            "templateId": "berserk_node",
+            "attack": 20,
+            "foil": "foil_neon_pulse"
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "copies": 3,
+            "health": 40,
+            "level": 2,
+            "templateId": "goldfish",
+            "attack": 40,
+            "maxHealth": 40
+          },
+          {
+            "templateId": "trojan_exe",
+            "foil": "foil_neon_pulse",
+            "maxHealth": 50,
+            "copies": 1,
+            "health": 50,
+            "attack": 35,
+            "level": 1
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "attack": 35,
+            "templateId": "relay_proxy",
+            "level": 1,
+            "copies": 1,
+            "maxHealth": 25,
+            "health": 25
+          }
+        ],
+        "teamFoilId": "foil_neon_pulse",
+        "timestamp": 1796863631519,
+        "totalAtk": 165,
+        "round": 4,
+        "totalHp": 185,
+        "randomSeed": 0.36726102182073694,
+        "id": "team_r4_1796863631519_2us7v5",
+        "name": "Sarcastic Potato"
+      },
       {
         "slots": [
           {
@@ -21725,84 +21783,66 @@
         "timestamp": 1791814119605,
         "id": "team_r4_1791814119605_cjfcj3",
         "randomSeed": 0.7985968753962887
-      },
-      {
-        "id": "team_r4_1791899589310_ndhscr",
-        "timestamp": 1791899589310,
-        "slots": [
-          {
-            "level": 1,
-            "templateId": "weapon_proxy",
-            "health": 50,
-            "maxHealth": 50,
-            "attack": 65,
-            "copies": 2
-          },
-          {
-            "level": 2,
-            "health": 45,
-            "maxHealth": 45,
-            "copies": 3,
-            "attack": 50,
-            "templateId": "overclocker",
-            "perks": [
-              "trojan_load"
-            ],
-            "mods": [
-              {
-                "id": "trojan_load",
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "bonusHealth": 0,
-                "name": "Trojan Load",
-                "bonusAttack": 0
-              }
-            ]
-          },
-          {
-            "health": 35,
-            "level": 2,
-            "mods": [
-              {
-                "id": "trojan_load",
-                "bonusAttack": 0,
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "name": "Trojan Load",
-                "bonusHealth": 0
-              }
-            ],
-            "templateId": "relay_proxy",
-            "copies": 3,
-            "attack": 50,
-            "perks": [
-              "trojan_load"
-            ],
-            "maxHealth": 35
-          },
-          {
-            "health": 40,
-            "templateId": "trojan_distributor",
-            "level": 1,
-            "attack": 40,
-            "copies": 2,
-            "maxHealth": 40
-          },
-          {
-            "templateId": "goldfish",
-            "level": 1,
-            "maxHealth": 30,
-            "health": 30,
-            "attack": 30,
-            "copies": 1
-          }
-        ],
-        "name": "Spicy Marshmallow",
-        "round": 4,
-        "totalHp": 200,
-        "randomSeed": 0.6836122928051716,
-        "totalAtk": 235
       }
     ],
     "5": [
+      {
+        "totalHp": 200,
+        "timestamp": 1796863730857,
+        "name": "Sarcastic Potato",
+        "id": "team_r5_1796863730857_b96kxb",
+        "randomSeed": 0.27343561230899993,
+        "slots": [
+          {
+            "level": 1,
+            "health": 35,
+            "copies": 2,
+            "templateId": "vacuum",
+            "maxHealth": 35,
+            "foil": "foil_neon_pulse",
+            "attack": 35
+          },
+          {
+            "level": 1,
+            "templateId": "berserk_node",
+            "attack": 30,
+            "maxHealth": 35,
+            "health": 35,
+            "foil": "foil_neon_pulse",
+            "copies": 2
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "attack": 45,
+            "copies": 4,
+            "level": 2,
+            "health": 45,
+            "templateId": "goldfish",
+            "maxHealth": 45
+          },
+          {
+            "maxHealth": 55,
+            "health": 55,
+            "copies": 2,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "templateId": "trojan_exe",
+            "attack": 50
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 30,
+            "health": 30,
+            "copies": 2,
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "attack": 40
+          }
+        ],
+        "round": 5,
+        "teamFoilId": "foil_neon_pulse",
+        "totalAtk": 200
+      },
       {
         "name": "Sloppy Waffle",
         "totalHp": 175,
@@ -27438,6 +27478,75 @@
       }
     ],
     "6": [
+      {
+        "teamFoilId": "foil_neon_pulse",
+        "randomSeed": 0.4148707566311709,
+        "timestamp": 1796863905818,
+        "totalAtk": 210,
+        "slots": [
+          {
+            "copies": 2,
+            "foil": "foil_neon_pulse",
+            "health": 35,
+            "level": 1,
+            "templateId": "vacuum",
+            "attack": 35,
+            "maxHealth": 35
+          },
+          {
+            "level": 2,
+            "health": 40,
+            "copies": 3,
+            "foil": "foil_neon_pulse",
+            "attack": 35,
+            "templateId": "berserk_node",
+            "maxHealth": 40,
+            "perks": [
+              "temp_buffer"
+            ],
+            "mods": [
+              {
+                "id": "temp_buffer",
+                "bonusHealth": 0,
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "name": "Temp Buffer",
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "health": 45,
+            "maxHealth": 45,
+            "copies": 4,
+            "level": 2,
+            "templateId": "goldfish",
+            "foil": "foil_neon_pulse",
+            "attack": 45
+          },
+          {
+            "copies": 2,
+            "health": 55,
+            "maxHealth": 55,
+            "foil": "foil_neon_pulse",
+            "level": 1,
+            "attack": 50,
+            "templateId": "trojan_exe"
+          },
+          {
+            "health": 35,
+            "level": 2,
+            "copies": 3,
+            "templateId": "relay_proxy",
+            "attack": 45,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 35
+          }
+        ],
+        "name": "Sarcastic Potato",
+        "totalHp": 210,
+        "id": "team_r6_1796863905818_sxa28s",
+        "round": 6
+      },
       {
         "name": "Sloppy Waffle",
         "timestamp": 1796662934567,
@@ -33508,67 +33617,90 @@
             "level": 1
           }
         ]
-      },
-      {
-        "totalHp": 285,
-        "arenaSkinId": "arena_villa_straylight",
-        "name": "Turbo Waffle",
-        "slots": [
-          {
-            "maxHealth": 60,
-            "foil": "foil_prismatic",
-            "templateId": "bsod",
-            "copies": 1,
-            "level": 1,
-            "health": 60,
-            "attack": 70
-          },
-          {
-            "foil": "foil_prismatic",
-            "attack": 40,
-            "copies": 5,
-            "templateId": "vanguard_feeder",
-            "maxHealth": 50,
-            "health": 50,
-            "level": 2
-          },
-          {
-            "level": 2,
-            "copies": 3,
-            "foil": "foil_prismatic",
-            "health": 50,
-            "maxHealth": 50,
-            "attack": 40,
-            "templateId": "spam_pigeon"
-          },
-          {
-            "templateId": "trojan_exe",
-            "foil": "foil_prismatic",
-            "attack": 75,
-            "copies": 3,
-            "health": 90,
-            "level": 2,
-            "maxHealth": 90
-          },
-          {
-            "copies": 2,
-            "health": 35,
-            "foil": "foil_prismatic",
-            "templateId": "rootkit_loader",
-            "maxHealth": 35,
-            "level": 1,
-            "attack": 25
-          }
-        ],
-        "totalAtk": 250,
-        "teamFoilId": "foil_prismatic",
-        "randomSeed": 0.6120612228538445,
-        "round": 6,
-        "timestamp": 1791999826919,
-        "id": "team_r6_1791999826919_3tzgkc"
       }
     ],
     "7": [
+      {
+        "totalAtk": 215,
+        "name": "Sarcastic Potato",
+        "randomSeed": 0.5668677667479893,
+        "totalHp": 215,
+        "id": "team_r7_1796864097502_foawb5",
+        "teamFoilId": "foil_neon_pulse",
+        "round": 7,
+        "slots": [
+          {
+            "copies": 2,
+            "foil": "foil_neon_pulse",
+            "health": 35,
+            "maxHealth": 35,
+            "level": 1,
+            "templateId": "vacuum",
+            "attack": 35
+          },
+          {
+            "attack": 35,
+            "perks": [
+              "temp_buffer"
+            ],
+            "foil": "foil_neon_pulse",
+            "copies": 3,
+            "health": 40,
+            "templateId": "berserk_node",
+            "maxHealth": 40,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "name": "Temp Buffer",
+                "bonusAttack": 0
+              }
+            ],
+            "level": 2
+          },
+          {
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "self_replicating_code",
+                "bonusAttack": 0,
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "name": "Self Replicating Code"
+              }
+            ],
+            "copies": 5,
+            "health": 50,
+            "attack": 50,
+            "templateId": "goldfish",
+            "level": 2,
+            "foil": "foil_neon_pulse",
+            "perks": [
+              "self_replicating_code"
+            ],
+            "maxHealth": 50
+          },
+          {
+            "attack": 50,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 55,
+            "health": 55,
+            "templateId": "trojan_exe",
+            "copies": 2
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 35,
+            "health": 35,
+            "copies": 3,
+            "level": 2,
+            "foil": "foil_neon_pulse",
+            "attack": 45
+          }
+        ],
+        "timestamp": 1796864097502
+      },
       {
         "slots": [
           {
@@ -39793,60 +39925,90 @@
         "randomSeed": 0.5606418974149147,
         "totalHp": 185,
         "timestamp": 1791508027773
-      },
-      {
-        "slots": [
-          {
-            "templateId": "drone_mosquito",
-            "health": 30,
-            "maxHealth": 30,
-            "copies": 1,
-            "level": 1,
-            "attack": 40
-          },
-          {
-            "level": 1,
-            "templateId": "defrag_otter",
-            "attack": 50,
-            "maxHealth": 50,
-            "copies": 2,
-            "health": 50
-          },
-          {
-            "attack": 50,
-            "level": 1,
-            "maxHealth": 40,
-            "copies": 1,
-            "health": 40,
-            "templateId": "david_exe"
-          },
-          {
-            "health": 55,
-            "maxHealth": 55,
-            "level": 2,
-            "attack": 65,
-            "templateId": "byte_donor",
-            "copies": 3
-          },
-          {
-            "attack": 75,
-            "templateId": "relay_proxy",
-            "maxHealth": 65,
-            "level": 2,
-            "copies": 4,
-            "health": 65
-          }
-        ],
-        "randomSeed": 0.9817305000763827,
-        "id": "team_r7_1791918962008_4torpl",
-        "name": "Feral Keyboard",
-        "totalHp": 240,
-        "totalAtk": 280,
-        "timestamp": 1791918962008,
-        "round": 7
       }
     ],
     "8": [
+      {
+        "name": "Sarcastic Potato",
+        "totalHp": 220,
+        "timestamp": 1796864201505,
+        "id": "team_r8_1796864201505_nq8l9l",
+        "teamFoilId": "foil_neon_pulse",
+        "round": 8,
+        "totalAtk": 220,
+        "slots": [
+          {
+            "templateId": "vacuum",
+            "health": 35,
+            "copies": 2,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 35,
+            "attack": 35
+          },
+          {
+            "perks": [
+              "temp_buffer"
+            ],
+            "foil": "foil_neon_pulse",
+            "attack": 35,
+            "maxHealth": 40,
+            "level": 2,
+            "mods": [
+              {
+                "id": "temp_buffer",
+                "bonusHealth": 0,
+                "name": "Temp Buffer",
+                "bonusAttack": 0,
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase."
+              }
+            ],
+            "templateId": "berserk_node",
+            "copies": 3,
+            "health": 40
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "attack": 50,
+            "perks": [
+              "self_replicating_code"
+            ],
+            "copies": 5,
+            "health": 50,
+            "templateId": "goldfish",
+            "level": 2,
+            "mods": [
+              {
+                "name": "Self Replicating Code",
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusAttack": 0,
+                "id": "self_replicating_code",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 50
+          },
+          {
+            "attack": 55,
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "maxHealth": 60,
+            "health": 60,
+            "templateId": "trojan_exe",
+            "copies": 3
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 35,
+            "health": 35,
+            "copies": 3,
+            "level": 2,
+            "foil": "foil_neon_pulse",
+            "attack": 45
+          }
+        ],
+        "randomSeed": 0.35454942799710054
+      },
       {
         "totalAtk": 445,
         "teamFoilId": "foil_neon_pulse",
@@ -46087,9 +46249,206 @@
         "totalAtk": 210,
         "name": "Hypnotic Badger",
         "randomSeed": 0.017952251059132895
+      },
+      {
+        "id": "team_r8_1791922449383_sob4s3",
+        "lastBattleTime": 1791991298118,
+        "battlesCount": 2,
+        "teamFoilId": "foil_matrix_rain",
+        "round": 8,
+        "totalHp": 295,
+        "wins": 0,
+        "randomSeed": 0.9865095018775993,
+        "totalAtk": 180,
+        "name": "Dramatic Pineapple",
+        "losses": 2,
+        "slots": [
+          {
+            "attack": 70,
+            "level": 2,
+            "foil": "foil_matrix_rain",
+            "copies": 3,
+            "health": 110,
+            "maxHealth": 110,
+            "templateId": "load_balancer"
+          },
+          {
+            "health": 50,
+            "copies": 1,
+            "templateId": "gandhi_exe",
+            "level": 1,
+            "maxHealth": 50,
+            "attack": 25,
+            "foil": "foil_matrix_rain"
+          },
+          {
+            "maxHealth": 40,
+            "health": 40,
+            "copies": 3,
+            "level": 2,
+            "templateId": "vanguard_feeder",
+            "foil": "foil_matrix_rain",
+            "attack": 30
+          },
+          {
+            "foil": "foil_matrix_rain",
+            "attack": 25,
+            "level": 1,
+            "copies": 2,
+            "templateId": "siphon_leech",
+            "maxHealth": 35,
+            "health": 35
+          },
+          {
+            "templateId": "armor_pangolin",
+            "foil": "foil_matrix_rain",
+            "copies": 3,
+            "health": 60,
+            "maxHealth": 60,
+            "attack": 30,
+            "level": 2
+          }
+        ],
+        "timestamp": 1791922449383
+      },
+      {
+        "totalAtk": 255,
+        "name": "Sleepy Cupcake",
+        "battlesCount": 1,
+        "timestamp": 1791929540315,
+        "totalHp": 355,
+        "wins": 0,
+        "losses": 1,
+        "randomSeed": 0.9912881475162955,
+        "id": "team_r8_1791929540315_78p6p4",
+        "round": 8,
+        "lastBattleTime": 1792000687522,
+        "slots": [
+          {
+            "copies": 3,
+            "templateId": "trojan_exe",
+            "health": 65,
+            "maxHealth": 65,
+            "level": 2,
+            "attack": 50
+          },
+          {
+            "attack": 80,
+            "copies": 3,
+            "level": 2,
+            "maxHealth": 100,
+            "health": 100,
+            "templateId": "relay_proxy"
+          },
+          {
+            "attack": 60,
+            "templateId": "armor_pangolin",
+            "level": 2,
+            "health": 90,
+            "copies": 3,
+            "maxHealth": 90
+          },
+          {
+            "templateId": "trojan_distributor",
+            "attack": 20,
+            "maxHealth": 45,
+            "copies": 1,
+            "level": 1,
+            "health": 45
+          },
+          {
+            "copies": 4,
+            "health": 55,
+            "level": 2,
+            "templateId": "goldfish",
+            "maxHealth": 55,
+            "attack": 45
+          }
+        ]
       }
     ],
     "9": [
+      {
+        "slots": [
+          {
+            "health": 35,
+            "maxHealth": 35,
+            "copies": 2,
+            "level": 1,
+            "templateId": "vacuum",
+            "foil": "foil_neon_pulse",
+            "attack": 35
+          },
+          {
+            "mods": [
+              {
+                "name": "Temp Buffer",
+                "bonusHealth": 0,
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 40,
+            "perks": [
+              "temp_buffer"
+            ],
+            "templateId": "berserk_node",
+            "attack": 35,
+            "foil": "foil_neon_pulse",
+            "copies": 3,
+            "level": 2,
+            "health": 40
+          },
+          {
+            "level": 3,
+            "foil": "foil_neon_pulse",
+            "health": 85,
+            "copies": 6,
+            "maxHealth": 85,
+            "perks": [
+              "self_replicating_code"
+            ],
+            "mods": [
+              {
+                "id": "self_replicating_code",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Self Replicating Code",
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use."
+              }
+            ],
+            "templateId": "goldfish",
+            "attack": 85
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "copies": 3,
+            "health": 60,
+            "maxHealth": 60,
+            "templateId": "trojan_exe",
+            "attack": 55,
+            "level": 2
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "maxHealth": 35,
+            "attack": 45,
+            "copies": 3,
+            "templateId": "relay_proxy",
+            "level": 2,
+            "health": 35
+          }
+        ],
+        "timestamp": 1796864312273,
+        "round": 9,
+        "randomSeed": 0.812091248325679,
+        "totalHp": 255,
+        "name": "Sarcastic Potato",
+        "totalAtk": 255,
+        "teamFoilId": "foil_neon_pulse",
+        "id": "team_r9_1796864312273_r8qj0b"
+      },
       {
         "slots": [
           {
@@ -52255,6 +52614,87 @@
       }
     ],
     "10": [
+      {
+        "slots": [
+          {
+            "attack": 40,
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "copies": 3,
+            "health": 40,
+            "templateId": "vacuum",
+            "maxHealth": 40
+          },
+          {
+            "copies": 3,
+            "health": 40,
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "attack": 35,
+            "templateId": "berserk_node",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "bonusAttack": 0,
+                "name": "Temp Buffer"
+              }
+            ],
+            "perks": [
+              "temp_buffer"
+            ],
+            "maxHealth": 40
+          },
+          {
+            "templateId": "goldfish",
+            "mods": [
+              {
+                "id": "self_replicating_code",
+                "name": "Self Replicating Code",
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "self_replicating_code"
+            ],
+            "attack": 85,
+            "maxHealth": 85,
+            "level": 3,
+            "foil": "foil_neon_pulse",
+            "health": 85,
+            "copies": 6
+          },
+          {
+            "templateId": "trojan_exe",
+            "copies": 3,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 60,
+            "health": 60,
+            "attack": 55,
+            "level": 2
+          },
+          {
+            "copies": 4,
+            "health": 40,
+            "maxHealth": 40,
+            "level": 2,
+            "foil": "foil_neon_pulse",
+            "attack": 50,
+            "templateId": "relay_proxy"
+          }
+        ],
+        "id": "team_r10_1796864416070_73i1jv",
+        "randomSeed": 0.9418928680266238,
+        "totalAtk": 265,
+        "teamFoilId": "foil_neon_pulse",
+        "round": 10,
+        "totalHp": 265,
+        "timestamp": 1796864416070,
+        "name": "Sarcastic Potato"
+      },
       {
         "totalAtk": 685,
         "id": "team_r10_1796663459855_yiod6m",
@@ -58564,6 +59004,75 @@
       }
     ],
     "11": [
+      {
+        "round": 11,
+        "name": "Sarcastic Potato",
+        "teamFoilId": "foil_neon_pulse",
+        "timestamp": 1796864569433,
+        "randomSeed": 0.8659814545953759,
+        "slots": [
+          {
+            "attack": 40,
+            "templateId": "vacuum",
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "maxHealth": 40,
+            "copies": 3,
+            "health": 40
+          },
+          {
+            "maxHealth": 60,
+            "foil": "foil_neon_pulse",
+            "attack": 50,
+            "level": 2,
+            "copies": 3,
+            "templateId": "bouncer_exe",
+            "health": 60
+          },
+          {
+            "templateId": "goldfish",
+            "attack": 85,
+            "maxHealth": 85,
+            "perks": [
+              "self_replicating_code"
+            ],
+            "health": 85,
+            "foil": "foil_neon_pulse",
+            "copies": 6,
+            "level": 3,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "name": "Self Replicating Code",
+                "id": "self_replicating_code"
+              }
+            ]
+          },
+          {
+            "attack": 55,
+            "foil": "foil_neon_pulse",
+            "templateId": "trojan_exe",
+            "copies": 3,
+            "maxHealth": 60,
+            "level": 2,
+            "health": 60
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 40,
+            "copies": 4,
+            "foil": "foil_neon_pulse",
+            "health": 40,
+            "level": 2,
+            "attack": 50
+          }
+        ],
+        "totalHp": 285,
+        "totalAtk": 280,
+        "id": "team_r11_1796864569433_e6ji1t"
+      },
       {
         "id": "team_r11_1796663567651_7sct3w",
         "totalHp": 810,
@@ -65207,6 +65716,75 @@
       }
     ],
     "12": [
+      {
+        "round": 12,
+        "id": "team_r12_1796864720600_sjk32l",
+        "slots": [
+          {
+            "health": 40,
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 40,
+            "foil": "foil_neon_pulse",
+            "templateId": "action_jackson",
+            "attack": 20
+          },
+          {
+            "level": 2,
+            "attack": 50,
+            "foil": "foil_neon_pulse",
+            "health": 60,
+            "maxHealth": 60,
+            "copies": 3,
+            "templateId": "bouncer_exe"
+          },
+          {
+            "health": 95,
+            "copies": 8,
+            "maxHealth": 95,
+            "level": 3,
+            "templateId": "goldfish",
+            "mods": [
+              {
+                "name": "Self Replicating Code",
+                "id": "self_replicating_code",
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusAttack": 0
+              }
+            ],
+            "attack": 95,
+            "foil": "foil_neon_pulse",
+            "perks": [
+              "self_replicating_code"
+            ]
+          },
+          {
+            "copies": 4,
+            "health": 40,
+            "templateId": "relay_proxy",
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "attack": 50,
+            "maxHealth": 40
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "copies": 3,
+            "health": 40,
+            "maxHealth": 40,
+            "attack": 40,
+            "templateId": "vacuum",
+            "level": 2
+          }
+        ],
+        "name": "Sarcastic Potato",
+        "randomSeed": 0.3693858306175142,
+        "totalHp": 275,
+        "timestamp": 1796864720600,
+        "teamFoilId": "foil_neon_pulse",
+        "totalAtk": 255
+      },
       {
         "name": "Sloppy Waffle",
         "totalAtk": 930,
@@ -72676,6 +73254,75 @@
     ],
     "13": [
       {
+        "name": "Sarcastic Potato",
+        "round": 13,
+        "totalAtk": 265,
+        "totalHp": 285,
+        "slots": [
+          {
+            "level": 1,
+            "health": 50,
+            "copies": 1,
+            "foil": "foil_neon_pulse",
+            "templateId": "crash_dump_exe",
+            "attack": 30,
+            "maxHealth": 50
+          },
+          {
+            "attack": 50,
+            "foil": "foil_neon_pulse",
+            "level": 2,
+            "health": 60,
+            "copies": 3,
+            "maxHealth": 60,
+            "templateId": "bouncer_exe"
+          },
+          {
+            "attack": 95,
+            "templateId": "goldfish",
+            "mods": [
+              {
+                "id": "self_replicating_code",
+                "bonusAttack": 0,
+                "name": "Self Replicating Code",
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "self_replicating_code"
+            ],
+            "copies": 8,
+            "health": 95,
+            "foil": "foil_neon_pulse",
+            "maxHealth": 95,
+            "level": 3
+          },
+          {
+            "health": 40,
+            "copies": 4,
+            "level": 2,
+            "maxHealth": 40,
+            "templateId": "relay_proxy",
+            "attack": 50,
+            "foil": "foil_neon_pulse"
+          },
+          {
+            "level": 2,
+            "attack": 40,
+            "maxHealth": 40,
+            "health": 40,
+            "copies": 3,
+            "templateId": "vacuum",
+            "foil": "foil_neon_pulse"
+          }
+        ],
+        "timestamp": 1796864837930,
+        "randomSeed": 0.10559281274990062,
+        "id": "team_r13_1796864837930_rl4yuf",
+        "teamFoilId": "foil_neon_pulse"
+      },
+      {
         "name": "Sloppy Waffle",
         "timestamp": 1796663747622,
         "round": 13,
@@ -79307,6 +79954,75 @@
       }
     ],
     "14": [
+      {
+        "id": "team_r14_1796864958252_cwbx17",
+        "totalAtk": 275,
+        "timestamp": 1796864958252,
+        "name": "Sarcastic Potato",
+        "totalHp": 295,
+        "round": 14,
+        "randomSeed": 0.13799781246664933,
+        "slots": [
+          {
+            "templateId": "crash_dump_exe",
+            "attack": 35,
+            "maxHealth": 55,
+            "level": 1,
+            "foil": "foil_neon_pulse",
+            "health": 55,
+            "copies": 2
+          },
+          {
+            "attack": 50,
+            "level": 2,
+            "maxHealth": 60,
+            "health": 60,
+            "copies": 3,
+            "templateId": "bouncer_exe",
+            "foil": "foil_neon_pulse"
+          },
+          {
+            "mods": [
+              {
+                "id": "self_replicating_code",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Self Replicating Code",
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use."
+              }
+            ],
+            "level": 3,
+            "maxHealth": 95,
+            "health": 95,
+            "copies": 8,
+            "foil": "foil_neon_pulse",
+            "templateId": "goldfish",
+            "perks": [
+              "self_replicating_code"
+            ],
+            "attack": 95
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 45,
+            "attack": 55,
+            "foil": "foil_neon_pulse",
+            "copies": 5,
+            "health": 45,
+            "level": 2
+          },
+          {
+            "maxHealth": 40,
+            "health": 40,
+            "copies": 3,
+            "templateId": "vacuum",
+            "level": 2,
+            "foil": "foil_neon_pulse",
+            "attack": 40
+          }
+        ],
+        "teamFoilId": "foil_neon_pulse"
+      },
       {
         "totalAtk": 670,
         "randomSeed": 0.4707367474813794,
@@ -86418,9 +87134,153 @@
         "totalHp": 475,
         "arenaSkinId": "arena_ruhr_valley",
         "name": "Chunky Meatloaf"
+      },
+      {
+        "randomSeed": 0.905026624808296,
+        "timestamp": 1791808916588,
+        "totalAtk": 435,
+        "round": 14,
+        "totalHp": 400,
+        "name": "Sassy Lobster",
+        "id": "team_r14_1791808916588_1mu62n",
+        "slots": [
+          {
+            "templateId": "bandwidth_spider",
+            "mods": [
+              {
+                "id": "hardcoded",
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "copies": 6,
+            "health": 110,
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 110,
+            "level": 3,
+            "attack": 120
+          },
+          {
+            "copies": 3,
+            "templateId": "spam_pigeon",
+            "health": 30,
+            "maxHealth": 30,
+            "attack": 30,
+            "level": 2
+          },
+          {
+            "health": 100,
+            "level": 3,
+            "copies": 6,
+            "templateId": "rootkit_loader",
+            "attack": 120,
+            "maxHealth": 100
+          },
+          {
+            "health": 60,
+            "level": 3,
+            "maxHealth": 60,
+            "copies": 6,
+            "perks": [
+              "trojan_load"
+            ],
+            "templateId": "glitch_rat",
+            "attack": 85,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "trojan_load",
+                "bonusAttack": 0,
+                "name": "Trojan Load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
+              }
+            ]
+          },
+          {
+            "attack": 80,
+            "level": 1,
+            "templateId": "golem",
+            "copies": 1,
+            "health": 100,
+            "maxHealth": 100
+          }
+        ]
       }
     ],
     "15": [
+      {
+        "totalAtk": 290,
+        "randomSeed": 0.8153098892278384,
+        "totalHp": 310,
+        "timestamp": 1796865084328,
+        "teamFoilId": "foil_neon_pulse",
+        "name": "Sarcastic Potato",
+        "slots": [
+          {
+            "foil": "foil_neon_pulse",
+            "templateId": "crash_dump_exe",
+            "copies": 3,
+            "maxHealth": 60,
+            "health": 60,
+            "level": 2,
+            "attack": 40
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "copies": 3,
+            "templateId": "bouncer_exe",
+            "maxHealth": 60,
+            "health": 60,
+            "attack": 50,
+            "level": 2
+          },
+          {
+            "level": 4,
+            "foil": "foil_neon_pulse",
+            "health": 100,
+            "maxHealth": 100,
+            "copies": 9,
+            "perks": [
+              "self_replicating_code"
+            ],
+            "templateId": "goldfish",
+            "attack": 100,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusAttack": 0,
+                "id": "self_replicating_code",
+                "name": "Self Replicating Code"
+              }
+            ]
+          },
+          {
+            "foil": "foil_neon_pulse",
+            "attack": 60,
+            "level": 3,
+            "copies": 6,
+            "templateId": "relay_proxy",
+            "health": 50,
+            "maxHealth": 50
+          },
+          {
+            "level": 2,
+            "attack": 40,
+            "maxHealth": 40,
+            "foil": "foil_neon_pulse",
+            "health": 40,
+            "copies": 3,
+            "templateId": "vacuum"
+          }
+        ],
+        "id": "team_r15_1796865084328_6j0tpt",
+        "round": 15
+      },
       {
         "name": "Berserk Penguin",
         "totalHp": 735,
