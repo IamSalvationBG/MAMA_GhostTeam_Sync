@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1796949382610,
-  "lastSyncDate": "2026-12-11",
-  "totalReadsPerformed": 9597,
+  "lastSyncTimestamp": 1797036473360,
+  "lastSyncDate": "2026-12-12",
+  "totalReadsPerformed": 9720,
   "rounds": {
     "1": [
       {
@@ -27475,6 +27475,57 @@
         "randomSeed": 0.9052656819854069,
         "round": 5,
         "totalHp": 320
+      },
+      {
+        "slots": [
+          {
+            "copies": 3,
+            "attack": 45,
+            "health": 75,
+            "level": 2,
+            "templateId": "byte_donor",
+            "maxHealth": 75
+          },
+          {
+            "templateId": "trojan_exe",
+            "level": 1,
+            "maxHealth": 50,
+            "health": 50,
+            "copies": 1,
+            "attack": 35
+          },
+          {
+            "health": 55,
+            "copies": 3,
+            "attack": 60,
+            "maxHealth": 55,
+            "templateId": "relay_proxy",
+            "level": 2
+          },
+          {
+            "level": 1,
+            "maxHealth": 45,
+            "health": 45,
+            "attack": 20,
+            "copies": 1,
+            "templateId": "trojan_distributor"
+          },
+          {
+            "level": 2,
+            "maxHealth": 50,
+            "attack": 40,
+            "copies": 3,
+            "health": 50,
+            "templateId": "goldfish"
+          }
+        ],
+        "totalAtk": 200,
+        "round": 5,
+        "timestamp": 1791929207427,
+        "randomSeed": 0.9688690455615169,
+        "id": "team_r5_1791929207427_mn3ymo",
+        "totalHp": 275,
+        "name": "Sleepy Cupcake"
       }
     ],
     "6": [
