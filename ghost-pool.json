@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1797036473360,
+  "lastSyncTimestamp": 1797117646638,
   "lastSyncDate": "2026-12-12",
-  "totalReadsPerformed": 9720,
+  "totalReadsPerformed": 9839,
   "rounds": {
     "1": [
       {
@@ -59052,6 +59052,57 @@
         "name": "Dramatic Pineapple",
         "losses": 1,
         "wins": 0
+      },
+      {
+        "id": "team_r10_1791920967342_cbjzkt",
+        "round": 10,
+        "name": "Crunchy Telescope",
+        "totalHp": 775,
+        "timestamp": 1791920967342,
+        "totalAtk": 820,
+        "randomSeed": 0.27586268957172744,
+        "slots": [
+          {
+            "attack": 145,
+            "copies": 9,
+            "templateId": "buffer_bug",
+            "maxHealth": 80,
+            "level": 4,
+            "health": 80
+          },
+          {
+            "level": 3,
+            "templateId": "defrag_otter",
+            "health": 180,
+            "copies": 8,
+            "attack": 75,
+            "maxHealth": 180
+          },
+          {
+            "maxHealth": 195,
+            "health": 195,
+            "templateId": "berserk_node",
+            "level": 1,
+            "attack": 170,
+            "copies": 1
+          },
+          {
+            "maxHealth": 85,
+            "health": 85,
+            "level": 1,
+            "copies": 1,
+            "templateId": "relay_proxy",
+            "attack": 125
+          },
+          {
+            "copies": 2,
+            "attack": 305,
+            "level": 1,
+            "health": 235,
+            "maxHealth": 235,
+            "templateId": "scrap_goat"
+          }
+        ]
       }
     ],
     "11": [
