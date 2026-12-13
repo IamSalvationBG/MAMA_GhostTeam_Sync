@@ -1,10 +1,61 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1797117646638,
-  "lastSyncDate": "2026-12-12",
-  "totalReadsPerformed": 9839,
+  "lastSyncTimestamp": 1797203137924,
+  "lastSyncDate": "2026-12-13",
+  "totalReadsPerformed": 9973,
   "rounds": {
     "1": [
+      {
+        "randomSeed": 0.5957505496709492,
+        "slots": [
+          {
+            "level": 1,
+            "maxHealth": 25,
+            "copies": 1,
+            "templateId": "weapon_proxy",
+            "health": 25,
+            "attack": 35
+          },
+          {
+            "copies": 1,
+            "health": 35,
+            "level": 1,
+            "attack": 35,
+            "templateId": "shield_proxy",
+            "maxHealth": 35
+          },
+          {
+            "templateId": "byte_donor",
+            "level": 1,
+            "copies": 1,
+            "health": 45,
+            "maxHealth": 45,
+            "attack": 45
+          },
+          {
+            "level": 1,
+            "maxHealth": 35,
+            "copies": 1,
+            "attack": 40,
+            "templateId": "malware_injector",
+            "health": 35
+          },
+          {
+            "maxHealth": 30,
+            "health": 30,
+            "templateId": "wasp",
+            "attack": 40,
+            "level": 1,
+            "copies": 1
+          }
+        ],
+        "round": 1,
+        "timestamp": 1797172687810,
+        "id": "team_r1_1797172687810_hepsqx",
+        "name": "Psychic Badger",
+        "totalHp": 170,
+        "totalAtk": 195
+      },
       {
         "randomSeed": 0.40176279800440107,
         "slots": [
@@ -4905,60 +4956,60 @@
         "name": "Cranky Rubberduck",
         "id": "team_r1_1791976975888_t1wcfk",
         "round": 1
-      },
-      {
-        "randomSeed": 0.4046487096821867,
-        "name": "Sloppy Sausage",
-        "totalHp": 155,
-        "id": "team_r1_1791845474756_uuckhj",
-        "totalAtk": 140,
-        "round": 1,
-        "timestamp": 1791845474756,
-        "slots": [
-          {
-            "level": 2,
-            "health": 40,
-            "maxHealth": 40,
-            "copies": 3,
-            "attack": 35,
-            "templateId": "network_patcher"
-          },
-          {
-            "level": 1,
-            "templateId": "trojan_distributor",
-            "attack": 20,
-            "copies": 1,
-            "health": 35,
-            "maxHealth": 35
-          },
-          {
-            "level": 1,
-            "templateId": "turret_program",
-            "maxHealth": 20,
-            "copies": 1,
-            "attack": 20,
-            "health": 20
-          },
-          {
-            "health": 35,
-            "maxHealth": 35,
-            "copies": 1,
-            "attack": 35,
-            "templateId": "byte_donor",
-            "level": 1
-          },
-          {
-            "templateId": "malware_injector",
-            "attack": 30,
-            "copies": 1,
-            "level": 1,
-            "maxHealth": 25,
-            "health": 25
-          }
-        ]
       }
     ],
     "2": [
+      {
+        "randomSeed": 0.3418966578397028,
+        "timestamp": 1797172768905,
+        "totalAtk": 165,
+        "slots": [
+          {
+            "health": 25,
+            "attack": 35,
+            "maxHealth": 25,
+            "copies": 1,
+            "level": 1,
+            "templateId": "weapon_proxy"
+          },
+          {
+            "templateId": "shield_proxy",
+            "maxHealth": 35,
+            "health": 35,
+            "attack": 35,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "maxHealth": 35,
+            "level": 1,
+            "attack": 25,
+            "health": 35,
+            "templateId": "glitch_rat",
+            "copies": 1
+          },
+          {
+            "maxHealth": 40,
+            "templateId": "goldfish",
+            "health": 40,
+            "attack": 30,
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "templateId": "wasp",
+            "health": 30,
+            "attack": 40,
+            "copies": 1,
+            "maxHealth": 30,
+            "level": 1
+          }
+        ],
+        "name": "Psychic Badger",
+        "id": "team_r2_1797172768905_1lmc5q",
+        "totalHp": 165,
+        "round": 2
+      },
       {
         "name": "Sarcastic Potato",
         "round": 2,
@@ -10385,60 +10436,60 @@
         "id": "team_r2_1791976851085_gtgu2d",
         "name": "Cranky Submarine",
         "timestamp": 1791976851085
-      },
-      {
-        "totalAtk": 125,
-        "name": "Microscopic Pigeon",
-        "id": "team_r2_1791985559124_zk8pzr",
-        "totalHp": 135,
-        "round": 2,
-        "timestamp": 1791985559124,
-        "slots": [
-          {
-            "attack": 20,
-            "templateId": "turret_program",
-            "maxHealth": 20,
-            "copies": 1,
-            "health": 20,
-            "level": 1
-          },
-          {
-            "templateId": "goldfish",
-            "copies": 1,
-            "maxHealth": 30,
-            "health": 30,
-            "level": 1,
-            "attack": 20
-          },
-          {
-            "attack": 25,
-            "templateId": "crypto_staker",
-            "copies": 1,
-            "health": 25,
-            "level": 1,
-            "maxHealth": 25
-          },
-          {
-            "health": 25,
-            "copies": 1,
-            "templateId": "relay_proxy",
-            "level": 1,
-            "attack": 25,
-            "maxHealth": 25
-          },
-          {
-            "level": 1,
-            "health": 35,
-            "maxHealth": 35,
-            "copies": 1,
-            "templateId": "overclocker",
-            "attack": 35
-          }
-        ],
-        "randomSeed": 0.31481422952364224
       }
     ],
     "3": [
+      {
+        "totalAtk": 165,
+        "slots": [
+          {
+            "level": 1,
+            "templateId": "weapon_proxy",
+            "copies": 1,
+            "health": 25,
+            "maxHealth": 25,
+            "attack": 35
+          },
+          {
+            "maxHealth": 35,
+            "level": 1,
+            "templateId": "shield_proxy",
+            "copies": 1,
+            "health": 35,
+            "attack": 35
+          },
+          {
+            "copies": 1,
+            "level": 1,
+            "attack": 25,
+            "health": 35,
+            "templateId": "glitch_rat",
+            "maxHealth": 35
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "attack": 30,
+            "maxHealth": 40,
+            "health": 40,
+            "templateId": "goldfish"
+          },
+          {
+            "level": 1,
+            "attack": 40,
+            "maxHealth": 30,
+            "health": 30,
+            "templateId": "wasp",
+            "copies": 1
+          }
+        ],
+        "id": "team_r3_1797172827812_j76y5b",
+        "randomSeed": 0.6699540231010843,
+        "round": 3,
+        "totalHp": 165,
+        "timestamp": 1797172827812,
+        "name": "Psychic Badger"
+      },
       {
         "randomSeed": 0.038669553657716516,
         "slots": [
@@ -15962,72 +16013,60 @@
         "wins": 0,
         "totalHp": 140,
         "totalAtk": 115
-      },
-      {
-        "slots": [
-          {
-            "templateId": "network_patcher",
-            "health": 40,
-            "maxHealth": 40,
-            "level": 2,
-            "copies": 3,
-            "attack": 35
-          },
-          {
-            "maxHealth": 20,
-            "health": 20,
-            "attack": 20,
-            "templateId": "turret_program",
-            "copies": 1,
-            "level": 1
-          },
-          {
-            "health": 30,
-            "level": 1,
-            "copies": 1,
-            "templateId": "data_miner",
-            "attack": 40,
-            "maxHealth": 30
-          },
-          {
-            "templateId": "byte_donor",
-            "maxHealth": 35,
-            "health": 35,
-            "attack": 35,
-            "copies": 1,
-            "level": 1
-          },
-          {
-            "health": 50,
-            "level": 2,
-            "maxHealth": 50,
-            "perks": [
-              "backup"
-            ],
-            "copies": 3,
-            "templateId": "relay_proxy",
-            "mods": [
-              {
-                "bonusAttack": 0,
-                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
-                "name": "Back up",
-                "bonusHealth": 0,
-                "id": "backup"
-              }
-            ],
-            "attack": 50
-          }
-        ],
-        "timestamp": 1791994635614,
-        "randomSeed": 0.24829364113482189,
-        "totalHp": 175,
-        "totalAtk": 180,
-        "name": "Furious Waffle",
-        "id": "team_r3_1791994635614_dto5k6",
-        "round": 3
       }
     ],
     "4": [
+      {
+        "round": 4,
+        "timestamp": 1797172964841,
+        "totalAtk": 255,
+        "totalHp": 255,
+        "name": "Psychic Badger",
+        "randomSeed": 0.8467510392228977,
+        "id": "team_r4_1797172964841_cz2sj2",
+        "slots": [
+          {
+            "templateId": "data_cow",
+            "attack": 25,
+            "health": 55,
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 55
+          },
+          {
+            "templateId": "drone_mosquito",
+            "maxHealth": 30,
+            "health": 30,
+            "attack": 40,
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "health": 40,
+            "attack": 35,
+            "maxHealth": 40,
+            "copies": 1,
+            "templateId": "goldfish",
+            "level": 1
+          },
+          {
+            "level": 1,
+            "maxHealth": 100,
+            "copies": 1,
+            "attack": 110,
+            "templateId": "armor_pangolin",
+            "health": 100
+          },
+          {
+            "health": 30,
+            "attack": 45,
+            "maxHealth": 30,
+            "copies": 1,
+            "templateId": "wasp",
+            "level": 1
+          }
+        ]
+      },
       {
         "slots": [
           {
@@ -21732,60 +21771,60 @@
         "round": 4,
         "timestamp": 1792032795515,
         "randomSeed": 0.7801576993318445
-      },
-      {
-        "slots": [
-          {
-            "attack": 30,
-            "level": 1,
-            "templateId": "gandhi_exe",
-            "copies": 1,
-            "maxHealth": 35,
-            "health": 35
-          },
-          {
-            "copies": 2,
-            "level": 1,
-            "maxHealth": 35,
-            "health": 35,
-            "templateId": "drone_mosquito",
-            "attack": 40
-          },
-          {
-            "copies": 2,
-            "level": 1,
-            "maxHealth": 45,
-            "health": 45,
-            "templateId": "david_exe",
-            "attack": 40
-          },
-          {
-            "copies": 3,
-            "level": 2,
-            "maxHealth": 40,
-            "health": 40,
-            "attack": 45,
-            "templateId": "turret_program"
-          },
-          {
-            "templateId": "relay_proxy",
-            "copies": 1,
-            "level": 1,
-            "health": 60,
-            "maxHealth": 60,
-            "attack": 55
-          }
-        ],
-        "name": "Drunken Bagpipe",
-        "totalAtk": 210,
-        "round": 4,
-        "totalHp": 215,
-        "timestamp": 1791814119605,
-        "id": "team_r4_1791814119605_cjfcj3",
-        "randomSeed": 0.7985968753962887
       }
     ],
     "5": [
+      {
+        "randomSeed": 0.3026705447179836,
+        "timestamp": 1797173087941,
+        "id": "team_r5_1797173087941_yb83tb",
+        "totalAtk": 255,
+        "slots": [
+          {
+            "templateId": "data_cow",
+            "level": 1,
+            "maxHealth": 55,
+            "copies": 1,
+            "health": 55,
+            "attack": 25
+          },
+          {
+            "templateId": "bouncer_exe",
+            "level": 1,
+            "maxHealth": 70,
+            "copies": 1,
+            "health": 70,
+            "attack": 40
+          },
+          {
+            "health": 100,
+            "attack": 110,
+            "copies": 1,
+            "templateId": "armor_pangolin",
+            "maxHealth": 100,
+            "level": 1
+          },
+          {
+            "templateId": "wasp",
+            "health": 30,
+            "attack": 45,
+            "copies": 1,
+            "maxHealth": 30,
+            "level": 1
+          },
+          {
+            "health": 40,
+            "attack": 35,
+            "copies": 1,
+            "templateId": "goldfish",
+            "maxHealth": 40,
+            "level": 1
+          }
+        ],
+        "round": 5,
+        "totalHp": 295,
+        "name": "Psychic Badger"
+      },
       {
         "totalHp": 200,
         "timestamp": 1796863730857,
@@ -27529,6 +27568,57 @@
       }
     ],
     "6": [
+      {
+        "totalHp": 310,
+        "timestamp": 1797173152096,
+        "name": "Psychic Badger",
+        "round": 6,
+        "randomSeed": 0.1982745707017981,
+        "id": "team_r6_1797173152096_nw7qsv",
+        "totalAtk": 330,
+        "slots": [
+          {
+            "maxHealth": 55,
+            "health": 55,
+            "attack": 25,
+            "templateId": "data_cow",
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "maxHealth": 85,
+            "copies": 2,
+            "health": 85,
+            "level": 1,
+            "templateId": "bouncer_exe",
+            "attack": 115
+          },
+          {
+            "templateId": "armor_pangolin",
+            "health": 100,
+            "maxHealth": 100,
+            "attack": 110,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "attack": 45,
+            "maxHealth": 30,
+            "templateId": "wasp",
+            "health": 30
+          },
+          {
+            "maxHealth": 40,
+            "copies": 1,
+            "health": 40,
+            "attack": 35,
+            "level": 1,
+            "templateId": "goldfish"
+          }
+        ]
+      },
       {
         "teamFoilId": "foil_neon_pulse",
         "randomSeed": 0.4148707566311709,
@@ -33613,64 +33703,72 @@
             "attack": 35
           }
         ]
-      },
-      {
-        "timestamp": 1791922205680,
-        "lastBattleTime": 1791999960548,
-        "losses": 0,
-        "round": 6,
-        "id": "team_r6_1791922205680_hea525",
-        "name": "Crispy Sandwich",
-        "wins": 1,
-        "randomSeed": 0.6015011903364225,
-        "totalHp": 425,
-        "totalAtk": 375,
-        "battlesCount": 1,
-        "slots": [
-          {
-            "health": 65,
-            "copies": 1,
-            "maxHealth": 65,
-            "level": 1,
-            "attack": 65,
-            "templateId": "crypto_staker"
-          },
-          {
-            "copies": 1,
-            "templateId": "buffer_bug",
-            "health": 25,
-            "maxHealth": 25,
-            "attack": 20,
-            "level": 1
-          },
-          {
-            "maxHealth": 105,
-            "attack": 50,
-            "level": 1,
-            "templateId": "defrag_otter",
-            "copies": 2,
-            "health": 105
-          },
-          {
-            "attack": 100,
-            "maxHealth": 75,
-            "health": 75,
-            "level": 2,
-            "templateId": "trex",
-            "copies": 3
-          },
-          {
-            "copies": 1,
-            "health": 155,
-            "templateId": "scrap_goat",
-            "maxHealth": 155,
-            "attack": 140,
-            "level": 1
-          }
-        ]
       }
     ],
     "7": [
+      {
+        "id": "team_r7_1797173254867_ch8qim",
+        "totalHp": 360,
+        "slots": [
+          {
+            "copies": 1,
+            "templateId": "data_cow",
+            "health": 55,
+            "level": 1,
+            "attack": 25,
+            "maxHealth": 55
+          },
+          {
+            "perks": [
+              "cascade_trigger"
+            ],
+            "templateId": "bouncer_exe",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "name": "Cascade Trigger"
+              }
+            ],
+            "attack": 145,
+            "health": 115,
+            "level": 1,
+            "copies": 2,
+            "maxHealth": 115
+          },
+          {
+            "level": 1,
+            "maxHealth": 100,
+            "copies": 1,
+            "attack": 110,
+            "templateId": "armor_pangolin",
+            "health": 100
+          },
+          {
+            "attack": 55,
+            "health": 60,
+            "maxHealth": 60,
+            "copies": 1,
+            "level": 1,
+            "templateId": "goldfish"
+          },
+          {
+            "level": 1,
+            "templateId": "wasp",
+            "copies": 1,
+            "maxHealth": 30,
+            "health": 30,
+            "attack": 45
+          }
+        ],
+        "totalAtk": 380,
+        "name": "Psychic Badger",
+        "timestamp": 1797173254867,
+        "round": 7,
+        "randomSeed": 0.6355967515918477
+      },
       {
         "totalAtk": 215,
         "name": "Sarcastic Potato",
@@ -39913,72 +40011,84 @@
         "totalAtk": 250,
         "teamFoilId": "foil_prismatic",
         "totalHp": 295
-      },
-      {
-        "id": "team_r7_1791508027773_8yxdhj",
-        "totalAtk": 200,
-        "slots": [
-          {
-            "attack": 25,
-            "level": 1,
-            "maxHealth": 25,
-            "templateId": "rootkit_loader",
-            "copies": 1,
-            "health": 25
-          },
-          {
-            "health": 25,
-            "copies": 2,
-            "level": 1,
-            "maxHealth": 25,
-            "attack": 35,
-            "templateId": "vacuum"
-          },
-          {
-            "templateId": "armor_pangolin",
-            "level": 2,
-            "health": 65,
-            "copies": 4,
-            "attack": 35,
-            "maxHealth": 65
-          },
-          {
-            "level": 3,
-            "maxHealth": 35,
-            "health": 35,
-            "copies": 6,
-            "templateId": "wasp",
-            "attack": 45
-          },
-          {
-            "perks": [
-              "snap"
-            ],
-            "templateId": "relay_proxy",
-            "maxHealth": 35,
-            "level": 2,
-            "copies": 3,
-            "health": 35,
-            "attack": 60,
-            "mods": [
-              {
-                "name": "SNAP",
-                "bonusHealth": 0,
-                "description": "Held Perk: On Attack, discharges 50 direct bonus damage to the second enemy unit (index 1).",
-                "id": "snap",
-                "bonusAttack": 0
-              }
-            ]
-          }
-        ],
-        "round": 7,
-        "name": "Clumsy Plunger",
-        "randomSeed": 0.5606418974149147,
-        "totalHp": 185,
-        "timestamp": 1791508027773
       }
     ],
     "8": [
+      {
+        "round": 8,
+        "totalHp": 490,
+        "totalAtk": 425,
+        "randomSeed": 0.7423835561943987,
+        "name": "Psychic Badger",
+        "id": "team_r8_1797173349331_ueoydn",
+        "slots": [
+          {
+            "level": 1,
+            "maxHealth": 100,
+            "copies": 1,
+            "attack": 80,
+            "templateId": "ddos_daemon",
+            "health": 100
+          },
+          {
+            "level": 1,
+            "maxHealth": 55,
+            "copies": 1,
+            "templateId": "data_cow",
+            "attack": 25,
+            "health": 55
+          },
+          {
+            "attack": 155,
+            "health": 125,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "templateId": "bouncer_exe",
+            "copies": 2,
+            "level": 1,
+            "maxHealth": 125,
+            "mods": [
+              {
+                "name": "Cascade Trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "bonusHealth": 0
+              }
+            ]
+          },
+          {
+            "level": 1,
+            "maxHealth": 150,
+            "copies": 1,
+            "perks": [
+              "hardcoded"
+            ],
+            "templateId": "armor_pangolin",
+            "attack": 110,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "health": 150
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "maxHealth": 60,
+            "templateId": "goldfish",
+            "attack": 55,
+            "health": 60
+          }
+        ],
+        "timestamp": 1797173349331
+      },
       {
         "name": "Sarcastic Potato",
         "totalHp": 220,
@@ -46361,64 +46471,84 @@
           }
         ],
         "timestamp": 1791922449383
-      },
-      {
-        "totalAtk": 255,
-        "name": "Sleepy Cupcake",
-        "battlesCount": 1,
-        "timestamp": 1791929540315,
-        "totalHp": 355,
-        "wins": 0,
-        "losses": 1,
-        "randomSeed": 0.9912881475162955,
-        "id": "team_r8_1791929540315_78p6p4",
-        "round": 8,
-        "lastBattleTime": 1792000687522,
-        "slots": [
-          {
-            "copies": 3,
-            "templateId": "trojan_exe",
-            "health": 65,
-            "maxHealth": 65,
-            "level": 2,
-            "attack": 50
-          },
-          {
-            "attack": 80,
-            "copies": 3,
-            "level": 2,
-            "maxHealth": 100,
-            "health": 100,
-            "templateId": "relay_proxy"
-          },
-          {
-            "attack": 60,
-            "templateId": "armor_pangolin",
-            "level": 2,
-            "health": 90,
-            "copies": 3,
-            "maxHealth": 90
-          },
-          {
-            "templateId": "trojan_distributor",
-            "attack": 20,
-            "maxHealth": 45,
-            "copies": 1,
-            "level": 1,
-            "health": 45
-          },
-          {
-            "copies": 4,
-            "health": 55,
-            "level": 2,
-            "templateId": "goldfish",
-            "maxHealth": 55,
-            "attack": 45
-          }
-        ]
       }
     ],
     "9": [
+      {
+        "slots": [
+          {
+            "attack": 80,
+            "maxHealth": 100,
+            "health": 100,
+            "copies": 1,
+            "templateId": "ddos_daemon",
+            "level": 1
+          },
+          {
+            "maxHealth": 55,
+            "templateId": "data_cow",
+            "health": 55,
+            "attack": 25,
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "templateId": "bouncer_exe",
+            "attack": 165,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "health": 135,
+            "copies": 2,
+            "level": 1,
+            "mods": [
+              {
+                "id": "cascade_trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Cascade Trigger"
+              }
+            ],
+            "maxHealth": 135
+          },
+          {
+            "level": 2,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "hardcoded"
+              }
+            ],
+            "maxHealth": 160,
+            "copies": 3,
+            "templateId": "armor_pangolin",
+            "health": 160,
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 120
+          },
+          {
+            "health": 60,
+            "attack": 55,
+            "maxHealth": 60,
+            "copies": 1,
+            "templateId": "goldfish",
+            "level": 1
+          }
+        ],
+        "name": "Psychic Badger",
+        "timestamp": 1797173388708,
+        "totalHp": 510,
+        "id": "team_r9_1797173388708_29s8tl",
+        "randomSeed": 0.5022264810010195,
+        "totalAtk": 445,
+        "round": 9
+      },
       {
         "slots": [
           {
@@ -52665,6 +52795,81 @@
       }
     ],
     "10": [
+      {
+        "round": 10,
+        "id": "team_r10_1797173446750_l5ey6s",
+        "totalHp": 520,
+        "totalAtk": 455,
+        "name": "Psychic Badger",
+        "slots": [
+          {
+            "maxHealth": 100,
+            "attack": 80,
+            "templateId": "ddos_daemon",
+            "health": 100,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "health": 55,
+            "attack": 25,
+            "copies": 1,
+            "maxHealth": 55,
+            "templateId": "data_cow",
+            "level": 1
+          },
+          {
+            "attack": 175,
+            "health": 145,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "copies": 2,
+            "level": 1,
+            "maxHealth": 145,
+            "templateId": "bouncer_exe",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "name": "Cascade Trigger",
+                "id": "cascade_trigger"
+              }
+            ]
+          },
+          {
+            "copies": 3,
+            "level": 2,
+            "templateId": "armor_pangolin",
+            "health": 160,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Hardcoded"
+              }
+            ],
+            "attack": 120,
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 160
+          },
+          {
+            "templateId": "goldfish",
+            "attack": 55,
+            "level": 1,
+            "health": 60,
+            "copies": 1,
+            "maxHealth": 60
+          }
+        ],
+        "randomSeed": 0.6155419787718451,
+        "timestamp": 1797173446750
+      },
       {
         "slots": [
           {
@@ -59106,6 +59311,81 @@
       }
     ],
     "11": [
+      {
+        "round": 11,
+        "timestamp": 1797173456093,
+        "id": "team_r11_1797173456093_2ms9hi",
+        "totalHp": 530,
+        "randomSeed": 0.25706348180502536,
+        "totalAtk": 465,
+        "name": "Psychic Badger",
+        "slots": [
+          {
+            "maxHealth": 100,
+            "level": 1,
+            "copies": 1,
+            "attack": 80,
+            "health": 100,
+            "templateId": "ddos_daemon"
+          },
+          {
+            "templateId": "data_cow",
+            "health": 55,
+            "attack": 25,
+            "level": 1,
+            "maxHealth": 55,
+            "copies": 1
+          },
+          {
+            "templateId": "bouncer_exe",
+            "level": 1,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "name": "Cascade Trigger",
+                "id": "cascade_trigger"
+              }
+            ],
+            "copies": 2,
+            "health": 155,
+            "maxHealth": 155,
+            "attack": 185,
+            "perks": [
+              "cascade_trigger"
+            ]
+          },
+          {
+            "templateId": "armor_pangolin",
+            "attack": 120,
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 160,
+            "copies": 3,
+            "level": 2,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded"
+              }
+            ],
+            "maxHealth": 160
+          },
+          {
+            "copies": 1,
+            "maxHealth": 60,
+            "health": 60,
+            "level": 1,
+            "attack": 55,
+            "templateId": "goldfish"
+          }
+        ]
+      },
       {
         "round": 11,
         "name": "Sarcastic Potato",
@@ -65815,6 +66095,57 @@
           }
         ],
         "randomSeed": 0.8782782347972466
+      },
+      {
+        "slots": [
+          {
+            "health": 60,
+            "templateId": "spaghetti_code",
+            "attack": 30,
+            "level": 1,
+            "maxHealth": 60,
+            "copies": 1
+          },
+          {
+            "templateId": "upload_toaster",
+            "level": 2,
+            "copies": 3,
+            "health": 60,
+            "maxHealth": 60,
+            "attack": 60
+          },
+          {
+            "health": 90,
+            "attack": 80,
+            "templateId": "holo_triceratops",
+            "maxHealth": 90,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "attack": 65,
+            "health": 85,
+            "templateId": "priority_queue",
+            "maxHealth": 85,
+            "copies": 4,
+            "level": 2
+          },
+          {
+            "templateId": "goldfish",
+            "copies": 5,
+            "health": 50,
+            "level": 2,
+            "attack": 50,
+            "maxHealth": 50
+          }
+        ],
+        "timestamp": 1791990834240,
+        "name": "Corrupted Meatloaf",
+        "id": "team_r11_1791990834240_yftr9h",
+        "totalAtk": 285,
+        "round": 11,
+        "randomSeed": 0.9155954123053275,
+        "totalHp": 345
       }
     ],
     "12": [
@@ -80053,6 +80384,81 @@
           }
         ],
         "timestamp": 1791991036753
+      },
+      {
+        "id": "team_r13_1791767056419_olrq6n",
+        "totalAtk": 500,
+        "name": "Flaming Kettle",
+        "totalHp": 610,
+        "round": 13,
+        "slots": [
+          {
+            "maxHealth": 100,
+            "attack": 80,
+            "level": 3,
+            "health": 100,
+            "copies": 6,
+            "templateId": "crypto_staker"
+          },
+          {
+            "health": 60,
+            "templateId": "vacuum",
+            "attack": 65,
+            "maxHealth": 60,
+            "level": 4,
+            "copies": 9
+          },
+          {
+            "health": 130,
+            "maxHealth": 130,
+            "attack": 110,
+            "copies": 3,
+            "templateId": "hard_freeze",
+            "level": 2
+          },
+          {
+            "level": 2,
+            "maxHealth": 125,
+            "templateId": "berserk_node",
+            "copies": 4,
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 90,
+            "health": 125,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "mods": [
+              {
+                "name": "Back up",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusAttack": 0,
+                "id": "backup",
+                "bonusHealth": 0
+              }
+            ],
+            "copies": 7,
+            "templateId": "goldfish",
+            "maxHealth": 195,
+            "health": 195,
+            "attack": 155,
+            "perks": [
+              "backup"
+            ]
+          }
+        ],
+        "timestamp": 1791767056419,
+        "randomSeed": 0.2613227598612269
       }
     ],
     "14": [
@@ -87311,6 +87717,76 @@
             "maxHealth": 100
           }
         ]
+      },
+      {
+        "arenaSkinId": "arena_ruhr_valley",
+        "randomSeed": 0.7232887172732064,
+        "teamFoilId": "foil_matrix_rain_red",
+        "id": "team_r14_1794779757820_ya8fi1",
+        "name": "Chunky Meatloaf",
+        "totalAtk": 445,
+        "totalHp": 475,
+        "timestamp": 1794779757820,
+        "slots": [
+          {
+            "level": 2,
+            "foil": "foil_matrix_rain_red",
+            "maxHealth": 165,
+            "health": 165,
+            "copies": 5,
+            "perks": [
+              "trojan_load"
+            ],
+            "templateId": "crypto_staker",
+            "attack": 110,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load",
+                "name": "Trojan Load"
+              }
+            ]
+          },
+          {
+            "foil": "foil_matrix_rain_red",
+            "attack": 145,
+            "level": 4,
+            "maxHealth": 130,
+            "health": 130,
+            "templateId": "emp_bomber",
+            "copies": 9
+          },
+          {
+            "templateId": "firewall_umbrella",
+            "copies": 3,
+            "health": 75,
+            "attack": 70,
+            "level": 2,
+            "maxHealth": 75,
+            "foil": "foil_matrix_rain_red"
+          },
+          {
+            "templateId": "vacuum",
+            "level": 3,
+            "foil": "foil_matrix_rain_red",
+            "maxHealth": 45,
+            "copies": 6,
+            "health": 45,
+            "attack": 65
+          },
+          {
+            "copies": 7,
+            "health": 60,
+            "level": 3,
+            "attack": 55,
+            "maxHealth": 60,
+            "templateId": "david_exe",
+            "foil": "foil_matrix_rain_red"
+          }
+        ],
+        "round": 14
       }
     ],
     "15": [
@@ -113541,6 +114017,113 @@
         "name": "Flaming Sandwich",
         "id": "team_r21_1790685832956_en7aac",
         "round": 21
+      },
+      {
+        "timestamp": 1791773307069,
+        "slots": [
+          {
+            "templateId": "holo_triceratops",
+            "health": 115,
+            "attack": 105,
+            "mods": [
+              {
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "frontload"
+            ],
+            "copies": 6,
+            "level": 3,
+            "maxHealth": 115
+          },
+          {
+            "maxHealth": 95,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Self Replicating Code",
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "id": "self_replicating_code"
+              },
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Held Perk: Giant Buster. Sets base ATK permanently to 1, deals 1 + 20% of target's Max Health as damage on attack, and caps incoming attack damage taken at 50 HP per hit (abilities bypass cap).",
+                "id": "monolith_refactor",
+                "name": "Monolith Refactor"
+              }
+            ],
+            "level": 2,
+            "templateId": "priority_queue",
+            "copies": 3,
+            "health": 95,
+            "perks": [
+              "refactoring_expert"
+            ],
+            "attack": 16
+          },
+          {
+            "health": 50,
+            "templateId": "echo_engine",
+            "attack": 25,
+            "copies": 3,
+            "maxHealth": 50,
+            "level": 2
+          },
+          {
+            "maxHealth": 70,
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "name": "Pop-up Blocker",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ],
+            "templateId": "david_exe",
+            "health": 70,
+            "level": 4,
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "attack": 70,
+            "copies": 9
+          },
+          {
+            "attack": 75,
+            "perks": [
+              "temp_buffer"
+            ],
+            "health": 60,
+            "maxHealth": 60,
+            "copies": 9,
+            "level": 4,
+            "mods": [
+              {
+                "name": "Temp Buffer",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +70 Temporary Health for battle. Resets to base Max HP in next shop phase."
+              }
+            ],
+            "templateId": "drone_mosquito"
+          }
+        ],
+        "name": "Prickly Taco",
+        "totalAtk": 291,
+        "id": "team_r21_1791773307069_ul620o",
+        "round": 21,
+        "randomSeed": 0.8628426483629936,
+        "totalHp": 390
       }
     ],
     "22": [
