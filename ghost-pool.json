@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1797203137924,
-  "lastSyncDate": "2026-12-13",
-  "totalReadsPerformed": 9973,
+  "lastSyncTimestamp": 1797307231504,
+  "lastSyncDate": "2026-12-15",
+  "totalReadsPerformed": 10092,
   "rounds": {
     "1": [
       {
@@ -80459,6 +80459,88 @@
         ],
         "timestamp": 1791767056419,
         "randomSeed": 0.2613227598612269
+      },
+      {
+        "totalAtk": 905,
+        "totalHp": 1020,
+        "name": "Frenetic Fridge",
+        "id": "team_r13_1791880800057_egc4kd",
+        "round": 13,
+        "randomSeed": 0.05941155849303603,
+        "timestamp": 1791880800057,
+        "slots": [
+          {
+            "templateId": "scrap_goat",
+            "level": 2,
+            "maxHealth": 385,
+            "health": 385,
+            "copies": 4,
+            "attack": 355
+          },
+          {
+            "templateId": "data_cow",
+            "attack": 75,
+            "copies": 7,
+            "health": 90,
+            "level": 3,
+            "maxHealth": 90
+          },
+          {
+            "templateId": "wasp",
+            "maxHealth": 160,
+            "copies": 3,
+            "attack": 180,
+            "level": 2,
+            "health": 160
+          },
+          {
+            "health": 230,
+            "perks": [
+              "hardcoded"
+            ],
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "id": "hardcoded"
+              }
+            ],
+            "templateId": "tank",
+            "level": 2,
+            "maxHealth": 230,
+            "attack": 180,
+            "copies": 4
+          },
+          {
+            "health": 155,
+            "mods": [
+              {
+                "name": "Frontload",
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusAttack": 0
+              },
+              {
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusHealth": 0,
+                "id": "self_replicating_code",
+                "name": "Self Replicating Code",
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "self_replicating_code"
+            ],
+            "templateId": "relay_proxy",
+            "level": 2,
+            "maxHealth": 155,
+            "attack": 115,
+            "copies": 4
+          }
+        ]
       }
     ],
     "14": [
