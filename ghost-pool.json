@@ -1,10 +1,214 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1797518145078,
-  "lastSyncDate": "2026-12-17",
-  "totalReadsPerformed": 10438,
+  "lastSyncTimestamp": 1797603671108,
+  "lastSyncDate": "2026-12-18",
+  "totalReadsPerformed": 10583,
   "rounds": {
     "1": [
+      {
+        "round": 1,
+        "slots": [
+          {
+            "level": 1,
+            "maxHealth": 20,
+            "templateId": "turret_program",
+            "copies": 1,
+            "health": 20,
+            "attack": 20
+          },
+          {
+            "health": 30,
+            "attack": 25,
+            "maxHealth": 30,
+            "copies": 1,
+            "templateId": "loot_tick",
+            "level": 1
+          },
+          {
+            "templateId": "relay_proxy",
+            "level": 1,
+            "copies": 1,
+            "attack": 25,
+            "health": 25,
+            "maxHealth": 25
+          },
+          {
+            "copies": 1,
+            "maxHealth": 30,
+            "templateId": "goldfish",
+            "attack": 20,
+            "health": 30,
+            "level": 1
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "templateId": "glitch_rat",
+            "health": 25,
+            "attack": 15,
+            "maxHealth": 25
+          }
+        ],
+        "totalHp": 130,
+        "timestamp": 1797593971615,
+        "name": "Blazing Sandwich",
+        "id": "team_r1_1797593971615_ie9pm1",
+        "randomSeed": 0.8455616171691985,
+        "totalAtk": 105
+      },
+      {
+        "totalHp": 155,
+        "name": "Stinky Goblin",
+        "round": 1,
+        "slots": [
+          {
+            "templateId": "turret_program",
+            "health": 20,
+            "attack": 20,
+            "copies": 1,
+            "maxHealth": 20,
+            "level": 1
+          },
+          {
+            "attack": 20,
+            "maxHealth": 30,
+            "health": 30,
+            "templateId": "turret_program",
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "templateId": "shield_proxy",
+            "health": 35,
+            "attack": 25,
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 35
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "attack": 30,
+            "health": 35,
+            "templateId": "malware_injector",
+            "maxHealth": 35
+          },
+          {
+            "level": 1,
+            "templateId": "malware_injector",
+            "health": 35,
+            "attack": 30,
+            "maxHealth": 35,
+            "copies": 1
+          }
+        ],
+        "totalAtk": 125,
+        "timestamp": 1797599424474,
+        "randomSeed": 0.013233510916144775,
+        "id": "team_r1_1797599424474_fowb6d"
+      },
+      {
+        "totalHp": 200,
+        "totalAtk": 170,
+        "round": 1,
+        "slots": [
+          {
+            "templateId": "snack_vendor",
+            "copies": 1,
+            "level": 1,
+            "attack": 30,
+            "health": 40,
+            "maxHealth": 40
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "health": 35,
+            "attack": 40,
+            "templateId": "weapon_proxy",
+            "maxHealth": 35
+          },
+          {
+            "templateId": "shield_proxy",
+            "maxHealth": 50,
+            "attack": 35,
+            "health": 50,
+            "copies": 2,
+            "level": 1
+          },
+          {
+            "maxHealth": 35,
+            "copies": 1,
+            "level": 1,
+            "templateId": "relay_proxy",
+            "health": 35,
+            "attack": 40
+          },
+          {
+            "maxHealth": 40,
+            "templateId": "goldfish",
+            "health": 40,
+            "attack": 25,
+            "copies": 1,
+            "level": 1
+          }
+        ],
+        "name": "Drunken Vacuum",
+        "id": "team_r1_1797600523262_jsm730",
+        "randomSeed": 0.9607603579204105,
+        "timestamp": 1797600523262
+      },
+      {
+        "totalHp": 440,
+        "timestamp": 1797603647829,
+        "name": "Drunken Spatula",
+        "randomSeed": 0.06360073020201051,
+        "id": "team_r1_1797603647829_fcqlrc",
+        "round": 1,
+        "slots": [
+          {
+            "level": 1,
+            "templateId": "data_miner",
+            "copies": 1,
+            "maxHealth": 100,
+            "health": 100,
+            "attack": 105
+          },
+          {
+            "templateId": "shield_proxy",
+            "level": 1,
+            "maxHealth": 45,
+            "copies": 1,
+            "health": 45,
+            "attack": 30
+          },
+          {
+            "maxHealth": 105,
+            "templateId": "overclock_hub",
+            "level": 1,
+            "copies": 1,
+            "health": 105,
+            "attack": 85
+          },
+          {
+            "templateId": "relay_proxy",
+            "health": 95,
+            "attack": 90,
+            "maxHealth": 95,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "health": 95,
+            "attack": 80,
+            "copies": 1,
+            "maxHealth": 95,
+            "level": 1,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "totalAtk": 390
+      },
       {
         "randomSeed": 0.5957505496709492,
         "slots": [
@@ -4787,178 +4991,225 @@
         "name": "Sassy Pickle",
         "totalHp": 125,
         "id": "team_r1_1791925089829_8mqbsk"
-      },
-      {
-        "id": "team_r1_1791920523924_c18w4x",
-        "round": 1,
-        "timestamp": 1791920523924,
-        "slots": [
-          {
-            "maxHealth": 30,
-            "attack": 25,
-            "templateId": "network_patcher",
-            "health": 30,
-            "copies": 1,
-            "level": 1
-          },
-          null,
-          null,
-          null,
-          null
-        ],
-        "totalHp": 30,
-        "randomSeed": 0.7709492077350606,
-        "totalAtk": 25,
-        "name": "Bionic Blender"
-      },
-      {
-        "timestamp": 1791879034707,
-        "slots": [
-          {
-            "level": 1,
-            "copies": 1,
-            "health": 35,
-            "templateId": "shield_proxy",
-            "attack": 25,
-            "maxHealth": 35
-          },
-          {
-            "level": 1,
-            "attack": 35,
-            "maxHealth": 45,
-            "templateId": "byte_donor",
-            "copies": 1,
-            "health": 45
-          },
-          {
-            "level": 1,
-            "maxHealth": 35,
-            "attack": 15,
-            "templateId": "glitch_rat",
-            "copies": 1,
-            "health": 35
-          },
-          {
-            "copies": 1,
-            "health": 30,
-            "maxHealth": 30,
-            "templateId": "goldfish",
-            "attack": 20,
-            "level": 1
-          },
-          {
-            "templateId": "relay_proxy",
-            "copies": 2,
-            "health": 40,
-            "maxHealth": 40,
-            "attack": 30,
-            "level": 1
-          }
-        ],
-        "totalHp": 185,
-        "randomSeed": 0.7839044577507828,
-        "round": 1,
-        "totalAtk": 125,
-        "id": "team_r1_1791879034707_d4ldc1",
-        "name": "Frenetic Fridge"
-      },
-      {
-        "randomSeed": 0.6388129785684052,
-        "name": "Psychic Chihuahua",
-        "slots": [
-          {
-            "copies": 1,
-            "maxHealth": 20,
-            "templateId": "turret_program",
-            "level": 1,
-            "attack": 20,
-            "health": 20
-          },
-          {
-            "level": 1,
-            "health": 30,
-            "attack": 25,
-            "maxHealth": 30,
-            "copies": 1,
-            "templateId": "network_patcher"
-          },
-          {
-            "level": 1,
-            "maxHealth": 35,
-            "copies": 1,
-            "templateId": "shield_proxy",
-            "health": 35,
-            "attack": 25
-          },
-          {
-            "attack": 35,
-            "health": 35,
-            "templateId": "weapon_proxy",
-            "level": 1,
-            "copies": 1,
-            "maxHealth": 35
-          },
-          {
-            "attack": 25,
-            "health": 25,
-            "templateId": "relay_proxy",
-            "level": 1,
-            "maxHealth": 25,
-            "copies": 1
-          }
-        ],
-        "timestamp": 1792029442442,
-        "totalAtk": 130,
-        "round": 1,
-        "totalHp": 145,
-        "id": "team_r1_1792029442442_jmgind"
-      },
-      {
-        "totalAtk": 95,
-        "randomSeed": 0.3802057226531462,
-        "totalHp": 105,
-        "slots": [
-          {
-            "maxHealth": 20,
-            "level": 1,
-            "copies": 1,
-            "attack": 20,
-            "health": 20,
-            "templateId": "turret_program"
-          },
-          {
-            "attack": 40,
-            "copies": 2,
-            "health": 30,
-            "templateId": "data_miner",
-            "maxHealth": 30,
-            "level": 1
-          },
-          null,
-          {
-            "health": 25,
-            "copies": 1,
-            "attack": 15,
-            "templateId": "glitch_rat",
-            "maxHealth": 25,
-            "level": 1
-          },
-          {
-            "level": 1,
-            "attack": 20,
-            "copies": 1,
-            "health": 30,
-            "maxHealth": 30,
-            "templateId": "goldfish"
-          }
-        ],
-        "timestamp": 1791976975888,
-        "name": "Cranky Rubberduck",
-        "id": "team_r1_1791976975888_t1wcfk",
-        "round": 1
       }
     ],
     "2": [
+      {
+        "timestamp": 1797590720998,
+        "id": "team_r2_1797590720998_8jh5es",
+        "totalAtk": 205,
+        "randomSeed": 0.4441994616832824,
+        "totalHp": 145,
+        "round": 2,
+        "slots": [
+          {
+            "level": 1,
+            "attack": 35,
+            "health": 25,
+            "templateId": "weapon_proxy",
+            "maxHealth": 25,
+            "copies": 1
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "health": 30,
+            "attack": 50,
+            "maxHealth": 30,
+            "templateId": "vanguard_feeder"
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "health": 20,
+            "attack": 30,
+            "templateId": "vacuum",
+            "maxHealth": 20
+          },
+          {
+            "maxHealth": 35,
+            "templateId": "byte_donor",
+            "level": 1,
+            "health": 35,
+            "attack": 45,
+            "copies": 1
+          },
+          {
+            "maxHealth": 35,
+            "templateId": "relay_proxy",
+            "health": 35,
+            "attack": 45,
+            "copies": 3,
+            "level": 2
+          }
+        ],
+        "name": "Menacing Vacuum"
+      },
+      {
+        "totalAtk": 155,
+        "timestamp": 1797594376655,
+        "round": 2,
+        "slots": [
+          {
+            "templateId": "turret_program",
+            "copies": 1,
+            "attack": 25,
+            "level": 1,
+            "health": 45,
+            "maxHealth": 45
+          },
+          {
+            "templateId": "shield_proxy",
+            "attack": 35,
+            "health": 55,
+            "maxHealth": 55,
+            "copies": 2,
+            "level": 1
+          },
+          {
+            "copies": 2,
+            "health": 45,
+            "attack": 35,
+            "level": 1,
+            "maxHealth": 45,
+            "templateId": "relay_proxy"
+          },
+          {
+            "attack": 30,
+            "health": 50,
+            "copies": 1,
+            "templateId": "goldfish",
+            "maxHealth": 50,
+            "level": 1
+          },
+          {
+            "level": 2,
+            "copies": 3,
+            "attack": 30,
+            "health": 70,
+            "templateId": "glitch_rat",
+            "maxHealth": 70
+          }
+        ],
+        "name": "Blazing Sandwich",
+        "id": "team_r2_1797594376655_wedt6b",
+        "randomSeed": 0.7966177901878102,
+        "totalHp": 265
+      },
+      {
+        "id": "team_r2_1797599668442_3sjf4t",
+        "totalAtk": 175,
+        "slots": [
+          {
+            "maxHealth": 35,
+            "level": 1,
+            "templateId": "turret_program",
+            "copies": 2,
+            "health": 35,
+            "attack": 40
+          },
+          {
+            "templateId": "turret_program",
+            "health": 35,
+            "attack": 30,
+            "copies": 1,
+            "maxHealth": 35,
+            "level": 1
+          },
+          {
+            "copies": 1,
+            "attack": 35,
+            "health": 40,
+            "level": 1,
+            "maxHealth": 40,
+            "templateId": "shield_proxy"
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "maxHealth": 45,
+            "templateId": "snack_vendor",
+            "attack": 30,
+            "health": 45
+          },
+          {
+            "templateId": "crypto_staker",
+            "level": 1,
+            "maxHealth": 45,
+            "health": 45,
+            "attack": 40,
+            "copies": 2
+          }
+        ],
+        "round": 2,
+        "timestamp": 1797599668442,
+        "randomSeed": 0.8313494687665871,
+        "totalHp": 200,
+        "name": "Stinky Goblin"
+      },
+      {
+        "totalAtk": 180,
+        "name": "Drunken Vacuum",
+        "round": 2,
+        "slots": [
+          {
+            "health": 40,
+            "attack": 30,
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 40,
+            "templateId": "snack_vendor"
+          },
+          {
+            "templateId": "weapon_proxy",
+            "level": 1,
+            "health": 35,
+            "attack": 40,
+            "copies": 1,
+            "maxHealth": 35
+          },
+          {
+            "attack": 35,
+            "health": 50,
+            "copies": 2,
+            "maxHealth": 50,
+            "level": 1,
+            "templateId": "shield_proxy"
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 40,
+            "attack": 45,
+            "health": 40,
+            "copies": 2,
+            "level": 1
+          },
+          {
+            "copies": 1,
+            "health": 45,
+            "attack": 30,
+            "level": 1,
+            "mods": [
+              {
+                "name": "Back up",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "id": "backup"
+              }
+            ],
+            "perks": [
+              "backup"
+            ],
+            "maxHealth": 45,
+            "templateId": "goldfish"
+          }
+        ],
+        "id": "team_r2_1797600726853_s6fb41",
+        "totalHp": 210,
+        "timestamp": 1797600726853,
+        "randomSeed": 0.10083407031467961
+      },
       {
         "randomSeed": 0.3418966578397028,
         "timestamp": 1797172768905,
@@ -10210,235 +10461,225 @@
             "level": 1
           }
         ]
-      },
+      }
+    ],
+    "3": [
       {
-        "timestamp": 1791896645458,
-        "totalAtk": 115,
-        "id": "team_r2_1791896645458_cjb1ot",
-        "randomSeed": 0.6835708254432852,
-        "totalHp": 140,
+        "timestamp": 1797590909084,
+        "round": 3,
         "slots": [
           {
-            "copies": 1,
-            "attack": 20,
-            "level": 1,
-            "templateId": "turret_program",
-            "health": 20,
-            "maxHealth": 20
-          },
-          {
-            "health": 30,
-            "maxHealth": 30,
-            "level": 1,
-            "templateId": "data_miner",
-            "copies": 2,
-            "attack": 40
-          },
-          {
-            "templateId": "trojan_distributor",
-            "health": 35,
-            "level": 1,
-            "copies": 1,
-            "attack": 20,
-            "maxHealth": 35
-          },
-          {
+            "templateId": "weapon_proxy",
             "maxHealth": 25,
-            "attack": 15,
-            "copies": 1,
-            "templateId": "glitch_rat",
+            "attack": 35,
             "health": 25,
+            "copies": 1,
             "level": 1
           },
           {
-            "maxHealth": 30,
-            "attack": 20,
-            "copies": 1,
-            "templateId": "goldfish",
+            "maxHealth": 35,
             "level": 1,
-            "health": 30
-          }
-        ],
-        "name": "Stinky Vacuum",
-        "round": 2
-      },
-      {
-        "timestamp": 1791765613213,
-        "name": "Flaming Kettle",
-        "id": "team_r2_1791765613213_nyynk2",
-        "randomSeed": 0.6995943458321541,
-        "round": 2,
-        "totalHp": 145,
-        "slots": [
-          {
-            "attack": 20,
-            "copies": 1,
-            "level": 1,
-            "health": 20,
-            "templateId": "turret_program",
-            "maxHealth": 20
+            "templateId": "vanguard_feeder",
+            "health": 35,
+            "attack": 55,
+            "copies": 2
           },
           {
-            "copies": 2,
-            "attack": 40,
-            "level": 1,
-            "templateId": "data_miner",
-            "health": 30,
-            "maxHealth": 30
+            "copies": 4,
+            "attack": 45,
+            "health": 35,
+            "maxHealth": 35,
+            "level": 2,
+            "templateId": "vacuum"
           },
           {
-            "maxHealth": 30,
-            "attack": 20,
+            "attack": 45,
+            "health": 35,
             "copies": 1,
+            "maxHealth": 35,
             "level": 1,
-            "health": 30,
-            "templateId": "vanguard_feeder"
+            "templateId": "byte_donor"
           },
           {
-            "templateId": "glitch_rat",
-            "attack": 15,
-            "copies": 1,
-            "level": 1,
-            "health": 25,
-            "maxHealth": 25
-          },
-          {
-            "mods": [
-              {
-                "bonusHealth": 0,
-                "bonusAttack": 0,
-                "id": "backup",
-                "name": "Back up",
-                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP."
-              }
-            ],
-            "attack": 30,
+            "maxHealth": 35,
+            "health": 35,
+            "attack": 45,
             "copies": 3,
-            "maxHealth": 40,
-            "templateId": "goldfish",
-            "health": 40,
-            "perks": [
-              "backup"
-            ],
-            "level": 2
+            "level": 2,
+            "templateId": "relay_proxy"
           }
         ],
-        "totalAtk": 125
+        "name": "Menacing Vacuum",
+        "totalHp": 165,
+        "totalAtk": 225,
+        "randomSeed": 0.33493350113769027,
+        "id": "team_r3_1797590909084_u5cv37"
       },
       {
-        "name": "Bionic Sock",
-        "id": "team_r2_1791561541219_uw1xuw",
-        "round": 2,
+        "name": "Blazing Sandwich",
+        "id": "team_r3_1797594633159_jonmzs",
+        "randomSeed": 0.9863699079994116,
+        "totalAtk": 165,
+        "timestamp": 1797594633159,
+        "round": 3,
         "slots": [
           {
-            "maxHealth": 20,
+            "level": 1,
+            "maxHealth": 55,
+            "copies": 1,
+            "templateId": "berserk_node",
+            "attack": 20,
+            "health": 55
+          },
+          {
+            "maxHealth": 55,
+            "templateId": "shield_proxy",
+            "level": 1,
+            "health": 55,
+            "attack": 35,
+            "copies": 2
+          },
+          {
+            "copies": 3,
+            "level": 2,
+            "templateId": "relay_proxy",
+            "health": 50,
             "attack": 40,
+            "maxHealth": 50
+          },
+          {
+            "level": 1,
+            "maxHealth": 50,
+            "copies": 1,
+            "templateId": "goldfish",
+            "attack": 30,
+            "health": 50
+          },
+          {
+            "level": 2,
+            "maxHealth": 80,
+            "copies": 3,
+            "templateId": "glitch_rat",
+            "attack": 40,
+            "health": 80
+          }
+        ],
+        "totalHp": 290
+      },
+      {
+        "timestamp": 1797599795854,
+        "totalAtk": 215,
+        "name": "Stinky Goblin",
+        "id": "team_r3_1797599795854_xqn9my",
+        "randomSeed": 0.937470973445139,
+        "totalHp": 240,
+        "round": 3,
+        "slots": [
+          {
             "templateId": "turret_program",
-            "health": 20,
+            "maxHealth": 50,
+            "attack": 55,
+            "health": 50,
             "level": 1,
             "copies": 2
           },
           {
+            "templateId": "turret_program",
+            "maxHealth": 35,
             "level": 1,
-            "health": 30,
-            "templateId": "data_miner",
+            "health": 35,
+            "attack": 30,
+            "copies": 1
+          },
+          {
+            "attack": 35,
+            "health": 40,
             "copies": 1,
-            "maxHealth": 30,
+            "templateId": "shield_proxy",
+            "maxHealth": 40,
+            "level": 1
+          },
+          {
+            "maxHealth": 50,
+            "level": 1,
+            "templateId": "snack_vendor",
+            "copies": 2,
+            "attack": 35,
+            "health": 50
+          },
+          {
+            "attack": 60,
+            "health": 65,
+            "copies": 2,
+            "templateId": "crypto_staker",
+            "maxHealth": 65,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "id": "team_r3_1797600981557_erib19",
+        "name": "Drunken Vacuum",
+        "totalHp": 260,
+        "randomSeed": 0.9675149030767817,
+        "totalAtk": 255,
+        "round": 3,
+        "slots": [
+          {
+            "maxHealth": 45,
+            "templateId": "snack_vendor",
+            "level": 1,
+            "copies": 1,
+            "attack": 30,
+            "health": 45
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "templateId": "weapon_proxy",
+            "maxHealth": 40,
+            "health": 40,
             "attack": 40
           },
           {
-            "attack": 20,
-            "level": 1,
-            "templateId": "vanguard_feeder",
-            "maxHealth": 30,
-            "copies": 1,
-            "health": 30
-          },
-          {
-            "attack": 15,
-            "templateId": "glitch_rat",
-            "maxHealth": 25,
-            "copies": 1,
-            "health": 25,
-            "level": 1
-          },
-          {
-            "attack": 30,
-            "level": 2,
-            "copies": 3,
-            "templateId": "goldfish",
-            "health": 40,
-            "maxHealth": 40
-          }
-        ],
-        "randomSeed": 0.28177691075464084,
-        "losses": 1,
-        "totalAtk": 145,
-        "totalHp": 145,
-        "lastBattleTime": 1791897493324,
-        "battlesCount": 1,
-        "wins": 0,
-        "timestamp": 1791561541219
-      },
-      {
-        "teamFoilId": "foil_prismatic",
-        "slots": [
-          {
-            "attack": 35,
-            "foil": "foil_prismatic",
-            "maxHealth": 35,
-            "templateId": "buffer_bug",
-            "copies": 2,
-            "health": 35,
-            "level": 1
-          },
-          {
-            "attack": 30,
-            "maxHealth": 35,
-            "level": 1,
-            "health": 35,
             "templateId": "shield_proxy",
-            "copies": 1,
-            "foil": "foil_prismatic"
-          },
-          {
-            "attack": 40,
-            "templateId": "byte_donor",
-            "maxHealth": 45,
-            "health": 45,
-            "foil": "foil_prismatic",
-            "copies": 1,
-            "level": 1
-          },
-          {
-            "level": 1,
+            "attack": 35,
             "health": 55,
             "copies": 2,
             "maxHealth": 55,
-            "foil": "foil_prismatic",
-            "templateId": "trojan_distributor",
-            "attack": 40
+            "level": 1
           },
           {
-            "maxHealth": 40,
-            "health": 40,
+            "copies": 4,
+            "level": 2,
+            "templateId": "relay_proxy",
+            "maxHealth": 55,
+            "health": 55,
+            "attack": 75
+          },
+          {
+            "templateId": "goldfish",
+            "health": 65,
+            "attack": 75,
             "copies": 1,
+            "perks": [
+              "backup"
+            ],
             "level": 1,
-            "attack": 20,
-            "templateId": "glitch_rat",
-            "foil": "foil_prismatic"
+            "mods": [
+              {
+                "id": "backup",
+                "bonusHealth": 0,
+                "name": "Back up",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 65
           }
         ],
-        "totalHp": 210,
-        "round": 2,
-        "totalAtk": 165,
-        "randomSeed": 0.3144671278793755,
-        "id": "team_r2_1791976851085_gtgu2d",
-        "name": "Cranky Submarine",
-        "timestamp": 1791976851085
-      }
-    ],
-    "3": [
+        "timestamp": 1797600981557
+      },
       {
         "totalAtk": 165,
         "slots": [
@@ -15793,229 +16034,225 @@
         "totalAtk": 140,
         "round": 3,
         "timestamp": 1791898812419
-      },
-      {
-        "id": "team_r3_1791771911507_2j4s3z",
-        "name": "Prickly Taco",
-        "totalHp": 175,
-        "totalAtk": 190,
-        "round": 3,
-        "slots": [
-          {
-            "health": 45,
-            "copies": 1,
-            "maxHealth": 45,
-            "attack": 25,
-            "level": 1,
-            "templateId": "glitch_rat"
-          },
-          {
-            "copies": 4,
-            "maxHealth": 50,
-            "level": 2,
-            "health": 50,
-            "templateId": "trojan_distributor",
-            "attack": 45
-          },
-          {
-            "health": 30,
-            "copies": 2,
-            "templateId": "relay_proxy",
-            "attack": 40,
-            "maxHealth": 30,
-            "level": 1
-          },
-          {
-            "level": 1,
-            "attack": 40,
-            "templateId": "emp_bomber",
-            "maxHealth": 20,
-            "health": 20,
-            "copies": 1
-          },
-          {
-            "level": 2,
-            "maxHealth": 30,
-            "health": 30,
-            "copies": 3,
-            "templateId": "turret_program",
-            "attack": 40
-          }
-        ],
-        "randomSeed": 0.3361161134705768,
-        "timestamp": 1791771911507
-      },
-      {
-        "name": "Clumsy Plunger",
-        "totalAtk": 210,
-        "totalHp": 195,
-        "id": "team_r3_1791913828068_x86nlj",
-        "round": 3,
-        "slots": [
-          {
-            "templateId": "weapon_proxy",
-            "health": 45,
-            "attack": 75,
-            "copies": 5,
-            "level": 2,
-            "maxHealth": 45
-          },
-          {
-            "attack": 60,
-            "copies": 4,
-            "health": 50,
-            "maxHealth": 50,
-            "level": 2,
-            "templateId": "shield_proxy"
-          },
-          {
-            "copies": 1,
-            "attack": 20,
-            "health": 30,
-            "maxHealth": 30,
-            "templateId": "snack_vendor",
-            "level": 1
-          },
-          {
-            "level": 1,
-            "maxHealth": 45,
-            "copies": 1,
-            "attack": 40,
-            "health": 45,
-            "templateId": "glitch_rat"
-          },
-          {
-            "templateId": "glitch_rat",
-            "level": 1,
-            "maxHealth": 25,
-            "health": 25,
-            "copies": 1,
-            "attack": 15
-          }
-        ],
-        "randomSeed": 0.1266891131882789,
-        "timestamp": 1791913828068
-      },
-      {
-        "randomSeed": 0.9892389437927446,
-        "slots": [
-          {
-            "health": 45,
-            "templateId": "shield_proxy",
-            "level": 2,
-            "copies": 3,
-            "attack": 35,
-            "maxHealth": 45
-          },
-          {
-            "level": 1,
-            "copies": 1,
-            "attack": 25,
-            "maxHealth": 35,
-            "health": 35,
-            "mods": [
-              {
-                "name": "Trojan Load",
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "bonusAttack": 0,
-                "bonusHealth": 0,
-                "id": "trojan_load"
-              }
-            ],
-            "templateId": "crypto_staker",
-            "perks": [
-              "trojan_load"
-            ]
-          },
-          {
-            "templateId": "glitch_rat",
-            "maxHealth": 55,
-            "health": 55,
-            "copies": 3,
-            "attack": 25,
-            "level": 2
-          },
-          {
-            "templateId": "rootkit_loader",
-            "maxHealth": 45,
-            "health": 45,
-            "level": 1,
-            "copies": 1,
-            "attack": 20
-          },
-          {
-            "health": 50,
-            "maxHealth": 50,
-            "level": 1,
-            "templateId": "goldfish",
-            "copies": 1,
-            "attack": 20
-          }
-        ],
-        "name": "Suspicious Trophy",
-        "round": 3,
-        "id": "team_r3_1791804609025_mf7ivf",
-        "totalHp": 230,
-        "timestamp": 1791804609025,
-        "totalAtk": 125
-      },
-      {
-        "name": "Stinky Vacuum",
-        "losses": 2,
-        "randomSeed": 0.9964218866007917,
-        "slots": [
-          {
-            "copies": 1,
-            "attack": 20,
-            "level": 1,
-            "templateId": "turret_program",
-            "maxHealth": 20,
-            "health": 20
-          },
-          {
-            "copies": 2,
-            "attack": 40,
-            "maxHealth": 30,
-            "templateId": "data_miner",
-            "level": 1,
-            "health": 30
-          },
-          {
-            "level": 1,
-            "attack": 20,
-            "copies": 1,
-            "maxHealth": 35,
-            "health": 35,
-            "templateId": "trojan_distributor"
-          },
-          {
-            "maxHealth": 25,
-            "level": 1,
-            "copies": 1,
-            "attack": 15,
-            "health": 25,
-            "templateId": "glitch_rat"
-          },
-          {
-            "health": 30,
-            "maxHealth": 30,
-            "level": 1,
-            "templateId": "goldfish",
-            "copies": 1,
-            "attack": 20
-          }
-        ],
-        "round": 3,
-        "lastBattleTime": 1791920643435,
-        "battlesCount": 2,
-        "id": "team_r3_1791896737986_36l75y",
-        "timestamp": 1791896737986,
-        "wins": 0,
-        "totalHp": 140,
-        "totalAtk": 115
       }
     ],
     "4": [
+      {
+        "totalAtk": 225,
+        "slots": [
+          {
+            "level": 1,
+            "templateId": "weapon_proxy",
+            "maxHealth": 25,
+            "copies": 1,
+            "health": 25,
+            "attack": 35
+          },
+          {
+            "health": 35,
+            "attack": 55,
+            "copies": 2,
+            "templateId": "vanguard_feeder",
+            "maxHealth": 35,
+            "level": 1
+          },
+          {
+            "templateId": "vacuum",
+            "maxHealth": 35,
+            "level": 2,
+            "health": 35,
+            "attack": 45,
+            "copies": 4
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "health": 35,
+            "attack": 45,
+            "maxHealth": 35,
+            "templateId": "byte_donor"
+          },
+          {
+            "attack": 45,
+            "health": 35,
+            "templateId": "relay_proxy",
+            "copies": 3,
+            "level": 2,
+            "maxHealth": 35
+          }
+        ],
+        "round": 4,
+        "totalHp": 165,
+        "timestamp": 1797591301290,
+        "name": "Menacing Vacuum",
+        "id": "team_r4_1797591301290_dlo47w",
+        "randomSeed": 0.24277386110983779
+      },
+      {
+        "totalHp": 260,
+        "randomSeed": 0.6592228283046434,
+        "totalAtk": 165,
+        "name": "Blazing Sandwich",
+        "id": "team_r4_1797594910684_6e2fvj",
+        "slots": [
+          {
+            "attack": 20,
+            "health": 55,
+            "maxHealth": 55,
+            "copies": 1,
+            "templateId": "berserk_node",
+            "level": 1
+          },
+          {
+            "attack": 30,
+            "health": 20,
+            "templateId": "drone_mosquito",
+            "maxHealth": 20,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "copies": 3,
+            "level": 2,
+            "maxHealth": 50,
+            "health": 50,
+            "attack": 40,
+            "templateId": "relay_proxy"
+          },
+          {
+            "health": 55,
+            "attack": 35,
+            "templateId": "goldfish",
+            "level": 1,
+            "copies": 2,
+            "maxHealth": 55
+          },
+          {
+            "health": 80,
+            "attack": 40,
+            "copies": 3,
+            "level": 2,
+            "maxHealth": 80,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "round": 4,
+        "timestamp": 1797594910684
+      },
+      {
+        "id": "team_r4_1797600082449_z0qygv",
+        "totalHp": 245,
+        "totalAtk": 235,
+        "name": "Stinky Goblin",
+        "slots": [
+          {
+            "health": 30,
+            "attack": 20,
+            "templateId": "packet_parrot",
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 30
+          },
+          {
+            "level": 2,
+            "copies": 3,
+            "attack": 60,
+            "health": 55,
+            "templateId": "turret_program",
+            "maxHealth": 55
+          },
+          {
+            "maxHealth": 40,
+            "templateId": "shield_proxy",
+            "health": 40,
+            "attack": 35,
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "level": 1,
+            "copies": 2,
+            "templateId": "snack_vendor",
+            "attack": 35,
+            "health": 50,
+            "maxHealth": 50
+          },
+          {
+            "level": 1,
+            "copies": 2,
+            "maxHealth": 70,
+            "templateId": "crypto_staker",
+            "health": 70,
+            "attack": 85
+          }
+        ],
+        "round": 4,
+        "randomSeed": 0.4540066714297698,
+        "timestamp": 1797600082449
+      },
+      {
+        "totalHp": 265,
+        "totalAtk": 260,
+        "timestamp": 1797601108330,
+        "id": "team_r4_1797601108330_dvkq76",
+        "randomSeed": 0.010459801156641135,
+        "name": "Drunken Vacuum",
+        "slots": [
+          {
+            "maxHealth": 45,
+            "attack": 30,
+            "health": 45,
+            "templateId": "snack_vendor",
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "templateId": "weapon_proxy",
+            "maxHealth": 40,
+            "level": 1,
+            "health": 40,
+            "attack": 40,
+            "copies": 1
+          },
+          {
+            "maxHealth": 55,
+            "level": 1,
+            "copies": 2,
+            "templateId": "shield_proxy",
+            "health": 55,
+            "attack": 35
+          },
+          {
+            "maxHealth": 55,
+            "templateId": "relay_proxy",
+            "level": 2,
+            "attack": 75,
+            "health": 55,
+            "copies": 4
+          },
+          {
+            "maxHealth": 70,
+            "mods": [
+              {
+                "id": "backup",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Back up"
+              }
+            ],
+            "templateId": "goldfish",
+            "health": 70,
+            "attack": 80,
+            "copies": 1,
+            "perks": [
+              "backup"
+            ],
+            "level": 1
+          }
+        ],
+        "round": 4
+      },
       {
         "round": 4,
         "timestamp": 1797172964841,
@@ -21567,213 +21804,225 @@
         "randomSeed": 0.045558578892902823,
         "name": "Electric Spoon",
         "totalHp": 245
-      },
-      {
-        "timestamp": 1791825267009,
-        "round": 4,
-        "name": "Blazing Vacuum",
-        "id": "team_r4_1791825267009_2vsaez",
-        "totalAtk": 155,
-        "slots": [
-          {
-            "maxHealth": 30,
-            "health": 30,
-            "attack": 30,
-            "copies": 3,
-            "templateId": "turret_program",
-            "level": 2
-          },
-          {
-            "level": 2,
-            "copies": 3,
-            "attack": 35,
-            "health": 25,
-            "templateId": "crypto_staker",
-            "maxHealth": 25
-          },
-          {
-            "level": 1,
-            "health": 20,
-            "templateId": "drone_mosquito",
-            "copies": 1,
-            "attack": 30,
-            "maxHealth": 20
-          },
-          {
-            "attack": 20,
-            "copies": 1,
-            "health": 60,
-            "maxHealth": 60,
-            "templateId": "tank",
-            "level": 1
-          },
-          {
-            "maxHealth": 50,
-            "templateId": "goldfish",
-            "health": 50,
-            "attack": 40,
-            "copies": 5,
-            "level": 2
-          }
-        ],
-        "totalHp": 185,
-        "randomSeed": 0.6307848496179489
-      },
-      {
-        "randomSeed": 0.5753405404610853,
-        "slots": [
-          {
-            "health": 25,
-            "templateId": "crypto_staker",
-            "maxHealth": 25,
-            "copies": 3,
-            "attack": 25,
-            "level": 2
-          },
-          {
-            "templateId": "data_miner",
-            "health": 40,
-            "maxHealth": 40,
-            "copies": 3,
-            "attack": 50,
-            "level": 2
-          },
-          {
-            "health": 30,
-            "maxHealth": 30,
-            "level": 1,
-            "attack": 20,
-            "copies": 1,
-            "templateId": "vanguard_feeder"
-          },
-          {
-            "copies": 2,
-            "attack": 20,
-            "templateId": "glitch_rat",
-            "maxHealth": 50,
-            "health": 50,
-            "level": 1
-          },
-          {
-            "maxHealth": 45,
-            "health": 45,
-            "templateId": "goldfish",
-            "level": 2,
-            "copies": 4,
-            "attack": 35
-          }
-        ],
-        "name": "Sloppy Microwave",
-        "totalAtk": 150,
-        "id": "team_r4_1791966331059_gxmiqc",
-        "round": 4,
-        "totalHp": 190,
-        "timestamp": 1791966331059
-      },
-      {
-        "randomSeed": 0.10784929003312738,
-        "timestamp": 1791977737382,
-        "name": "Cranky Rubberduck",
-        "slots": [
-          {
-            "templateId": "turret_program",
-            "copies": 1,
-            "attack": 35,
-            "level": 1,
-            "maxHealth": 35,
-            "health": 35
-          },
-          {
-            "maxHealth": 25,
-            "health": 25,
-            "level": 2,
-            "templateId": "crypto_staker",
-            "copies": 3,
-            "attack": 25
-          },
-          {
-            "templateId": "vanguard_feeder",
-            "maxHealth": 30,
-            "level": 1,
-            "health": 30,
-            "attack": 20,
-            "copies": 1
-          },
-          {
-            "level": 2,
-            "templateId": "goldfish",
-            "maxHealth": 40,
-            "health": 40,
-            "attack": 40,
-            "copies": 3
-          },
-          {
-            "templateId": "relay_proxy",
-            "level": 1,
-            "health": 25,
-            "attack": 25,
-            "copies": 1,
-            "maxHealth": 25
-          }
-        ],
-        "id": "team_r4_1791977737382_a06lq9",
-        "round": 4,
-        "totalAtk": 145,
-        "totalHp": 155
-      },
-      {
-        "totalAtk": 145,
-        "totalHp": 195,
-        "id": "team_r4_1792032795515_x3uwf9",
-        "slots": [
-          {
-            "health": 35,
-            "copies": 1,
-            "level": 1,
-            "templateId": "byte_donor",
-            "attack": 35,
-            "maxHealth": 35
-          },
-          {
-            "health": 30,
-            "maxHealth": 30,
-            "copies": 1,
-            "templateId": "data_miner",
-            "attack": 40,
-            "level": 1
-          },
-          {
-            "health": 35,
-            "copies": 3,
-            "templateId": "rootkit_loader",
-            "level": 2,
-            "attack": 30,
-            "maxHealth": 35
-          },
-          {
-            "attack": 20,
-            "templateId": "berserk_node",
-            "maxHealth": 35,
-            "level": 1,
-            "health": 35,
-            "copies": 2
-          },
-          {
-            "templateId": "tank",
-            "copies": 1,
-            "health": 60,
-            "level": 1,
-            "maxHealth": 60,
-            "attack": 20
-          }
-        ],
-        "name": "Snooty Burrito",
-        "round": 4,
-        "timestamp": 1792032795515,
-        "randomSeed": 0.7801576993318445
       }
     ],
     "5": [
+      {
+        "totalAtk": 225,
+        "timestamp": 1797591414701,
+        "totalHp": 165,
+        "randomSeed": 0.27498220785993466,
+        "name": "Menacing Vacuum",
+        "round": 5,
+        "slots": [
+          {
+            "copies": 1,
+            "attack": 35,
+            "health": 25,
+            "level": 1,
+            "maxHealth": 25,
+            "templateId": "weapon_proxy"
+          },
+          {
+            "level": 1,
+            "copies": 2,
+            "maxHealth": 35,
+            "templateId": "vanguard_feeder",
+            "attack": 55,
+            "health": 35
+          },
+          {
+            "templateId": "vacuum",
+            "maxHealth": 35,
+            "level": 2,
+            "health": 35,
+            "attack": 45,
+            "copies": 4
+          },
+          {
+            "attack": 45,
+            "health": 35,
+            "maxHealth": 35,
+            "copies": 1,
+            "level": 1,
+            "templateId": "byte_donor"
+          },
+          {
+            "level": 2,
+            "maxHealth": 35,
+            "templateId": "relay_proxy",
+            "copies": 3,
+            "health": 35,
+            "attack": 45
+          }
+        ],
+        "id": "team_r5_1797591414701_d9i3te"
+      },
+      {
+        "name": "Blazing Sandwich",
+        "id": "team_r5_1797595305409_p2w4o8",
+        "randomSeed": 0.1796297319364465,
+        "totalHp": 260,
+        "timestamp": 1797595305409,
+        "slots": [
+          {
+            "health": 55,
+            "templateId": "berserk_node",
+            "attack": 20,
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 55
+          },
+          {
+            "level": 1,
+            "templateId": "drone_mosquito",
+            "copies": 1,
+            "maxHealth": 20,
+            "attack": 30,
+            "health": 20
+          },
+          {
+            "maxHealth": 50,
+            "health": 50,
+            "attack": 40,
+            "templateId": "relay_proxy",
+            "level": 2,
+            "copies": 3
+          },
+          {
+            "templateId": "goldfish",
+            "copies": 2,
+            "level": 1,
+            "maxHealth": 55,
+            "health": 55,
+            "attack": 35
+          },
+          {
+            "health": 80,
+            "attack": 40,
+            "copies": 3,
+            "maxHealth": 80,
+            "templateId": "glitch_rat",
+            "level": 2
+          }
+        ],
+        "round": 5,
+        "totalAtk": 165
+      },
+      {
+        "name": "Stinky Goblin",
+        "timestamp": 1797600361161,
+        "randomSeed": 0.8464761583269639,
+        "totalAtk": 250,
+        "totalHp": 260,
+        "slots": [
+          {
+            "level": 1,
+            "copies": 1,
+            "maxHealth": 40,
+            "health": 40,
+            "attack": 30,
+            "templateId": "david_exe"
+          },
+          {
+            "attack": 65,
+            "health": 60,
+            "copies": 3,
+            "templateId": "turret_program",
+            "maxHealth": 60,
+            "level": 2
+          },
+          {
+            "health": 40,
+            "attack": 35,
+            "maxHealth": 40,
+            "copies": 1,
+            "level": 1,
+            "templateId": "shield_proxy"
+          },
+          {
+            "level": 1,
+            "maxHealth": 50,
+            "copies": 2,
+            "templateId": "snack_vendor",
+            "attack": 35,
+            "health": 50
+          },
+          {
+            "level": 1,
+            "templateId": "crypto_staker",
+            "maxHealth": 70,
+            "copies": 2,
+            "attack": 85,
+            "health": 70
+          }
+        ],
+        "round": 5,
+        "id": "team_r5_1797600361161_wdmryk"
+      },
+      {
+        "randomSeed": 0.5857080361928867,
+        "id": "team_r5_1797601313720_5fepug",
+        "slots": [
+          {
+            "maxHealth": 45,
+            "templateId": "snack_vendor",
+            "health": 45,
+            "attack": 30,
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "health": 60,
+            "attack": 50,
+            "copies": 3,
+            "maxHealth": 60,
+            "level": 2,
+            "templateId": "shield_proxy"
+          },
+          {
+            "templateId": "relay_proxy",
+            "level": 2,
+            "copies": 4,
+            "maxHealth": 55,
+            "health": 55,
+            "attack": 75
+          },
+          {
+            "maxHealth": 30,
+            "level": 1,
+            "copies": 1,
+            "templateId": "defrag_otter",
+            "attack": 25,
+            "health": 30
+          },
+          {
+            "copies": 1,
+            "maxHealth": 100,
+            "level": 1,
+            "attack": 120,
+            "health": 100,
+            "perks": [
+              "backup"
+            ],
+            "mods": [
+              {
+                "name": "Back up",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusHealth": 0,
+                "id": "backup",
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "goldfish"
+          }
+        ],
+        "round": 5,
+        "name": "Drunken Vacuum",
+        "timestamp": 1797601313720,
+        "totalHp": 290,
+        "totalAtk": 300
+      },
       {
         "randomSeed": 0.3026705447179836,
         "timestamp": 1797173087941,
@@ -27463,111 +27712,135 @@
         "id": "team_r5_1791977155693_tammiv",
         "round": 5,
         "randomSeed": 0.5224051638092865
-      },
+      }
+    ],
+    "6": [
       {
-        "id": "team_r5_1792032049615_lnwhs1",
+        "totalAtk": 215,
+        "timestamp": 1797595563379,
+        "id": "team_r6_1797595563379_04i753",
+        "randomSeed": 0.21948997777144508,
         "slots": [
           {
-            "templateId": "data_miner",
             "copies": 1,
-            "attack": 40,
+            "maxHealth": 55,
+            "attack": 30,
             "level": 1,
+            "health": 55,
+            "templateId": "berserk_node"
+          },
+          {
+            "health": 40,
+            "attack": 35,
+            "copies": 1,
+            "templateId": "defrag_otter",
+            "maxHealth": 40,
+            "level": 1
+          },
+          {
+            "templateId": "relay_proxy",
+            "level": 2,
+            "copies": 3,
+            "maxHealth": 50,
+            "health": 50,
+            "attack": 60
+          },
+          {
+            "maxHealth": 55,
+            "attack": 45,
+            "health": 55,
+            "level": 1,
+            "templateId": "goldfish",
+            "copies": 2
+          },
+          {
+            "attack": 45,
+            "health": 85,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 4,
+            "maxHealth": 85,
+            "level": 2,
+            "templateId": "glitch_rat",
+            "perks": [
+              "hardcoded"
+            ]
+          }
+        ],
+        "round": 6,
+        "name": "Blazing Sandwich",
+        "totalHp": 285
+      },
+      {
+        "name": "Drunken Vacuum",
+        "id": "team_r6_1797601522415_0gzn3s",
+        "timestamp": 1797601522415,
+        "totalAtk": 335,
+        "totalHp": 345,
+        "randomSeed": 0.8256785164220155,
+        "round": 6,
+        "slots": [
+          {
+            "maxHealth": 45,
+            "templateId": "snack_vendor",
+            "level": 1,
+            "copies": 1,
+            "attack": 30,
+            "health": 45
+          },
+          {
+            "copies": 3,
+            "attack": 50,
+            "level": 2,
             "health": 60,
+            "templateId": "shield_proxy",
             "maxHealth": 60
           },
           {
-            "health": 35,
-            "level": 2,
-            "templateId": "buffer_bug",
-            "copies": 3,
-            "attack": 20,
-            "maxHealth": 35
-          },
-          {
-            "attack": 25,
-            "copies": 2,
-            "health": 105,
-            "templateId": "tank",
-            "level": 1,
-            "maxHealth": 105
-          },
-          {
-            "templateId": "armor_pangolin",
-            "maxHealth": 55,
-            "copies": 1,
-            "attack": 20,
-            "level": 1,
-            "health": 55
-          },
-          {
-            "copies": 1,
-            "attack": 20,
+            "copies": 4,
             "maxHealth": 65,
-            "health": 65,
-            "level": 1,
-            "templateId": "goldfish"
-          }
-        ],
-        "name": "Frenetic Badger",
-        "timestamp": 1792032049615,
-        "totalAtk": 125,
-        "randomSeed": 0.9052656819854069,
-        "round": 5,
-        "totalHp": 320
-      },
-      {
-        "slots": [
-          {
-            "copies": 3,
-            "attack": 45,
-            "health": 75,
-            "level": 2,
-            "templateId": "byte_donor",
-            "maxHealth": 75
-          },
-          {
-            "templateId": "trojan_exe",
-            "level": 1,
-            "maxHealth": 50,
-            "health": 50,
-            "copies": 1,
-            "attack": 35
-          },
-          {
-            "health": 55,
-            "copies": 3,
-            "attack": 60,
-            "maxHealth": 55,
             "templateId": "relay_proxy",
+            "health": 65,
+            "attack": 85,
             "level": 2
           },
           {
             "level": 1,
-            "maxHealth": 45,
-            "health": 45,
-            "attack": 20,
             "copies": 1,
-            "templateId": "trojan_distributor"
+            "attack": 25,
+            "health": 30,
+            "maxHealth": 30,
+            "templateId": "defrag_otter"
           },
           {
-            "level": 2,
-            "maxHealth": 50,
-            "attack": 40,
-            "copies": 3,
-            "health": 50,
-            "templateId": "goldfish"
+            "maxHealth": 145,
+            "perks": [
+              "backup"
+            ],
+            "mods": [
+              {
+                "id": "backup",
+                "bonusAttack": 0,
+                "name": "Back up",
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP."
+              }
+            ],
+            "level": 1,
+            "health": 145,
+            "attack": 145,
+            "templateId": "goldfish",
+            "copies": 1
           }
-        ],
-        "totalAtk": 200,
-        "round": 5,
-        "timestamp": 1791929207427,
-        "randomSeed": 0.9688690455615169,
-        "id": "team_r5_1791929207427_mn3ymo",
-        "totalHp": 275,
-        "name": "Sleepy Cupcake"
-      }
-    ],
-    "6": [
+        ]
+      },
       {
         "totalHp": 310,
         "timestamp": 1797173152096,
@@ -33601,111 +33874,136 @@
         "timestamp": 1791914093159,
         "randomSeed": 0.48103922256022513,
         "totalHp": 225
-      },
+      }
+    ],
+    "7": [
       {
+        "timestamp": 1797595950096,
+        "randomSeed": 0.5864401050270361,
+        "name": "Blazing Sandwich",
+        "totalAtk": 260,
         "slots": [
           {
-            "attack": 40,
-            "templateId": "drone_mosquito",
-            "health": 35,
+            "health": 100,
+            "templateId": "holo_triceratops",
+            "maxHealth": 100,
+            "shieldValue": 200,
+            "attack": 100,
+            "copies": 1,
             "level": 1,
-            "copies": 2,
-            "maxHealth": 35
-          },
-          {
-            "health": 70,
-            "level": 1,
-            "attack": 25,
-            "maxHealth": 70,
-            "templateId": "tank",
-            "copies": 1
-          },
-          {
-            "level": 2,
-            "maxHealth": 50,
-            "health": 50,
-            "attack": 45,
-            "copies": 3,
-            "templateId": "david_exe"
+            "perks": [
+              "shield"
+            ],
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "pop_up_blocker",
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ]
           },
           {
             "attack": 35,
             "health": 40,
-            "templateId": "gandhi_exe",
-            "copies": 2,
+            "templateId": "defrag_otter",
+            "copies": 1,
             "maxHealth": 40,
             "level": 1
           },
           {
-            "copies": 1,
-            "maxHealth": 35,
-            "templateId": "glitch_rat",
+            "copies": 3,
+            "health": 50,
+            "attack": 60,
+            "level": 2,
+            "templateId": "relay_proxy",
+            "maxHealth": 50
+          },
+          {
+            "attack": 45,
+            "health": 55,
+            "copies": 2,
+            "templateId": "goldfish",
+            "maxHealth": 55,
+            "level": 1
+          },
+          {
+            "templateId": "tank",
             "attack": 20,
-            "level": 1,
-            "health": 35
+            "health": 60,
+            "maxHealth": 60,
+            "copies": 3,
+            "level": 2
           }
         ],
-        "timestamp": 1792029859166,
-        "totalHp": 230,
-        "randomSeed": 0.7472193955107269,
-        "totalAtk": 165,
-        "round": 6,
-        "name": "Psychic Chihuahua",
-        "id": "team_r6_1792029859166_rt1htx"
+        "round": 7,
+        "totalHp": 305,
+        "id": "team_r7_1797595950096_9yi4c9"
       },
       {
-        "name": "Corrupted Meatloaf",
-        "id": "team_r6_1791989980902_swytt1",
-        "totalHp": 185,
-        "randomSeed": 0.901531046620596,
-        "timestamp": 1791989980902,
-        "round": 6,
-        "totalAtk": 190,
+        "timestamp": 1797601796992,
+        "totalAtk": 390,
+        "totalHp": 420,
         "slots": [
           {
-            "templateId": "crypto_staker",
-            "copies": 3,
-            "attack": 30,
-            "level": 2,
-            "health": 25,
-            "maxHealth": 25
-          },
-          {
-            "templateId": "router_rooster",
-            "health": 30,
-            "maxHealth": 30,
-            "copies": 2,
+            "copies": 1,
+            "attack": 40,
+            "health": 45,
             "level": 1,
-            "attack": 30
+            "templateId": "snack_vendor",
+            "maxHealth": 45
           },
           {
-            "maxHealth": 50,
-            "health": 50,
-            "templateId": "upload_toaster",
-            "level": 2,
-            "copies": 3,
-            "attack": 50
+            "attack": 25,
+            "health": 95,
+            "templateId": "recovery_partition",
+            "copies": 1,
+            "maxHealth": 95,
+            "level": 1
           },
           {
+            "health": 105,
+            "attack": 115,
             "copies": 4,
-            "attack": 45,
-            "templateId": "goldfish",
-            "maxHealth": 45,
+            "maxHealth": 105,
             "level": 2,
-            "health": 45
+            "templateId": "relay_proxy"
           },
           {
-            "health": 35,
-            "level": 2,
-            "templateId": "glitch_rat",
-            "copies": 3,
-            "maxHealth": 35,
-            "attack": 35
+            "templateId": "defrag_otter",
+            "maxHealth": 30,
+            "health": 30,
+            "attack": 55,
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "id": "backup",
+                "name": "Back up"
+              }
+            ],
+            "perks": [
+              "backup"
+            ],
+            "templateId": "goldfish",
+            "level": 1,
+            "copies": 1,
+            "maxHealth": 145,
+            "health": 145,
+            "attack": 155
           }
-        ]
-      }
-    ],
-    "7": [
+        ],
+        "round": 7,
+        "name": "Drunken Vacuum",
+        "id": "team_r7_1797601796992_yjp0p8",
+        "randomSeed": 0.7448551972973028
+      },
       {
         "id": "team_r7_1797173254867_ch8qim",
         "totalHp": 360,
@@ -39902,118 +40200,160 @@
         "timestamp": 1791812069669,
         "totalAtk": 290,
         "id": "team_r7_1791812069669_m4syxn"
-      },
-      {
-        "name": "Hypnotic Badger",
-        "round": 7,
-        "totalHp": 265,
-        "slots": [
-          {
-            "copies": 1,
-            "health": 90,
-            "attack": 70,
-            "level": 1,
-            "maxHealth": 90,
-            "templateId": "ddos_daemon"
-          },
-          {
-            "copies": 3,
-            "health": 55,
-            "maxHealth": 55,
-            "templateId": "shield_proxy",
-            "attack": 55,
-            "level": 2
-          },
-          {
-            "attack": 80,
-            "templateId": "weapon_proxy",
-            "health": 60,
-            "copies": 6,
-            "maxHealth": 60,
-            "level": 3
-          },
-          {
-            "templateId": "rootkit_loader",
-            "level": 1,
-            "copies": 1,
-            "health": 25,
-            "maxHealth": 25,
-            "attack": 20
-          },
-          {
-            "templateId": "glitch_rat",
-            "copies": 1,
-            "health": 35,
-            "maxHealth": 35,
-            "attack": 15,
-            "level": 1
-          }
-        ],
-        "randomSeed": 0.0336788928789058,
-        "timestamp": 1791914804041,
-        "id": "team_r7_1791914804041_yxsep4",
-        "totalAtk": 240
-      },
-      {
-        "name": "Turbo Waffle",
-        "arenaSkinId": "arena_villa_straylight",
-        "id": "team_r7_1792000025487_b2l92b",
-        "slots": [
-          {
-            "foil": "foil_prismatic",
-            "health": 60,
-            "templateId": "bsod",
-            "maxHealth": 60,
-            "level": 1,
-            "attack": 70,
-            "copies": 1
-          },
-          {
-            "maxHealth": 50,
-            "copies": 1,
-            "templateId": "crash_dump_exe",
-            "foil": "foil_prismatic",
-            "attack": 30,
-            "level": 1,
-            "health": 50
-          },
-          {
-            "level": 2,
-            "copies": 4,
-            "foil": "foil_prismatic",
-            "templateId": "spam_pigeon",
-            "health": 55,
-            "maxHealth": 55,
-            "attack": 45
-          },
-          {
-            "level": 2,
-            "templateId": "trojan_exe",
-            "copies": 3,
-            "maxHealth": 90,
-            "health": 90,
-            "attack": 75,
-            "foil": "foil_prismatic"
-          },
-          {
-            "level": 2,
-            "copies": 5,
-            "templateId": "rootkit_loader",
-            "health": 40,
-            "attack": 30,
-            "maxHealth": 40,
-            "foil": "foil_prismatic"
-          }
-        ],
-        "randomSeed": 0.7400085879001855,
-        "timestamp": 1792000025487,
-        "round": 7,
-        "totalAtk": 250,
-        "teamFoilId": "foil_prismatic",
-        "totalHp": 295
       }
     ],
     "8": [
+      {
+        "name": "Blazing Sandwich",
+        "id": "team_r8_1797597524038_49s99m",
+        "round": 8,
+        "slots": [
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker",
+                "name": "Pop-up Blocker"
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "level": 1,
+            "copies": 2,
+            "attack": 110,
+            "shieldValue": 200,
+            "templateId": "holo_triceratops",
+            "maxHealth": 110,
+            "health": 110
+          },
+          {
+            "maxHealth": 40,
+            "level": 1,
+            "copies": 1,
+            "templateId": "defrag_otter",
+            "health": 40,
+            "attack": 35
+          },
+          {
+            "templateId": "goldfish",
+            "health": 55,
+            "attack": 45,
+            "maxHealth": 55,
+            "copies": 2,
+            "level": 1
+          },
+          {
+            "attack": 60,
+            "health": 50,
+            "copies": 3,
+            "templateId": "relay_proxy",
+            "mods": [
+              {
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "bonusHealth": 0,
+                "name": "Temp Buffer",
+                "bonusAttack": 0,
+                "id": "temp_buffer"
+              }
+            ],
+            "maxHealth": 50,
+            "level": 2,
+            "perks": [
+              "temp_buffer"
+            ]
+          },
+          {
+            "maxHealth": 115,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0
+              }
+            ],
+            "templateId": "glitch_rat",
+            "attack": 45,
+            "health": 115,
+            "copies": 4,
+            "perks": [
+              "hardcoded"
+            ],
+            "level": 2
+          }
+        ],
+        "timestamp": 1797597524038,
+        "totalAtk": 295,
+        "totalHp": 370,
+        "randomSeed": 0.8218917420838676
+      },
+      {
+        "id": "team_r8_1797601985414_4edo7z",
+        "round": 8,
+        "slots": [
+          {
+            "level": 1,
+            "copies": 1,
+            "health": 45,
+            "attack": 40,
+            "maxHealth": 45,
+            "templateId": "snack_vendor"
+          },
+          {
+            "maxHealth": 120,
+            "level": 1,
+            "copies": 2,
+            "templateId": "recovery_partition",
+            "attack": 50,
+            "health": 120
+          },
+          {
+            "maxHealth": 105,
+            "attack": 115,
+            "templateId": "relay_proxy",
+            "level": 2,
+            "health": 105,
+            "copies": 4
+          },
+          {
+            "templateId": "defrag_otter",
+            "attack": 80,
+            "health": 55,
+            "maxHealth": 55,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "perks": [
+              "backup"
+            ],
+            "level": 1,
+            "templateId": "goldfish",
+            "maxHealth": 145,
+            "copies": 1,
+            "health": 145,
+            "attack": 185,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "Back up",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusAttack": 0,
+                "id": "backup"
+              }
+            ]
+          }
+        ],
+        "totalHp": 470,
+        "timestamp": 1797601985414,
+        "name": "Drunken Vacuum",
+        "randomSeed": 0.09595286872007092,
+        "totalAtk": 470
+      },
       {
         "round": 8,
         "totalHp": 490,
@@ -46359,121 +46699,160 @@
         "randomSeed": 0.9809948280453263,
         "wins": 1,
         "id": "team_r8_1791806883211_py3gbq"
-      },
-      {
-        "round": 8,
-        "id": "team_r8_1791914843832_o9ignr",
-        "totalHp": 215,
-        "slots": [
-          {
-            "maxHealth": 60,
-            "health": 60,
-            "level": 3,
-            "templateId": "weapon_proxy",
-            "copies": 6,
-            "attack": 80
-          },
-          {
-            "copies": 3,
-            "level": 2,
-            "attack": 55,
-            "templateId": "shield_proxy",
-            "health": 55,
-            "maxHealth": 55
-          },
-          {
-            "health": 40,
-            "templateId": "ghost_process",
-            "attack": 40,
-            "maxHealth": 40,
-            "level": 1,
-            "copies": 1
-          },
-          {
-            "health": 25,
-            "attack": 20,
-            "level": 1,
-            "templateId": "rootkit_loader",
-            "maxHealth": 25,
-            "copies": 1
-          },
-          {
-            "level": 1,
-            "copies": 1,
-            "attack": 15,
-            "maxHealth": 35,
-            "templateId": "glitch_rat",
-            "health": 35
-          }
-        ],
-        "timestamp": 1791914843832,
-        "totalAtk": 210,
-        "name": "Hypnotic Badger",
-        "randomSeed": 0.017952251059132895
-      },
-      {
-        "id": "team_r8_1791922449383_sob4s3",
-        "lastBattleTime": 1791991298118,
-        "battlesCount": 2,
-        "teamFoilId": "foil_matrix_rain",
-        "round": 8,
-        "totalHp": 295,
-        "wins": 0,
-        "randomSeed": 0.9865095018775993,
-        "totalAtk": 180,
-        "name": "Dramatic Pineapple",
-        "losses": 2,
-        "slots": [
-          {
-            "attack": 70,
-            "level": 2,
-            "foil": "foil_matrix_rain",
-            "copies": 3,
-            "health": 110,
-            "maxHealth": 110,
-            "templateId": "load_balancer"
-          },
-          {
-            "health": 50,
-            "copies": 1,
-            "templateId": "gandhi_exe",
-            "level": 1,
-            "maxHealth": 50,
-            "attack": 25,
-            "foil": "foil_matrix_rain"
-          },
-          {
-            "maxHealth": 40,
-            "health": 40,
-            "copies": 3,
-            "level": 2,
-            "templateId": "vanguard_feeder",
-            "foil": "foil_matrix_rain",
-            "attack": 30
-          },
-          {
-            "foil": "foil_matrix_rain",
-            "attack": 25,
-            "level": 1,
-            "copies": 2,
-            "templateId": "siphon_leech",
-            "maxHealth": 35,
-            "health": 35
-          },
-          {
-            "templateId": "armor_pangolin",
-            "foil": "foil_matrix_rain",
-            "copies": 3,
-            "health": 60,
-            "maxHealth": 60,
-            "attack": 30,
-            "level": 2
-          }
-        ],
-        "timestamp": 1791922449383
       }
     ],
     "9": [
+      {
+        "id": "team_r9_1797597630112_nznogs",
+        "round": 9,
+        "slots": [
+          {
+            "maxHealth": 115,
+            "attack": 115,
+            "shieldValue": 200,
+            "copies": 3,
+            "templateId": "holo_triceratops",
+            "health": 115,
+            "level": 2,
+            "perks": [
+              "shield"
+            ],
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "bonusHealth": 0,
+                "id": "pop_up_blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "health": 40,
+            "attack": 35,
+            "templateId": "defrag_otter",
+            "copies": 1,
+            "maxHealth": 40,
+            "level": 1
+          },
+          {
+            "level": 1,
+            "copies": 2,
+            "maxHealth": 55,
+            "templateId": "goldfish",
+            "attack": 45,
+            "health": 55
+          },
+          {
+            "maxHealth": 70,
+            "level": 2,
+            "copies": 3,
+            "perks": [
+              "temp_buffer"
+            ],
+            "health": 70,
+            "attack": 80,
+            "templateId": "relay_proxy",
+            "mods": [
+              {
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "name": "Temp Buffer",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "copies": 4,
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 145,
+            "attack": 95,
+            "templateId": "glitch_rat",
+            "maxHealth": 145,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ]
+          }
+        ],
+        "totalAtk": 370,
+        "timestamp": 1797597630112,
+        "totalHp": 425,
+        "name": "Blazing Sandwich",
+        "randomSeed": 0.49279687185894305
+      },
+      {
+        "totalAtk": 490,
+        "timestamp": 1797602164372,
+        "randomSeed": 0.008181994388937963,
+        "totalHp": 520,
+        "name": "Drunken Vacuum",
+        "id": "team_r9_1797602164372_ygiwmh",
+        "round": 9,
+        "slots": [
+          {
+            "maxHealth": 45,
+            "level": 1,
+            "copies": 1,
+            "templateId": "snack_vendor",
+            "health": 45,
+            "attack": 40
+          },
+          {
+            "maxHealth": 140,
+            "attack": 70,
+            "health": 140,
+            "templateId": "recovery_partition",
+            "copies": 3,
+            "level": 2
+          },
+          {
+            "templateId": "relay_proxy",
+            "level": 2,
+            "attack": 115,
+            "health": 105,
+            "maxHealth": 105,
+            "copies": 4
+          },
+          {
+            "health": 55,
+            "attack": 80,
+            "copies": 1,
+            "level": 1,
+            "templateId": "defrag_otter",
+            "maxHealth": 55
+          },
+          {
+            "copies": 1,
+            "level": 1,
+            "maxHealth": 175,
+            "health": 175,
+            "attack": 185,
+            "perks": [
+              "backup"
+            ],
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "backup",
+                "bonusHealth": 0,
+                "name": "Back up",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP."
+              }
+            ],
+            "templateId": "goldfish"
+          }
+        ]
+      },
       {
         "slots": [
           {
@@ -52795,6 +53174,157 @@
       }
     ],
     "10": [
+      {
+        "id": "team_r10_1797597958963_6z9xj9",
+        "randomSeed": 0.11642102272424448,
+        "totalAtk": 450,
+        "timestamp": 1797597958963,
+        "round": 10,
+        "slots": [
+          {
+            "templateId": "holo_triceratops",
+            "level": 2,
+            "perks": [
+              "shield"
+            ],
+            "attack": 115,
+            "shieldValue": 200,
+            "maxHealth": 115,
+            "copies": 3,
+            "health": 115,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker"
+              }
+            ]
+          },
+          {
+            "attack": 45,
+            "health": 50,
+            "maxHealth": 50,
+            "copies": 1,
+            "templateId": "defrag_otter",
+            "level": 1
+          },
+          {
+            "level": 1,
+            "templateId": "goldfish",
+            "copies": 2,
+            "maxHealth": 55,
+            "health": 55,
+            "attack": 65
+          },
+          {
+            "copies": 3,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "bonusHealth": 0,
+                "name": "Temp Buffer"
+              }
+            ],
+            "perks": [
+              "temp_buffer"
+            ],
+            "attack": 110,
+            "health": 70,
+            "level": 2,
+            "maxHealth": 70,
+            "templateId": "relay_proxy"
+          },
+          {
+            "attack": 115,
+            "health": 145,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "bonusHealth": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 4,
+            "templateId": "glitch_rat",
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 145,
+            "level": 2
+          }
+        ],
+        "name": "Blazing Sandwich",
+        "totalHp": 435
+      },
+      {
+        "name": "Drunken Vacuum",
+        "totalAtk": 525,
+        "id": "team_r10_1797602262847_ugc88g",
+        "slots": [
+          {
+            "health": 45,
+            "attack": 40,
+            "maxHealth": 45,
+            "templateId": "snack_vendor",
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "maxHealth": 145,
+            "templateId": "recovery_partition",
+            "health": 145,
+            "attack": 75,
+            "level": 2,
+            "copies": 4
+          },
+          {
+            "level": 2,
+            "templateId": "relay_proxy",
+            "copies": 4,
+            "maxHealth": 105,
+            "health": 105,
+            "attack": 115
+          },
+          {
+            "attack": 100,
+            "health": 55,
+            "templateId": "defrag_otter",
+            "level": 1,
+            "maxHealth": 55,
+            "copies": 1
+          },
+          {
+            "level": 1,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "backup",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusAttack": 0,
+                "name": "Back up"
+              }
+            ],
+            "perks": [
+              "backup"
+            ],
+            "copies": 1,
+            "attack": 195,
+            "health": 185,
+            "templateId": "goldfish",
+            "maxHealth": 185
+          }
+        ],
+        "round": 10,
+        "totalHp": 535,
+        "randomSeed": 0.5523513978526142,
+        "timestamp": 1797602262847
+      },
       {
         "round": 10,
         "id": "team_r10_1797173446750_l5ey6s",
@@ -59311,6 +59841,182 @@
       }
     ],
     "11": [
+      {
+        "randomSeed": 0.33893838619379,
+        "totalAtk": 515,
+        "id": "team_r11_1797598200514_6y1mk6",
+        "timestamp": 1797598200514,
+        "name": "Blazing Sandwich",
+        "totalHp": 500,
+        "round": 11,
+        "slots": [
+          {
+            "shieldValue": 200,
+            "templateId": "holo_triceratops",
+            "level": 2,
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "health": 140,
+            "copies": 4,
+            "attack": 140,
+            "maxHealth": 140
+          },
+          {
+            "templateId": "defrag_otter",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker"
+              }
+            ],
+            "maxHealth": 50,
+            "perks": [
+              "shield"
+            ],
+            "level": 1,
+            "health": 50,
+            "copies": 1,
+            "shieldValue": 200,
+            "attack": 45
+          },
+          {
+            "templateId": "goldfish",
+            "maxHealth": 55,
+            "attack": 65,
+            "health": 55,
+            "level": 1,
+            "copies": 2
+          },
+          {
+            "level": 2,
+            "perks": [
+              "temp_buffer"
+            ],
+            "templateId": "relay_proxy",
+            "copies": 3,
+            "mods": [
+              {
+                "id": "temp_buffer",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Temp Buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase."
+              }
+            ],
+            "maxHealth": 90,
+            "health": 90,
+            "attack": 130
+          },
+          {
+            "maxHealth": 165,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0
+              }
+            ],
+            "attack": 135,
+            "health": 165,
+            "templateId": "glitch_rat",
+            "copies": 4,
+            "level": 2,
+            "perks": [
+              "hardcoded"
+            ]
+          }
+        ]
+      },
+      {
+        "totalHp": 625,
+        "name": "Drunken Vacuum",
+        "slots": [
+          {
+            "maxHealth": 45,
+            "attack": 40,
+            "health": 45,
+            "templateId": "snack_vendor",
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "copies": 4,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "rate_limiter",
+                "name": "RateLimiter"
+              }
+            ],
+            "health": 165,
+            "attack": 95,
+            "perks": [
+              "rate_limit"
+            ],
+            "templateId": "recovery_partition",
+            "level": 2,
+            "maxHealth": 165
+          },
+          {
+            "templateId": "relay_proxy",
+            "health": 105,
+            "attack": 115,
+            "copies": 4,
+            "level": 2,
+            "maxHealth": 105
+          },
+          {
+            "level": 1,
+            "maxHealth": 55,
+            "templateId": "defrag_otter",
+            "copies": 1,
+            "health": 55,
+            "attack": 100
+          },
+          {
+            "level": 1,
+            "perks": [
+              "backup"
+            ],
+            "maxHealth": 255,
+            "templateId": "goldfish",
+            "copies": 1,
+            "attack": 235,
+            "health": 255,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "backup",
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "name": "Back up"
+              }
+            ]
+          }
+        ],
+        "round": 11,
+        "randomSeed": 0.7039238027290585,
+        "id": "team_r11_1797602427846_wvmzol",
+        "timestamp": 1797602427846,
+        "totalAtk": 585
+      },
       {
         "round": 11,
         "timestamp": 1797173456093,
@@ -66149,6 +66855,182 @@
       }
     ],
     "12": [
+      {
+        "timestamp": 1797598509941,
+        "totalHp": 505,
+        "name": "Blazing Sandwich",
+        "round": 12,
+        "slots": [
+          {
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "health": 140,
+            "shieldValue": 200,
+            "templateId": "holo_triceratops",
+            "copies": 4,
+            "attack": 140,
+            "perks": [
+              "shield"
+            ],
+            "level": 2,
+            "maxHealth": 140
+          },
+          {
+            "level": 1,
+            "maxHealth": 50,
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "copies": 1,
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ],
+            "attack": 95,
+            "templateId": "defrag_otter",
+            "health": 50
+          },
+          {
+            "level": 1,
+            "maxHealth": 55,
+            "attack": 65,
+            "health": 55,
+            "templateId": "goldfish",
+            "copies": 2
+          },
+          {
+            "health": 95,
+            "attack": 135,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "name": "Temp Buffer",
+                "bonusHealth": 0,
+                "id": "temp_buffer"
+              }
+            ],
+            "copies": 4,
+            "templateId": "relay_proxy",
+            "maxHealth": 95,
+            "perks": [
+              "temp_buffer"
+            ],
+            "level": 2
+          },
+          {
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 165,
+            "level": 2,
+            "templateId": "glitch_rat",
+            "copies": 4,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusHealth": 0
+              }
+            ],
+            "health": 165,
+            "attack": 135
+          }
+        ],
+        "totalAtk": 570,
+        "id": "team_r12_1797598509941_8zrss4",
+        "randomSeed": 0.9025910357163557
+      },
+      {
+        "timestamp": 1797602585834,
+        "randomSeed": 0.8903836741794966,
+        "slots": [
+          {
+            "templateId": "snack_vendor",
+            "level": 1,
+            "attack": 40,
+            "health": 45,
+            "maxHealth": 45,
+            "copies": 1
+          },
+          {
+            "templateId": "recovery_partition",
+            "perks": [
+              "rate_limit"
+            ],
+            "level": 2,
+            "copies": 5,
+            "health": 210,
+            "attack": 120,
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 210
+          },
+          {
+            "templateId": "relay_proxy",
+            "health": 110,
+            "attack": 120,
+            "maxHealth": 110,
+            "copies": 4,
+            "level": 2
+          },
+          {
+            "copies": 1,
+            "templateId": "defrag_otter",
+            "level": 1,
+            "health": 55,
+            "attack": 100,
+            "maxHealth": 55
+          },
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Back up",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusHealth": 0,
+                "id": "backup"
+              }
+            ],
+            "copies": 1,
+            "templateId": "goldfish",
+            "perks": [
+              "backup"
+            ],
+            "attack": 275,
+            "health": 275,
+            "level": 1,
+            "maxHealth": 275
+          }
+        ],
+        "round": 12,
+        "totalHp": 695,
+        "totalAtk": 655,
+        "name": "Drunken Vacuum",
+        "id": "team_r12_1797602585834_ka8c2g"
+      },
       {
         "round": 12,
         "id": "team_r12_1796864720600_sjk32l",
@@ -73687,6 +74569,195 @@
     ],
     "13": [
       {
+        "id": "team_r13_1797598611432_43lcu0",
+        "round": 13,
+        "slots": [
+          {
+            "maxHealth": 155,
+            "copies": 5,
+            "templateId": "holo_triceratops",
+            "attack": 155,
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker"
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "level": 2,
+            "health": 155,
+            "shieldValue": 200
+          },
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "pop_up_blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker"
+              }
+            ],
+            "health": 50,
+            "maxHealth": 50,
+            "copies": 1,
+            "shieldValue": 200,
+            "attack": 95,
+            "perks": [
+              "shield"
+            ],
+            "templateId": "defrag_otter",
+            "level": 1
+          },
+          {
+            "attack": 95,
+            "health": 55,
+            "level": 1,
+            "templateId": "goldfish",
+            "maxHealth": 55,
+            "copies": 2
+          },
+          {
+            "health": 95,
+            "attack": 135,
+            "maxHealth": 95,
+            "copies": 4,
+            "perks": [
+              "temp_buffer"
+            ],
+            "templateId": "relay_proxy",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "id": "temp_buffer",
+                "name": "Temp Buffer"
+              }
+            ],
+            "level": 2
+          },
+          {
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "glitch_rat",
+            "attack": 135,
+            "health": 165,
+            "copies": 4,
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 165,
+            "level": 2
+          }
+        ],
+        "timestamp": 1797598611432,
+        "totalAtk": 615,
+        "name": "Blazing Sandwich",
+        "randomSeed": 0.3428544399493425,
+        "totalHp": 520
+      },
+      {
+        "timestamp": 1797602688557,
+        "name": "Drunken Vacuum",
+        "id": "team_r13_1797602688557_ouyjqu",
+        "randomSeed": 0.326151510015676,
+        "round": 13,
+        "slots": [
+          {
+            "templateId": "action_jackson",
+            "maxHealth": 80,
+            "attack": 70,
+            "health": 80,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "level": 3,
+            "copies": 6,
+            "perks": [
+              "rate_limit"
+            ],
+            "health": 215,
+            "attack": 135,
+            "templateId": "recovery_partition",
+            "maxHealth": 215,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "rate_limiter",
+                "name": "RateLimiter"
+              }
+            ]
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 110,
+            "health": 110,
+            "attack": 130,
+            "copies": 4,
+            "level": 2
+          },
+          {
+            "attack": 100,
+            "copies": 1,
+            "shieldValue": 200,
+            "templateId": "defrag_otter",
+            "health": 55,
+            "maxHealth": 55,
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker"
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "level": 1
+          },
+          {
+            "mods": [
+              {
+                "id": "backup",
+                "name": "Back up",
+                "bonusAttack": 0,
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusHealth": 0
+              }
+            ],
+            "level": 1,
+            "perks": [
+              "backup"
+            ],
+            "copies": 1,
+            "attack": 280,
+            "health": 280,
+            "templateId": "goldfish",
+            "maxHealth": 280
+          }
+        ],
+        "totalAtk": 715,
+        "totalHp": 740
+      },
+      {
         "name": "Sarcastic Potato",
         "round": 13,
         "totalAtk": 265,
@@ -80544,6 +81615,195 @@
       }
     ],
     "14": [
+      {
+        "round": 14,
+        "slots": [
+          {
+            "copies": 7,
+            "templateId": "holo_triceratops",
+            "attack": 205,
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "id": "pop_up_blocker"
+              }
+            ],
+            "shieldValue": 200,
+            "maxHealth": 185,
+            "level": 3,
+            "health": 185,
+            "perks": [
+              "shield"
+            ]
+          },
+          {
+            "level": 1,
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker",
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "copies": 1,
+            "attack": 95,
+            "templateId": "defrag_otter",
+            "maxHealth": 50,
+            "shieldValue": 200,
+            "health": 50
+          },
+          {
+            "attack": 95,
+            "health": 55,
+            "templateId": "goldfish",
+            "level": 1,
+            "maxHealth": 55,
+            "copies": 2
+          },
+          {
+            "templateId": "relay_proxy",
+            "mods": [
+              {
+                "name": "Temp Buffer",
+                "bonusAttack": 0,
+                "id": "temp_buffer",
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 95,
+            "attack": 135,
+            "health": 95,
+            "copies": 4,
+            "perks": [
+              "temp_buffer"
+            ],
+            "level": 2
+          },
+          {
+            "copies": 4,
+            "attack": 135,
+            "health": 165,
+            "templateId": "glitch_rat",
+            "level": 2,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 165
+          }
+        ],
+        "randomSeed": 0.3422656671479123,
+        "totalHp": 550,
+        "name": "Blazing Sandwich",
+        "timestamp": 1797598797190,
+        "id": "team_r14_1797598797190_czx06a",
+        "totalAtk": 665
+      },
+      {
+        "randomSeed": 0.4274223147262034,
+        "name": "Drunken Vacuum",
+        "timestamp": 1797602798025,
+        "id": "team_r14_1797602798025_9th6ss",
+        "totalAtk": 805,
+        "totalHp": 820,
+        "round": 14,
+        "slots": [
+          {
+            "maxHealth": 100,
+            "level": 1,
+            "copies": 1,
+            "templateId": "action_jackson",
+            "health": 100,
+            "attack": 90
+          },
+          {
+            "attack": 135,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "rate_limiter",
+                "name": "RateLimiter"
+              }
+            ],
+            "health": 215,
+            "copies": 6,
+            "perks": [
+              "rate_limit"
+            ],
+            "templateId": "recovery_partition",
+            "level": 3,
+            "maxHealth": 215
+          },
+          {
+            "templateId": "relay_proxy",
+            "level": 2,
+            "attack": 150,
+            "health": 150,
+            "maxHealth": 150,
+            "copies": 4
+          },
+          {
+            "copies": 1,
+            "attack": 130,
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 55,
+            "level": 1,
+            "perks": [
+              "shield"
+            ],
+            "shieldValue": 200,
+            "health": 55,
+            "templateId": "defrag_otter"
+          },
+          {
+            "attack": 300,
+            "health": 300,
+            "maxHealth": 300,
+            "templateId": "goldfish",
+            "copies": 1,
+            "level": 1,
+            "perks": [
+              "backup"
+            ],
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Back up",
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "id": "backup"
+              }
+            ]
+          }
+        ]
+      },
       {
         "id": "team_r14_1796864958252_cwbx17",
         "totalAtk": 275,
@@ -87873,6 +89133,207 @@
     ],
     "15": [
       {
+        "id": "team_r15_1797598965907_0zgwq8",
+        "round": 15,
+        "slots": [
+          {
+            "level": 3,
+            "shieldValue": 200,
+            "maxHealth": 190,
+            "health": 190,
+            "perks": [
+              "shield"
+            ],
+            "templateId": "holo_triceratops",
+            "attack": 210,
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker"
+              }
+            ],
+            "copies": 8
+          },
+          {
+            "copies": 1,
+            "attack": 95,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker"
+              }
+            ],
+            "templateId": "defrag_otter",
+            "health": 50,
+            "level": 1,
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 50
+          },
+          {
+            "level": 1,
+            "health": 55,
+            "attack": 95,
+            "maxHealth": 55,
+            "templateId": "goldfish",
+            "copies": 2
+          },
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Held Perk: At combat start, grants +80 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "name": "Temp Buffer",
+                "bonusHealth": 0,
+                "id": "temp_buffer"
+              }
+            ],
+            "maxHealth": 95,
+            "perks": [
+              "temp_buffer"
+            ],
+            "level": 2,
+            "copies": 4,
+            "templateId": "relay_proxy",
+            "attack": 135,
+            "health": 95
+          },
+          {
+            "maxHealth": 185,
+            "templateId": "glitch_rat",
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 185,
+            "attack": 155,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "level": 2,
+            "copies": 4
+          }
+        ],
+        "randomSeed": 0.9761369028221325,
+        "totalHp": 575,
+        "totalAtk": 690,
+        "name": "Blazing Sandwich",
+        "timestamp": 1797598965907
+      },
+      {
+        "totalAtk": 845,
+        "randomSeed": 0.6562351879638199,
+        "timestamp": 1797602943501,
+        "slots": [
+          {
+            "mods": [
+              {
+                "name": "Self Replicating Code",
+                "bonusAttack": 0,
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "id": "self_replicating_code",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 100,
+            "perks": [
+              "self_replicating_code"
+            ],
+            "level": 1,
+            "templateId": "action_jackson",
+            "copies": 1,
+            "attack": 90,
+            "health": 100
+          },
+          {
+            "health": 215,
+            "attack": 135,
+            "copies": 6,
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "bonusAttack": 0,
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 215,
+            "level": 3,
+            "perks": [
+              "rate_limit"
+            ],
+            "templateId": "recovery_partition"
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 200,
+            "attack": 170,
+            "health": 200,
+            "copies": 4,
+            "level": 2
+          },
+          {
+            "copies": 1,
+            "attack": 130,
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ],
+            "templateId": "defrag_otter",
+            "shieldValue": 200,
+            "health": 55,
+            "level": 1,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 55
+          },
+          {
+            "level": 1,
+            "perks": [
+              "backup"
+            ],
+            "copies": 1,
+            "attack": 320,
+            "health": 320,
+            "templateId": "goldfish",
+            "maxHealth": 320,
+            "mods": [
+              {
+                "name": "Back up",
+                "id": "backup",
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusAttack": 0
+              }
+            ]
+          }
+        ],
+        "round": 15,
+        "totalHp": 890,
+        "name": "Drunken Vacuum",
+        "id": "team_r15_1797602943501_ieszkj"
+      },
+      {
         "totalAtk": 290,
         "randomSeed": 0.8153098892278384,
         "totalHp": 310,
@@ -93491,6 +94952,118 @@
     ],
     "16": [
       {
+        "randomSeed": 0.3278131748919697,
+        "totalAtk": 865,
+        "timestamp": 1797603047561,
+        "id": "team_r16_1797603047561_bmq5v4",
+        "totalHp": 950,
+        "round": 16,
+        "slots": [
+          {
+            "health": 100,
+            "attack": 90,
+            "copies": 1,
+            "mods": [
+              {
+                "id": "self_replicating_code",
+                "bonusAttack": 0,
+                "name": "Self Replicating Code",
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 100,
+            "templateId": "action_jackson",
+            "level": 1,
+            "perks": [
+              "self_replicating_code"
+            ]
+          },
+          {
+            "level": 3,
+            "perks": [
+              "rate_limit"
+            ],
+            "maxHealth": 215,
+            "copies": 6,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusHealth": 0,
+                "name": "RateLimiter",
+                "bonusAttack": 0,
+                "id": "rate_limiter"
+              }
+            ],
+            "health": 215,
+            "attack": 135,
+            "templateId": "recovery_partition"
+          },
+          {
+            "maxHealth": 260,
+            "attack": 190,
+            "health": 260,
+            "copies": 4,
+            "perks": [
+              "snap"
+            ],
+            "mods": [
+              {
+                "id": "snap",
+                "bonusHealth": 0,
+                "name": "SNAP",
+                "description": "Held Perk: On Attack, discharges 50 direct bonus damage to the second enemy unit (index 1).",
+                "bonusAttack": 0
+              }
+            ],
+            "level": 2,
+            "templateId": "relay_proxy"
+          },
+          {
+            "level": 1,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 55,
+            "shieldValue": 200,
+            "health": 55,
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0
+              }
+            ],
+            "templateId": "defrag_otter",
+            "copies": 1,
+            "attack": 130
+          },
+          {
+            "maxHealth": 320,
+            "templateId": "goldfish",
+            "level": 1,
+            "attack": 320,
+            "health": 320,
+            "perks": [
+              "backup"
+            ],
+            "mods": [
+              {
+                "id": "backup",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "name": "Back up",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 1
+          }
+        ],
+        "name": "Drunken Vacuum"
+      },
+      {
         "totalAtk": 720,
         "randomSeed": 0.2589293613797444,
         "timestamp": 1795877534797,
@@ -97879,6 +99452,118 @@
     ],
     "17": [
       {
+        "id": "team_r17_1797603274160_qawuyi",
+        "round": 17,
+        "slots": [
+          {
+            "maxHealth": 100,
+            "mods": [
+              {
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Self Replicating Code",
+                "id": "self_replicating_code"
+              }
+            ],
+            "templateId": "action_jackson",
+            "attack": 90,
+            "health": 100,
+            "perks": [
+              "self_replicating_code"
+            ],
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "name": "RateLimiter",
+                "bonusHealth": 0,
+                "id": "rate_limiter",
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 6,
+            "attack": 135,
+            "health": 235,
+            "perks": [
+              "rate_limit"
+            ],
+            "templateId": "recovery_partition",
+            "level": 3,
+            "maxHealth": 235
+          },
+          {
+            "level": 2,
+            "mods": [
+              {
+                "id": "snap",
+                "bonusAttack": 0,
+                "description": "Held Perk: On Attack, discharges 50 direct bonus damage to the second enemy unit (index 1).",
+                "bonusHealth": 0,
+                "name": "SNAP"
+              }
+            ],
+            "templateId": "relay_proxy",
+            "perks": [
+              "snap"
+            ],
+            "copies": 4,
+            "maxHealth": 300,
+            "attack": 230,
+            "health": 300
+          },
+          {
+            "templateId": "defrag_otter",
+            "shieldValue": 200,
+            "copies": 1,
+            "attack": 130,
+            "maxHealth": 55,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker"
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "level": 1,
+            "health": 55
+          },
+          {
+            "perks": [
+              "backup"
+            ],
+            "copies": 1,
+            "level": 1,
+            "health": 320,
+            "attack": 320,
+            "templateId": "goldfish",
+            "maxHealth": 320,
+            "mods": [
+              {
+                "name": "Back up",
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusAttack": 0,
+                "id": "backup"
+              }
+            ]
+          }
+        ],
+        "totalHp": 1010,
+        "totalAtk": 905,
+        "timestamp": 1797603274160,
+        "randomSeed": 0.7968959410081479,
+        "name": "Drunken Vacuum"
+      },
+      {
         "totalAtk": 680,
         "slots": [
           {
@@ -102266,6 +103951,118 @@
       }
     ],
     "18": [
+      {
+        "id": "team_r18_1797603436136_kbf5f7",
+        "totalAtk": 896,
+        "round": 18,
+        "slots": [
+          {
+            "perks": [
+              "refactoring_expert"
+            ],
+            "maxHealth": 100,
+            "level": 1,
+            "copies": 1,
+            "templateId": "action_jackson",
+            "attack": 21,
+            "health": 100,
+            "mods": [
+              {
+                "description": "Held Perk: Giant Buster. Sets base ATK permanently to 1, deals 1 + 20% of target's Max Health as damage on attack, and caps incoming attack damage taken at 50 HP per hit (abilities bypass cap).",
+                "id": "monolith_refactor",
+                "name": "Monolith Refactor",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "perks": [
+              "rate_limit"
+            ],
+            "level": 3,
+            "copies": 6,
+            "attack": 155,
+            "health": 255,
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "templateId": "recovery_partition",
+            "maxHealth": 255
+          },
+          {
+            "maxHealth": 340,
+            "level": 2,
+            "templateId": "relay_proxy",
+            "perks": [
+              "snap"
+            ],
+            "copies": 4,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "description": "Held Perk: On Attack, discharges 50 direct bonus damage to the second enemy unit (index 1).",
+                "bonusHealth": 0,
+                "name": "SNAP",
+                "id": "snap"
+              }
+            ],
+            "attack": 270,
+            "health": 340
+          },
+          {
+            "health": 55,
+            "templateId": "defrag_otter",
+            "attack": 130,
+            "copies": 1,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Pop-up Blocker",
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker"
+              }
+            ],
+            "maxHealth": 55,
+            "shieldValue": 200,
+            "level": 1,
+            "perks": [
+              "shield"
+            ]
+          },
+          {
+            "maxHealth": 320,
+            "mods": [
+              {
+                "name": "Back up",
+                "bonusAttack": 0,
+                "id": "backup",
+                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "backup"
+            ],
+            "attack": 320,
+            "health": 320,
+            "level": 1,
+            "templateId": "goldfish",
+            "copies": 1
+          }
+        ],
+        "name": "Drunken Vacuum",
+        "randomSeed": 0.42874761477386214,
+        "timestamp": 1797603436136,
+        "totalHp": 1070
+      },
       {
         "randomSeed": 0.7000868220046127,
         "totalAtk": 715,
