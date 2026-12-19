@@ -1,10 +1,112 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1797603671108,
-  "lastSyncDate": "2026-12-18",
-  "totalReadsPerformed": 10583,
+  "lastSyncTimestamp": 1797687154122,
+  "lastSyncDate": "2026-12-19",
+  "totalReadsPerformed": 10749,
   "rounds": {
     "1": [
+      {
+        "totalHp": 565,
+        "round": 1,
+        "name": "Furious Meatball",
+        "randomSeed": 0.36756366122205286,
+        "timestamp": 1797605523138,
+        "slots": [
+          {
+            "level": 1,
+            "copies": 1,
+            "health": 25,
+            "attack": 40,
+            "templateId": "weapon_proxy",
+            "maxHealth": 25
+          },
+          {
+            "templateId": "shield_proxy",
+            "level": 1,
+            "maxHealth": 135,
+            "attack": 140,
+            "copies": 1,
+            "health": 135
+          },
+          {
+            "attack": 140,
+            "level": 1,
+            "health": 135,
+            "maxHealth": 135,
+            "copies": 1,
+            "templateId": "relay_proxy"
+          },
+          {
+            "level": 1,
+            "attack": 130,
+            "templateId": "glitch_rat",
+            "copies": 1,
+            "maxHealth": 135,
+            "health": 135
+          },
+          {
+            "copies": 2,
+            "level": 1,
+            "health": 135,
+            "attack": 140,
+            "maxHealth": 135,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "id": "team_r1_1797605523138_iger3a",
+        "totalAtk": 590
+      },
+      {
+        "totalHp": 645,
+        "name": "Gigantic Chicken",
+        "round": 1,
+        "slots": [
+          {
+            "attack": 145,
+            "level": 1,
+            "maxHealth": 125,
+            "copies": 1,
+            "templateId": "weapon_proxy",
+            "health": 125
+          },
+          {
+            "templateId": "siphon_leech",
+            "maxHealth": 130,
+            "attack": 130,
+            "health": 130,
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "health": 125,
+            "copies": 1,
+            "templateId": "relay_proxy",
+            "maxHealth": 125,
+            "attack": 135,
+            "level": 1
+          },
+          {
+            "attack": 130,
+            "templateId": "goldfish",
+            "health": 130,
+            "maxHealth": 130,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "health": 135,
+            "copies": 2,
+            "templateId": "glitch_rat",
+            "maxHealth": 135,
+            "attack": 135,
+            "level": 1
+          }
+        ],
+        "totalAtk": 675,
+        "randomSeed": 0.3979896822674125,
+        "timestamp": 1797607923136,
+        "id": "team_r1_1797607923136_3dgbu1"
+      },
       {
         "round": 1,
         "slots": [
@@ -4903,97 +5005,174 @@
         "randomSeed": 0.1394481321984582,
         "id": "team_r1_1791921183636_17vlm2",
         "timestamp": 1791921183636
-      },
-      {
-        "id": "team_r1_1791997998016_tk71r5",
-        "slots": [
-          {
-            "level": 1,
-            "health": 20,
-            "copies": 1,
-            "attack": 20,
-            "templateId": "turret_program",
-            "maxHealth": 20
-          },
-          {
-            "level": 1,
-            "attack": 40,
-            "templateId": "data_miner",
-            "maxHealth": 30,
-            "copies": 1,
-            "health": 30
-          },
-          null,
-          {
-            "level": 1,
-            "copies": 2,
-            "health": 25,
-            "maxHealth": 25,
-            "attack": 15,
-            "templateId": "glitch_rat"
-          },
-          {
-            "attack": 20,
-            "maxHealth": 30,
-            "templateId": "goldfish",
-            "health": 30,
-            "copies": 1,
-            "level": 1
-          }
-        ],
-        "round": 1,
-        "totalAtk": 95,
-        "randomSeed": 0.14279350718039596,
-        "timestamp": 1791997998016,
-        "name": "Feral Turnip",
-        "totalHp": 105
-      },
-      {
-        "timestamp": 1791925089829,
-        "totalAtk": 95,
-        "round": 1,
-        "randomSeed": 0.7633797235069953,
-        "slots": [
-          {
-            "level": 1,
-            "health": 20,
-            "copies": 2,
-            "maxHealth": 20,
-            "templateId": "turret_program",
-            "attack": 20
-          },
-          {
-            "copies": 1,
-            "health": 30,
-            "level": 1,
-            "attack": 40,
-            "templateId": "data_miner",
-            "maxHealth": 30
-          },
-          null,
-          {
-            "attack": 15,
-            "templateId": "glitch_rat",
-            "health": 45,
-            "copies": 1,
-            "level": 1,
-            "maxHealth": 45
-          },
-          {
-            "copies": 1,
-            "health": 30,
-            "templateId": "goldfish",
-            "maxHealth": 30,
-            "attack": 20,
-            "level": 1
-          }
-        ],
-        "name": "Sassy Pickle",
-        "totalHp": 125,
-        "id": "team_r1_1791925089829_8mqbsk"
       }
     ],
     "2": [
+      {
+        "timestamp": 1797603752248,
+        "randomSeed": 0.4078806215697013,
+        "totalAtk": 415,
+        "id": "team_r2_1797603752248_vzdyuf",
+        "slots": [
+          {
+            "maxHealth": 100,
+            "level": 1,
+            "attack": 105,
+            "copies": 1,
+            "templateId": "data_miner",
+            "health": 100
+          },
+          {
+            "attack": 30,
+            "templateId": "shield_proxy",
+            "level": 1,
+            "health": 45,
+            "maxHealth": 45,
+            "copies": 1
+          },
+          {
+            "maxHealth": 105,
+            "health": 105,
+            "perks": [
+              "trojan_load"
+            ],
+            "mods": [
+              {
+                "name": "Trojan Load",
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "templateId": "overclock_hub",
+            "copies": 1,
+            "attack": 90,
+            "level": 1
+          },
+          {
+            "attack": 100,
+            "maxHealth": 135,
+            "health": 135,
+            "copies": 1,
+            "templateId": "relay_proxy",
+            "level": 1
+          },
+          {
+            "maxHealth": 105,
+            "copies": 1,
+            "health": 105,
+            "level": 1,
+            "templateId": "glitch_rat",
+            "attack": 90
+          }
+        ],
+        "round": 2,
+        "totalHp": 490,
+        "name": "Drunken Spatula"
+      },
+      {
+        "randomSeed": 0.11168414921467884,
+        "slots": [
+          {
+            "attack": 40,
+            "health": 35,
+            "level": 1,
+            "maxHealth": 35,
+            "copies": 1,
+            "templateId": "weapon_proxy"
+          },
+          {
+            "health": 145,
+            "templateId": "shield_proxy",
+            "copies": 1,
+            "attack": 140,
+            "level": 1,
+            "maxHealth": 145
+          },
+          {
+            "maxHealth": 150,
+            "level": 1,
+            "attack": 145,
+            "copies": 2,
+            "templateId": "relay_proxy",
+            "health": 150
+          },
+          {
+            "attack": 130,
+            "templateId": "glitch_rat",
+            "maxHealth": 145,
+            "level": 1,
+            "health": 145,
+            "copies": 1
+          },
+          {
+            "templateId": "glitch_rat",
+            "level": 1,
+            "attack": 175,
+            "copies": 2,
+            "maxHealth": 170,
+            "health": 170
+          }
+        ],
+        "totalAtk": 630,
+        "round": 2,
+        "name": "Furious Meatball",
+        "id": "team_r2_1797605655994_wc5vy1",
+        "timestamp": 1797605655994,
+        "totalHp": 645
+      },
+      {
+        "randomSeed": 0.4839804840352466,
+        "id": "team_r2_1797608102935_mxf92u",
+        "name": "Gigantic Chicken",
+        "slots": [
+          {
+            "templateId": "weapon_proxy",
+            "health": 135,
+            "maxHealth": 135,
+            "copies": 2,
+            "attack": 150,
+            "level": 1
+          },
+          {
+            "level": 1,
+            "maxHealth": 135,
+            "copies": 1,
+            "health": 135,
+            "templateId": "siphon_leech",
+            "attack": 130
+          },
+          {
+            "attack": 140,
+            "templateId": "relay_proxy",
+            "health": 135,
+            "level": 1,
+            "maxHealth": 135,
+            "copies": 2
+          },
+          {
+            "attack": 135,
+            "templateId": "goldfish",
+            "maxHealth": 150,
+            "level": 1,
+            "health": 150,
+            "copies": 2
+          },
+          {
+            "templateId": "glitch_rat",
+            "health": 140,
+            "copies": 2,
+            "level": 1,
+            "attack": 135,
+            "maxHealth": 140
+          }
+        ],
+        "timestamp": 1797608102935,
+        "totalHp": 695,
+        "totalAtk": 690,
+        "round": 2
+      },
       {
         "timestamp": 1797590720998,
         "id": "team_r2_1797590720998_8jh5es",
@@ -10290,180 +10469,174 @@
         "totalAtk": 125,
         "timestamp": 1791764528595,
         "randomSeed": 0.43921822522252696
-      },
-      {
-        "teamFoilId": "foil_prismatic",
-        "id": "team_r2_1791899009482_9ay2gj",
-        "round": 2,
-        "slots": [
-          {
-            "copies": 3,
-            "health": 30,
-            "level": 2,
-            "foil": "foil_prismatic",
-            "templateId": "turret_program",
-            "maxHealth": 30,
-            "attack": 30
-          },
-          {
-            "maxHealth": 30,
-            "copies": 2,
-            "health": 30,
-            "level": 1,
-            "attack": 40,
-            "foil": "foil_prismatic",
-            "templateId": "weapon_proxy"
-          },
-          {
-            "templateId": "malware_injector",
-            "level": 1,
-            "maxHealth": 30,
-            "attack": 45,
-            "copies": 2,
-            "health": 30,
-            "foil": "foil_prismatic"
-          },
-          {
-            "attack": 30,
-            "foil": "foil_prismatic",
-            "maxHealth": 30,
-            "level": 1,
-            "templateId": "glitch_rat",
-            "health": 30,
-            "copies": 2
-          },
-          {
-            "maxHealth": 30,
-            "level": 1,
-            "attack": 40,
-            "foil": "foil_prismatic",
-            "copies": 2,
-            "health": 30,
-            "templateId": "relay_proxy"
-          }
-        ],
-        "randomSeed": 0.9184962624608802,
-        "timestamp": 1791899009482,
-        "totalHp": 150,
-        "totalAtk": 185,
-        "name": "Lethargic Fridge"
-      },
-      {
-        "timestamp": 1791817169414,
-        "totalHp": 145,
-        "randomSeed": 0.9303945716722234,
-        "name": "Gigantic Rubberduck",
-        "id": "team_r2_1791817169414_4q61jc",
-        "slots": [
-          {
-            "level": 1,
-            "attack": 20,
-            "maxHealth": 20,
-            "health": 20,
-            "copies": 2,
-            "templateId": "turret_program"
-          },
-          {
-            "health": 30,
-            "copies": 1,
-            "level": 1,
-            "maxHealth": 30,
-            "templateId": "data_miner",
-            "attack": 40
-          },
-          {
-            "attack": 20,
-            "level": 1,
-            "templateId": "vanguard_feeder",
-            "copies": 1,
-            "health": 30,
-            "maxHealth": 30
-          },
-          {
-            "attack": 15,
-            "maxHealth": 25,
-            "level": 1,
-            "copies": 1,
-            "templateId": "glitch_rat",
-            "health": 25
-          },
-          {
-            "level": 2,
-            "attack": 30,
-            "templateId": "goldfish",
-            "health": 40,
-            "copies": 3,
-            "perks": [
-              "backup"
-            ],
-            "mods": [
-              {
-                "bonusHealth": 0,
-                "name": "Back up",
-                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
-                "id": "backup",
-                "bonusAttack": 0
-              }
-            ],
-            "maxHealth": 40
-          }
-        ],
-        "round": 2,
-        "totalAtk": 125
-      },
-      {
-        "name": "Cranky Trophy",
-        "totalHp": 190,
-        "totalAtk": 165,
-        "timestamp": 1792030476717,
-        "id": "team_r2_1792030476717_5dtb4g",
-        "randomSeed": 0.6321025586408047,
-        "round": 2,
-        "slots": [
-          {
-            "templateId": "network_patcher",
-            "attack": 25,
-            "copies": 1,
-            "level": 1,
-            "health": 30,
-            "maxHealth": 30
-          },
-          {
-            "templateId": "shield_proxy",
-            "maxHealth": 45,
-            "copies": 3,
-            "health": 45,
-            "level": 2,
-            "attack": 35
-          },
-          {
-            "maxHealth": 40,
-            "health": 40,
-            "templateId": "weapon_proxy",
-            "level": 1,
-            "copies": 2,
-            "attack": 40
-          },
-          {
-            "copies": 1,
-            "health": 35,
-            "templateId": "relay_proxy",
-            "maxHealth": 35,
-            "attack": 35,
-            "level": 1
-          },
-          {
-            "copies": 2,
-            "health": 40,
-            "maxHealth": 40,
-            "attack": 30,
-            "templateId": "glitch_rat",
-            "level": 1
-          }
-        ]
       }
     ],
     "3": [
+      {
+        "totalHp": 530,
+        "round": 3,
+        "randomSeed": 0.07785307264420338,
+        "name": "Drunken Spatula",
+        "id": "team_r3_1797603838787_vcni46",
+        "timestamp": 1797603838787,
+        "slots": [
+          {
+            "copies": 1,
+            "maxHealth": 100,
+            "health": 100,
+            "templateId": "data_miner",
+            "level": 1,
+            "attack": 105
+          },
+          {
+            "attack": 30,
+            "health": 45,
+            "level": 1,
+            "templateId": "shield_proxy",
+            "copies": 1,
+            "maxHealth": 45
+          },
+          {
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load",
+                "name": "Trojan Load"
+              }
+            ],
+            "templateId": "overclock_hub",
+            "attack": 95,
+            "maxHealth": 125,
+            "perks": [
+              "trojan_load"
+            ],
+            "level": 1,
+            "health": 125,
+            "copies": 1
+          },
+          {
+            "maxHealth": 135,
+            "level": 1,
+            "attack": 125,
+            "copies": 1,
+            "templateId": "relay_proxy",
+            "health": 135
+          },
+          {
+            "templateId": "glitch_rat",
+            "attack": 95,
+            "level": 1,
+            "copies": 1,
+            "health": 125,
+            "maxHealth": 125
+          }
+        ],
+        "totalAtk": 450
+      },
+      {
+        "randomSeed": 0.4721285872278834,
+        "timestamp": 1797605790363,
+        "round": 3,
+        "totalHp": 665,
+        "name": "Furious Meatball",
+        "totalAtk": 690,
+        "id": "team_r3_1797605790363_msmfme",
+        "slots": [
+          {
+            "attack": 45,
+            "maxHealth": 35,
+            "templateId": "weapon_proxy",
+            "health": 35,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "templateId": "shield_proxy",
+            "attack": 150,
+            "health": 150,
+            "copies": 2,
+            "maxHealth": 150,
+            "level": 1
+          },
+          {
+            "health": 150,
+            "copies": 2,
+            "attack": 150,
+            "level": 1,
+            "maxHealth": 150,
+            "templateId": "relay_proxy"
+          },
+          {
+            "copies": 1,
+            "health": 130,
+            "maxHealth": 130,
+            "level": 1,
+            "templateId": "vacuum",
+            "attack": 145
+          },
+          {
+            "templateId": "glitch_rat",
+            "level": 2,
+            "attack": 200,
+            "copies": 4,
+            "health": 200,
+            "maxHealth": 200
+          }
+        ]
+      },
+      {
+        "totalHp": 710,
+        "round": 3,
+        "randomSeed": 0.5280260256163771,
+        "totalAtk": 725,
+        "id": "team_r3_1797608181399_e1r9mp",
+        "slots": [
+          {
+            "copies": 2,
+            "health": 135,
+            "level": 1,
+            "templateId": "weapon_proxy",
+            "attack": 150,
+            "maxHealth": 135
+          },
+          {
+            "copies": 1,
+            "level": 1,
+            "health": 135,
+            "templateId": "siphon_leech",
+            "maxHealth": 135,
+            "attack": 130
+          },
+          {
+            "maxHealth": 135,
+            "attack": 140,
+            "health": 135,
+            "templateId": "relay_proxy",
+            "copies": 2,
+            "level": 1
+          },
+          {
+            "health": 150,
+            "copies": 2,
+            "templateId": "goldfish",
+            "attack": 135,
+            "level": 1,
+            "maxHealth": 150
+          },
+          {
+            "attack": 170,
+            "level": 2,
+            "health": 155,
+            "maxHealth": 155,
+            "templateId": "glitch_rat",
+            "copies": 3
+          }
+        ],
+        "name": "Gigantic Chicken",
+        "timestamp": 1797608181399
+      },
       {
         "timestamp": 1797590909084,
         "round": 3,
@@ -15881,162 +16054,186 @@
         "round": 3,
         "totalAtk": 150,
         "id": "team_r3_1791811032048_8j8q7y"
-      },
-      {
-        "timestamp": 1791998739148,
-        "randomSeed": 0.5074410870585101,
-        "totalAtk": 135,
-        "id": "team_r3_1791998739148_3mixnm",
-        "totalHp": 155,
-        "round": 3,
-        "name": "Feral Turnip",
-        "slots": [
-          {
-            "templateId": "turret_program",
-            "maxHealth": 30,
-            "level": 2,
-            "copies": 3,
-            "health": 30,
-            "attack": 30
-          },
-          {
-            "templateId": "data_miner",
-            "level": 1,
-            "copies": 1,
-            "health": 30,
-            "attack": 40,
-            "maxHealth": 30
-          },
-          {
-            "templateId": "vanguard_feeder",
-            "attack": 20,
-            "level": 1,
-            "maxHealth": 30,
-            "copies": 1,
-            "health": 30
-          },
-          {
-            "attack": 15,
-            "templateId": "glitch_rat",
-            "level": 1,
-            "maxHealth": 25,
-            "health": 25,
-            "copies": 2
-          },
-          {
-            "level": 2,
-            "health": 40,
-            "copies": 3,
-            "attack": 30,
-            "templateId": "goldfish",
-            "maxHealth": 40
-          }
-        ]
-      },
-      {
-        "slots": [
-          {
-            "attack": 25,
-            "maxHealth": 30,
-            "health": 30,
-            "copies": 1,
-            "level": 1,
-            "templateId": "network_patcher"
-          },
-          {
-            "level": 2,
-            "templateId": "shield_proxy",
-            "attack": 45,
-            "copies": 5,
-            "health": 55,
-            "maxHealth": 55
-          },
-          {
-            "health": 40,
-            "copies": 2,
-            "maxHealth": 40,
-            "attack": 40,
-            "templateId": "weapon_proxy",
-            "level": 1
-          },
-          {
-            "maxHealth": 35,
-            "attack": 45,
-            "level": 1,
-            "templateId": "relay_proxy",
-            "health": 35,
-            "copies": 1
-          },
-          {
-            "maxHealth": 45,
-            "health": 45,
-            "copies": 3,
-            "level": 2,
-            "templateId": "glitch_rat",
-            "attack": 35
-          }
-        ],
-        "totalAtk": 190,
-        "randomSeed": 0.3161706659945822,
-        "round": 3,
-        "name": "Cranky Trophy",
-        "totalHp": 205,
-        "id": "team_r3_1792030524232_bv22t0",
-        "timestamp": 1792030524232
-      },
-      {
-        "randomSeed": 0.3254201318367288,
-        "id": "team_r3_1791898812419_9tj9i2",
-        "slots": [
-          {
-            "health": 25,
-            "copies": 2,
-            "level": 1,
-            "maxHealth": 25,
-            "templateId": "turret_program",
-            "attack": 35
-          },
-          {
-            "templateId": "vanguard_feeder",
-            "attack": 20,
-            "maxHealth": 30,
-            "health": 30,
-            "copies": 1,
-            "level": 1
-          },
-          {
-            "templateId": "berserk_node",
-            "attack": 15,
-            "maxHealth": 30,
-            "level": 1,
-            "health": 30,
-            "copies": 1
-          },
-          {
-            "templateId": "trojan_distributor",
-            "level": 2,
-            "attack": 40,
-            "maxHealth": 55,
-            "copies": 5,
-            "health": 55
-          },
-          {
-            "maxHealth": 40,
-            "level": 1,
-            "templateId": "relay_proxy",
-            "health": 40,
-            "copies": 2,
-            "attack": 30
-          }
-        ],
-        "name": "Feral Meatball",
-        "totalHp": 180,
-        "totalAtk": 140,
-        "round": 3,
-        "timestamp": 1791898812419
       }
     ],
     "4": [
+      {
+        "totalHp": 585,
+        "slots": [
+          {
+            "templateId": "data_miner",
+            "attack": 105,
+            "maxHealth": 100,
+            "health": 100,
+            "copies": 1,
+            "level": 1
+          },
+          {
+            "attack": 40,
+            "maxHealth": 55,
+            "level": 1,
+            "templateId": "shield_proxy",
+            "health": 55,
+            "copies": 1
+          },
+          {
+            "health": 125,
+            "perks": [
+              "trojan_load"
+            ],
+            "copies": 1,
+            "templateId": "overclock_hub",
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "trojan_load"
+              }
+            ],
+            "maxHealth": 125,
+            "attack": 95,
+            "level": 1
+          },
+          {
+            "attack": 135,
+            "maxHealth": 170,
+            "templateId": "relay_proxy",
+            "level": 1,
+            "health": 170,
+            "copies": 1
+          },
+          {
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 135,
+            "templateId": "glitch_rat",
+            "copies": 1,
+            "attack": 115,
+            "maxHealth": 135,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "level": 1
+          }
+        ],
+        "id": "team_r4_1797603953423_jnxq52",
+        "round": 4,
+        "name": "Drunken Spatula",
+        "randomSeed": 0.33841683647153553,
+        "totalAtk": 490,
+        "timestamp": 1797603953423
+      },
+      {
+        "name": "Furious Meatball",
+        "round": 4,
+        "totalHp": 785,
+        "slots": [
+          {
+            "attack": 125,
+            "maxHealth": 150,
+            "level": 1,
+            "templateId": "firmware_ferret",
+            "health": 150,
+            "copies": 1
+          },
+          {
+            "health": 150,
+            "copies": 2,
+            "attack": 150,
+            "templateId": "shield_proxy",
+            "level": 1,
+            "maxHealth": 150
+          },
+          {
+            "copies": 2,
+            "health": 150,
+            "maxHealth": 150,
+            "level": 1,
+            "templateId": "relay_proxy",
+            "attack": 150
+          },
+          {
+            "level": 1,
+            "templateId": "overclock_hub",
+            "copies": 1,
+            "health": 135,
+            "maxHealth": 135,
+            "attack": 125
+          },
+          {
+            "level": 2,
+            "copies": 4,
+            "templateId": "glitch_rat",
+            "health": 200,
+            "attack": 200,
+            "maxHealth": 200
+          }
+        ],
+        "totalAtk": 750,
+        "randomSeed": 0.28860906953558185,
+        "id": "team_r4_1797605948273_anfj7r",
+        "timestamp": 1797605948273
+      },
+      {
+        "totalHp": 750,
+        "randomSeed": 0.17038110336947287,
+        "slots": [
+          {
+            "templateId": "weapon_proxy",
+            "attack": 150,
+            "level": 1,
+            "copies": 2,
+            "health": 135,
+            "maxHealth": 135
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "templateId": "siphon_leech",
+            "health": 135,
+            "maxHealth": 135,
+            "attack": 130
+          },
+          {
+            "attack": 140,
+            "maxHealth": 135,
+            "health": 135,
+            "templateId": "relay_proxy",
+            "copies": 2,
+            "level": 1
+          },
+          {
+            "templateId": "overclock_hub",
+            "level": 1,
+            "attack": 130,
+            "maxHealth": 150,
+            "copies": 2,
+            "health": 150
+          },
+          {
+            "copies": 3,
+            "health": 195,
+            "level": 2,
+            "maxHealth": 195,
+            "templateId": "glitch_rat",
+            "attack": 205
+          }
+        ],
+        "id": "team_r4_1797608368203_lsc5rq",
+        "name": "Gigantic Chicken",
+        "timestamp": 1797608368203,
+        "round": 4,
+        "totalAtk": 755
+      },
       {
         "totalAtk": 225,
         "slots": [
@@ -21633,180 +21830,198 @@
         "id": "team_r4_1791980394300_cbsp4p",
         "round": 4,
         "name": "Drunken Sock"
-      },
+      }
+    ],
+    "5": [
       {
-        "totalAtk": 205,
-        "id": "team_r4_1791916963639_lj49cs",
-        "randomSeed": 0.42557568918662625,
-        "timestamp": 1791916963639,
-        "totalHp": 285,
-        "name": "Sarcastic Blender",
-        "round": 4,
+        "totalAtk": 565,
         "slots": [
           {
-            "health": 30,
             "level": 1,
-            "attack": 40,
             "copies": 1,
-            "maxHealth": 30,
-            "templateId": "data_miner"
-          },
-          {
-            "health": 50,
-            "attack": 45,
-            "templateId": "network_patcher",
-            "maxHealth": 50,
-            "copies": 3,
-            "level": 2
-          },
-          {
-            "maxHealth": 60,
-            "copies": 1,
-            "attack": 50,
-            "level": 1,
-            "templateId": "bouncer_exe",
-            "health": 60
-          },
-          {
-            "health": 90,
-            "attack": 30,
-            "level": 1,
-            "templateId": "tank",
-            "maxHealth": 90,
-            "copies": 1
+            "templateId": "data_miner",
+            "health": 100,
+            "maxHealth": 100,
+            "attack": 105
           },
           {
             "health": 55,
-            "templateId": "trojan_distributor",
+            "copies": 1,
             "attack": 40,
-            "copies": 3,
-            "level": 2,
+            "level": 1,
+            "templateId": "shield_proxy",
             "maxHealth": 55
+          },
+          {
+            "health": 125,
+            "perks": [
+              "trojan_load"
+            ],
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Trojan Load",
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
+              }
+            ],
+            "copies": 1,
+            "maxHealth": 125,
+            "attack": 120,
+            "templateId": "overclock_hub",
+            "level": 1
+          },
+          {
+            "attack": 135,
+            "maxHealth": 170,
+            "templateId": "relay_proxy",
+            "level": 1,
+            "health": 170,
+            "copies": 1
+          },
+          {
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 165,
+            "maxHealth": 175,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "name": "Hardcoded"
+              }
+            ],
+            "health": 175,
+            "copies": 1,
+            "level": 1,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "timestamp": 1797604069674,
+        "id": "team_r5_1797604069674_mqw80e",
+        "name": "Drunken Spatula",
+        "randomSeed": 0.8513860366120333,
+        "round": 5,
+        "totalHp": 625
+      },
+      {
+        "round": 5,
+        "timestamp": 1797606040248,
+        "totalHp": 825,
+        "id": "team_r5_1797606040248_umdo2z",
+        "randomSeed": 0.7892763053348703,
+        "totalAtk": 805,
+        "name": "Furious Meatball",
+        "slots": [
+          {
+            "attack": 130,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "id": "hardcoded",
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "firmware_ferret",
+            "perks": [
+              "hardcoded"
+            ],
+            "level": 1,
+            "health": 150,
+            "maxHealth": 150,
+            "copies": 1
+          },
+          {
+            "health": 150,
+            "maxHealth": 150,
+            "templateId": "shield_proxy",
+            "copies": 2,
+            "attack": 150,
+            "level": 1
+          },
+          {
+            "maxHealth": 150,
+            "health": 150,
+            "copies": 2,
+            "attack": 150,
+            "level": 1,
+            "templateId": "relay_proxy"
+          },
+          {
+            "health": 165,
+            "copies": 1,
+            "maxHealth": 165,
+            "attack": 125,
+            "level": 1,
+            "templateId": "overclock_hub"
+          },
+          {
+            "level": 2,
+            "attack": 250,
+            "templateId": "glitch_rat",
+            "copies": 4,
+            "maxHealth": 210,
+            "health": 210
           }
         ]
       },
       {
-        "round": 4,
-        "totalAtk": 180,
-        "timestamp": 1791977038637,
-        "teamFoilId": "foil_prismatic",
+        "name": "Gigantic Chicken",
+        "round": 5,
+        "timestamp": 1797608443702,
+        "id": "team_r5_1797608443702_9aybqf",
+        "randomSeed": 0.6775726253200498,
         "slots": [
           {
-            "templateId": "buffer_bug",
-            "attack": 45,
-            "maxHealth": 40,
-            "foil": "foil_prismatic",
-            "health": 40,
-            "copies": 3,
-            "level": 2
-          },
-          {
-            "templateId": "siphon_leech",
-            "attack": 25,
-            "level": 1,
-            "maxHealth": 35,
-            "foil": "foil_prismatic",
-            "health": 35,
-            "copies": 1
-          },
-          {
-            "templateId": "vacuum",
-            "maxHealth": 20,
-            "attack": 30,
-            "health": 20,
-            "copies": 1,
-            "level": 1,
-            "foil": "foil_prismatic"
-          },
-          {
-            "foil": "foil_prismatic",
-            "templateId": "trojan_distributor",
-            "level": 2,
-            "health": 75,
-            "copies": 4,
-            "attack": 55,
-            "maxHealth": 75
-          },
-          {
-            "attack": 25,
-            "level": 1,
-            "maxHealth": 45,
-            "foil": "foil_prismatic",
-            "health": 45,
-            "copies": 1,
-            "templateId": "glitch_rat"
-          }
-        ],
-        "name": "Cranky Submarine",
-        "randomSeed": 0.035214450717023116,
-        "totalHp": 215,
-        "id": "team_r4_1791977038637_1vaili"
-      },
-      {
-        "timestamp": 1791548323579,
-        "totalAtk": 160,
-        "id": "team_r4_1791548323579_hx1ydj",
-        "round": 4,
-        "slots": [
-          {
-            "health": 75,
             "copies": 2,
-            "maxHealth": 75,
-            "templateId": "shield_proxy",
             "level": 1,
-            "attack": 45
+            "health": 135,
+            "maxHealth": 135,
+            "attack": 150,
+            "templateId": "weapon_proxy"
           },
           {
+            "attack": 135,
+            "maxHealth": 140,
+            "health": 140,
             "level": 1,
-            "health": 55,
-            "copies": 1,
-            "maxHealth": 55,
-            "templateId": "berserk_node",
-            "attack": 30
-          },
-          {
-            "maxHealth": 40,
-            "attack": 20,
-            "level": 1,
-            "templateId": "vanguard_feeder",
-            "copies": 1,
-            "health": 40
-          },
-          {
             "templateId": "siphon_leech",
-            "attack": 40,
-            "level": 2,
-            "maxHealth": 50,
-            "copies": 3,
-            "health": 50
+            "copies": 2
           },
           {
-            "health": 25,
-            "copies": 1,
-            "mods": [
-              {
-                "name": "Blockchain",
-                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits.",
-                "bonusHealth": 0,
-                "id": "blockchain",
-                "bonusAttack": 0
-              }
-            ],
-            "maxHealth": 25,
-            "templateId": "crypto_staker",
+            "attack": 140,
+            "templateId": "relay_proxy",
+            "health": 135,
             "level": 1,
-            "perks": [
-              "blockchain"
-            ],
-            "attack": 25
+            "maxHealth": 135,
+            "copies": 2
+          },
+          {
+            "templateId": "overclock_hub",
+            "attack": 135,
+            "maxHealth": 155,
+            "level": 2,
+            "health": 155,
+            "copies": 3
+          },
+          {
+            "level": 2,
+            "attack": 205,
+            "templateId": "glitch_rat",
+            "copies": 3,
+            "maxHealth": 195,
+            "health": 195
           }
         ],
-        "randomSeed": 0.045558578892902823,
-        "name": "Electric Spoon",
-        "totalHp": 245
-      }
-    ],
-    "5": [
+        "totalHp": 760,
+        "totalAtk": 765
+      },
       {
         "totalAtk": 225,
         "timestamp": 1797591414701,
@@ -27553,168 +27768,198 @@
         "round": 5,
         "randomSeed": 0.8009220302407881,
         "name": "Microscopic Pigeon"
-      },
-      {
-        "name": "Clumsy Plunger",
-        "id": "team_r5_1791914043163_ldqg85",
-        "round": 5,
-        "totalHp": 225,
-        "randomSeed": 0.5176575234290568,
-        "slots": [
-          {
-            "maxHealth": 50,
-            "templateId": "weapon_proxy",
-            "copies": 5,
-            "level": 2,
-            "health": 50,
-            "attack": 75
-          },
-          {
-            "maxHealth": 70,
-            "attack": 75,
-            "level": 2,
-            "templateId": "shield_proxy",
-            "copies": 5,
-            "health": 70
-          },
-          {
-            "copies": 1,
-            "health": 25,
-            "maxHealth": 25,
-            "templateId": "rootkit_loader",
-            "attack": 20,
-            "level": 1
-          },
-          {
-            "maxHealth": 50,
-            "level": 1,
-            "templateId": "glitch_rat",
-            "attack": 40,
-            "health": 50,
-            "copies": 1
-          },
-          {
-            "health": 30,
-            "copies": 1,
-            "templateId": "glitch_rat",
-            "level": 1,
-            "attack": 15,
-            "maxHealth": 30
-          }
-        ],
-        "timestamp": 1791914043163,
-        "totalAtk": 225
-      },
-      {
-        "name": "Hypnotic Badger",
-        "slots": [
-          {
-            "level": 3,
-            "health": 50,
-            "copies": 6,
-            "templateId": "weapon_proxy",
-            "maxHealth": 50,
-            "attack": 70
-          },
-          {
-            "copies": 2,
-            "health": 40,
-            "maxHealth": 40,
-            "attack": 40,
-            "level": 1,
-            "templateId": "shield_proxy"
-          },
-          {
-            "copies": 1,
-            "health": 25,
-            "attack": 15,
-            "templateId": "glitch_rat",
-            "level": 1,
-            "maxHealth": 25
-          },
-          {
-            "attack": 25,
-            "templateId": "glitch_rat",
-            "maxHealth": 25,
-            "health": 25,
-            "copies": 1,
-            "level": 1
-          },
-          {
-            "templateId": "glitch_rat",
-            "copies": 1,
-            "maxHealth": 25,
-            "health": 25,
-            "level": 1,
-            "attack": 15
-          }
-        ],
-        "totalAtk": 165,
-        "randomSeed": 0.5215857526569192,
-        "totalHp": 165,
-        "id": "team_r5_1791914612836_ndoz1g",
-        "timestamp": 1791914612836,
-        "round": 5
-      },
-      {
-        "teamFoilId": "foil_prismatic",
-        "totalAtk": 215,
-        "totalHp": 315,
-        "slots": [
-          {
-            "templateId": "buffer_bug",
-            "level": 2,
-            "health": 45,
-            "copies": 3,
-            "foil": "foil_prismatic",
-            "attack": 45,
-            "maxHealth": 45
-          },
-          {
-            "level": 2,
-            "templateId": "siphon_leech",
-            "attack": 35,
-            "maxHealth": 70,
-            "foil": "foil_prismatic",
-            "health": 70,
-            "copies": 3
-          },
-          {
-            "maxHealth": 110,
-            "templateId": "trojan_distributor",
-            "level": 2,
-            "attack": 55,
-            "foil": "foil_prismatic",
-            "health": 110,
-            "copies": 4
-          },
-          {
-            "level": 1,
-            "maxHealth": 65,
-            "health": 65,
-            "copies": 1,
-            "foil": "foil_prismatic",
-            "templateId": "scrap_goat",
-            "attack": 50
-          },
-          {
-            "attack": 30,
-            "foil": "foil_prismatic",
-            "maxHealth": 25,
-            "templateId": "vacuum",
-            "copies": 1,
-            "health": 25,
-            "level": 1
-          }
-        ],
-        "timestamp": 1791977155693,
-        "name": "Cranky Submarine",
-        "id": "team_r5_1791977155693_tammiv",
-        "round": 5,
-        "randomSeed": 0.5224051638092865
       }
     ],
     "6": [
+      {
+        "name": "Drunken Spatula",
+        "totalHp": 675,
+        "totalAtk": 610,
+        "round": 6,
+        "id": "team_r6_1797604161833_epsomk",
+        "randomSeed": 0.9847028995863384,
+        "slots": [
+          {
+            "copies": 1,
+            "health": 100,
+            "level": 1,
+            "templateId": "data_miner",
+            "maxHealth": 100,
+            "attack": 105
+          },
+          {
+            "maxHealth": 55,
+            "attack": 40,
+            "health": 55,
+            "templateId": "shield_proxy",
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "copies": 1,
+            "level": 1,
+            "mods": [
+              {
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Trojan Load"
+              }
+            ],
+            "health": 125,
+            "templateId": "overclock_hub",
+            "perks": [
+              "trojan_load"
+            ],
+            "maxHealth": 125,
+            "attack": 155
+          },
+          {
+            "maxHealth": 200,
+            "attack": 140,
+            "level": 1,
+            "copies": 1,
+            "health": 200,
+            "templateId": "relay_proxy"
+          },
+          {
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 170,
+            "health": 195,
+            "maxHealth": 195,
+            "copies": 1,
+            "level": 1,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "templateId": "glitch_rat"
+          }
+        ],
+        "timestamp": 1797604161833
+      },
+      {
+        "slots": [
+          {
+            "maxHealth": 160,
+            "templateId": "firmware_ferret",
+            "health": 160,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "name": "Hardcoded",
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 1,
+            "attack": 135,
+            "level": 1
+          },
+          {
+            "attack": 155,
+            "maxHealth": 150,
+            "level": 1,
+            "health": 150,
+            "templateId": "shield_proxy",
+            "copies": 2
+          },
+          {
+            "level": 1,
+            "copies": 2,
+            "templateId": "relay_proxy",
+            "health": 150,
+            "maxHealth": 150,
+            "attack": 155
+          },
+          {
+            "maxHealth": 165,
+            "level": 1,
+            "attack": 130,
+            "copies": 1,
+            "templateId": "overclock_hub",
+            "health": 165
+          },
+          {
+            "attack": 255,
+            "level": 2,
+            "maxHealth": 210,
+            "health": 210,
+            "templateId": "glitch_rat",
+            "copies": 4
+          }
+        ],
+        "totalAtk": 830,
+        "totalHp": 835,
+        "timestamp": 1797606130699,
+        "randomSeed": 0.39020094344808254,
+        "name": "Furious Meatball",
+        "round": 6,
+        "id": "team_r6_1797606130699_i21w8f"
+      },
+      {
+        "totalHp": 770,
+        "name": "Gigantic Chicken",
+        "slots": [
+          {
+            "templateId": "cyber_pug",
+            "level": 1,
+            "maxHealth": 155,
+            "attack": 145,
+            "copies": 1,
+            "health": 155
+          },
+          {
+            "attack": 140,
+            "maxHealth": 145,
+            "level": 2,
+            "templateId": "siphon_leech",
+            "health": 145,
+            "copies": 3
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "templateId": "firmware_ferret",
+            "health": 120,
+            "attack": 120,
+            "maxHealth": 120
+          },
+          {
+            "templateId": "overclock_hub",
+            "level": 2,
+            "copies": 3,
+            "health": 155,
+            "maxHealth": 155,
+            "attack": 135
+          },
+          {
+            "attack": 205,
+            "health": 195,
+            "copies": 3,
+            "templateId": "glitch_rat",
+            "level": 2,
+            "maxHealth": 195
+          }
+        ],
+        "timestamp": 1797608579630,
+        "randomSeed": 0.7319788950440902,
+        "id": "team_r6_1797608579630_0zns2j",
+        "round": 6,
+        "totalAtk": 745
+      },
       {
         "totalAtk": 215,
         "timestamp": 1797595563379,
@@ -33697,186 +33942,210 @@
         "teamFoilId": "foil_prismatic",
         "timestamp": 1792021647188,
         "totalHp": 260
-      },
-      {
-        "slots": [
-          {
-            "health": 20,
-            "templateId": "drone_mosquito",
-            "maxHealth": 20,
-            "copies": 1,
-            "attack": 30,
-            "level": 1
-          },
-          {
-            "level": 2,
-            "templateId": "vanguard_feeder",
-            "copies": 3,
-            "attack": 30,
-            "health": 40,
-            "maxHealth": 40
-          },
-          {
-            "maxHealth": 130,
-            "health": 130,
-            "templateId": "berserk_node",
-            "attack": 60,
-            "copies": 3,
-            "level": 2
-          },
-          {
-            "maxHealth": 30,
-            "level": 1,
-            "health": 30,
-            "templateId": "relay_proxy",
-            "attack": 25,
-            "copies": 1
-          },
-          {
-            "copies": 1,
-            "attack": 25,
-            "templateId": "relay_proxy",
-            "health": 30,
-            "maxHealth": 30,
-            "level": 1
-          }
-        ],
-        "totalAtk": 170,
-        "timestamp": 1791912869680,
-        "totalHp": 250,
-        "randomSeed": 0.46601419343374983,
-        "round": 6,
-        "id": "team_r6_1791912869680_463gwv",
-        "name": "Unhinged Goblin"
-      },
-      {
-        "randomSeed": 0.47492046236834984,
-        "timestamp": 1791845890211,
-        "totalHp": 390,
-        "slots": [
-          {
-            "health": 52,
-            "attack": 30,
-            "copies": 1,
-            "maxHealth": 52,
-            "level": 1,
-            "templateId": "cyber_pug"
-          },
-          {
-            "health": 57,
-            "maxHealth": 57,
-            "perks": [
-              "blockchain"
-            ],
-            "attack": 55,
-            "copies": 2,
-            "templateId": "crypto_staker",
-            "mods": [
-              {
-                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits.",
-                "bonusAttack": 0,
-                "name": "Blockchain",
-                "bonusHealth": 0,
-                "id": "blockchain"
-              }
-            ],
-            "level": 1
-          },
-          {
-            "perks": [
-              "temp_buffer"
-            ],
-            "health": 152,
-            "attack": 105,
-            "copies": 3,
-            "mods": [
-              {
-                "name": "Temp Buffer",
-                "bonusHealth": 0,
-                "bonusAttack": 0,
-                "id": "temp_buffer",
-                "description": "Held Perk: At combat start, grants +70 Temporary Health for battle. Resets to base Max HP in next shop phase."
-              }
-            ],
-            "level": 2,
-            "maxHealth": 152,
-            "templateId": "tank"
-          },
-          {
-            "level": 2,
-            "maxHealth": 72,
-            "templateId": "snack_vendor",
-            "health": 72,
-            "copies": 5,
-            "attack": 45
-          },
-          {
-            "level": 2,
-            "attack": 40,
-            "copies": 3,
-            "maxHealth": 57,
-            "health": 57,
-            "templateId": "overclock_hub"
-          }
-        ],
-        "round": 6,
-        "id": "team_r6_1791845890211_x8mpta",
-        "name": "Sloppy Sausage",
-        "totalAtk": 275
-      },
-      {
-        "round": 6,
-        "id": "team_r6_1791914093159_9snsb6",
-        "name": "Clumsy Plunger",
-        "slots": [
-          {
-            "templateId": "weapon_proxy",
-            "attack": 75,
-            "copies": 5,
-            "level": 2,
-            "health": 50,
-            "maxHealth": 50
-          },
-          {
-            "attack": 75,
-            "copies": 5,
-            "health": 70,
-            "templateId": "shield_proxy",
-            "level": 2,
-            "maxHealth": 70
-          },
-          {
-            "health": 25,
-            "attack": 20,
-            "copies": 1,
-            "maxHealth": 25,
-            "templateId": "rootkit_loader",
-            "level": 1
-          },
-          {
-            "health": 50,
-            "attack": 40,
-            "copies": 1,
-            "maxHealth": 50,
-            "level": 1,
-            "templateId": "glitch_rat"
-          },
-          {
-            "maxHealth": 30,
-            "templateId": "glitch_rat",
-            "health": 30,
-            "attack": 15,
-            "copies": 1,
-            "level": 1
-          }
-        ],
-        "totalAtk": 225,
-        "timestamp": 1791914093159,
-        "randomSeed": 0.48103922256022513,
-        "totalHp": 225
       }
     ],
     "7": [
+      {
+        "round": 7,
+        "totalHp": 730,
+        "id": "team_r7_1797604473530_jo6wxj",
+        "slots": [
+          {
+            "level": 1,
+            "attack": 125,
+            "copies": 2,
+            "maxHealth": 145,
+            "health": 145,
+            "templateId": "hard_freeze"
+          },
+          {
+            "attack": 40,
+            "level": 1,
+            "health": 55,
+            "templateId": "shield_proxy",
+            "copies": 1,
+            "maxHealth": 55
+          },
+          {
+            "templateId": "overclock_hub",
+            "level": 1,
+            "attack": 155,
+            "maxHealth": 125,
+            "copies": 1,
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "trojan_load"
+              }
+            ],
+            "perks": [
+              "trojan_load"
+            ],
+            "health": 125
+          },
+          {
+            "maxHealth": 200,
+            "templateId": "relay_proxy",
+            "health": 200,
+            "copies": 1,
+            "attack": 175,
+            "level": 1
+          },
+          {
+            "attack": 170,
+            "templateId": "glitch_rat",
+            "level": 1,
+            "copies": 1,
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 205,
+            "health": 205,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "bonusAttack": 0,
+                "id": "hardcoded",
+                "bonusHealth": 0
+              }
+            ]
+          }
+        ],
+        "randomSeed": 0.0020935096677605625,
+        "totalAtk": 665,
+        "timestamp": 1797604473530,
+        "name": "Drunken Spatula"
+      },
+      {
+        "round": 7,
+        "id": "team_r7_1797606327345_fyivu6",
+        "randomSeed": 0.37455400108501613,
+        "timestamp": 1797606327345,
+        "slots": [
+          {
+            "copies": 1,
+            "maxHealth": 160,
+            "health": 160,
+            "level": 1,
+            "perks": [
+              "hardcoded"
+            ],
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded"
+              }
+            ],
+            "templateId": "firmware_ferret",
+            "attack": 135
+          },
+          {
+            "health": 125,
+            "copies": 1,
+            "attack": 125,
+            "maxHealth": 125,
+            "level": 1,
+            "templateId": "router_rooster"
+          },
+          {
+            "copies": 2,
+            "health": 150,
+            "templateId": "relay_proxy",
+            "level": 1,
+            "maxHealth": 150,
+            "attack": 155
+          },
+          {
+            "level": 1,
+            "attack": 135,
+            "templateId": "overclock_hub",
+            "copies": 2,
+            "maxHealth": 170,
+            "health": 170
+          },
+          {
+            "templateId": "glitch_rat",
+            "health": 210,
+            "maxHealth": 210,
+            "copies": 4,
+            "attack": 255,
+            "level": 2
+          }
+        ],
+        "name": "Furious Meatball",
+        "totalAtk": 805,
+        "totalHp": 815
+      },
+      {
+        "randomSeed": 0.7080364964857098,
+        "timestamp": 1797608678899,
+        "id": "team_r7_1797608678899_lsilgy",
+        "totalAtk": 815,
+        "slots": [
+          {
+            "copies": 1,
+            "level": 1,
+            "health": 155,
+            "maxHealth": 155,
+            "attack": 145,
+            "templateId": "cyber_pug"
+          },
+          {
+            "attack": 140,
+            "maxHealth": 145,
+            "health": 145,
+            "templateId": "siphon_leech",
+            "level": 2,
+            "copies": 3
+          },
+          {
+            "health": 160,
+            "copies": 1,
+            "level": 1,
+            "attack": 130,
+            "maxHealth": 160,
+            "templateId": "firmware_ferret"
+          },
+          {
+            "copies": 3,
+            "health": 165,
+            "level": 2,
+            "templateId": "overclock_hub",
+            "maxHealth": 165,
+            "attack": 185
+          },
+          {
+            "copies": 3,
+            "level": 2,
+            "health": 205,
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "rate_limit"
+            ],
+            "maxHealth": 205,
+            "templateId": "glitch_rat",
+            "attack": 215
+          }
+        ],
+        "name": "Gigantic Chicken",
+        "totalHp": 830,
+        "round": 7
+      },
       {
         "timestamp": 1797595950096,
         "randomSeed": 0.5864401050270361,
@@ -40007,202 +40276,210 @@
         "timestamp": 1791977361079,
         "randomSeed": 0.7023591380631771,
         "id": "team_r7_1791977361079_kd1ocd"
-      },
+      }
+    ],
+    "8": [
       {
-        "wins": 0,
+        "name": "Drunken Spatula",
+        "totalHp": 810,
+        "totalAtk": 770,
+        "round": 8,
+        "id": "team_r8_1797604531350_822eog",
+        "randomSeed": 0.7499300887971819,
+        "timestamp": 1797604531350,
         "slots": [
           {
-            "templateId": "trojan_exe",
-            "maxHealth": 50,
-            "level": 1,
-            "copies": 1,
-            "health": 50,
-            "attack": 35
-          },
-          {
-            "templateId": "relay_proxy",
-            "maxHealth": 100,
-            "level": 2,
-            "copies": 3,
-            "health": 100,
-            "attack": 80
-          },
-          {
-            "health": 90,
-            "attack": 60,
-            "copies": 3,
-            "maxHealth": 90,
-            "level": 2,
-            "templateId": "armor_pangolin"
-          },
-          {
-            "templateId": "trojan_distributor",
-            "maxHealth": 45,
-            "attack": 20,
-            "copies": 1,
-            "health": 45,
+            "attack": 145,
+            "templateId": "hard_freeze",
+            "health": 165,
+            "maxHealth": 165,
+            "copies": 2,
             "level": 1
           },
           {
-            "templateId": "goldfish",
-            "maxHealth": 50,
-            "level": 2,
-            "attack": 40,
-            "health": 50,
-            "copies": 3
-          }
-        ],
-        "id": "team_r7_1791929451661_od4ctx",
-        "totalHp": 335,
-        "battlesCount": 3,
-        "name": "Sleepy Cupcake",
-        "randomSeed": 0.7219490739276486,
-        "timestamp": 1791929451661,
-        "lastBattleTime": 1792000377218,
-        "losses": 3,
-        "totalAtk": 235,
-        "round": 7
-      },
-      {
-        "totalHp": 440,
-        "randomSeed": 0.47998954641653724,
-        "id": "team_r7_1791845968595_tjh9af",
-        "totalAtk": 325,
-        "timestamp": 1791845968595,
-        "round": 7,
-        "name": "Sloppy Sausage",
-        "slots": [
-          {
-            "attack": 30,
-            "health": 52,
             "level": 1,
-            "maxHealth": 52,
-            "templateId": "cyber_pug",
-            "copies": 1
+            "copies": 1,
+            "maxHealth": 95,
+            "health": 95,
+            "templateId": "shield_proxy",
+            "attack": 85
           },
           {
-            "health": 62,
-            "attack": 60,
-            "level": 2,
-            "copies": 3,
+            "health": 125,
             "mods": [
               {
-                "name": "Blockchain",
-                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits.",
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
                 "bonusHealth": 0,
-                "id": "blockchain",
-                "bonusAttack": 0
+                "bonusAttack": 0,
+                "name": "Trojan Load"
               }
             ],
-            "templateId": "crypto_staker",
-            "maxHealth": 62,
             "perks": [
-              "blockchain"
-            ]
+              "trojan_load"
+            ],
+            "templateId": "overclock_hub",
+            "copies": 1,
+            "attack": 155,
+            "level": 1,
+            "maxHealth": 125
           },
           {
-            "level": 2,
+            "copies": 1,
+            "level": 1,
+            "health": 200,
+            "templateId": "relay_proxy",
+            "maxHealth": 200,
+            "attack": 210
+          },
+          {
+            "copies": 1,
+            "health": 225,
+            "level": 1,
+            "maxHealth": 225,
+            "perks": [
+              "hardcoded"
+            ],
+            "templateId": "glitch_rat",
             "mods": [
               {
-                "name": "Temp Buffer",
-                "id": "temp_buffer",
-                "description": "Held Perk: At combat start, grants +70 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "bonusHealth": 0,
                 "bonusAttack": 0,
-                "bonusHealth": 0
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded"
               }
             ],
-            "health": 192,
-            "maxHealth": 192,
-            "attack": 145,
-            "copies": 5,
-            "templateId": "tank",
-            "perks": [
-              "temp_buffer"
-            ]
-          },
-          {
-            "attack": 50,
-            "maxHealth": 77,
-            "health": 77,
-            "templateId": "snack_vendor",
-            "level": 3,
-            "copies": 6
-          },
-          {
-            "copies": 3,
-            "attack": 40,
-            "level": 2,
-            "health": 57,
-            "maxHealth": 57,
-            "templateId": "overclock_hub"
+            "attack": 175
           }
         ]
       },
       {
-        "totalHp": 275,
-        "randomSeed": 0.0235841196585439,
+        "timestamp": 1797606427486,
+        "name": "Furious Meatball",
+        "round": 8,
+        "totalAtk": 830,
+        "id": "team_r8_1797606427486_v7dgby",
+        "randomSeed": 0.5161378904449755,
+        "totalHp": 840,
         "slots": [
           {
-            "attack": 35,
-            "maxHealth": 30,
+            "copies": 1,
+            "health": 160,
+            "level": 1,
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 160,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "bonusHealth": 0,
+                "id": "hardcoded"
+              }
+            ],
+            "attack": 135,
+            "templateId": "firmware_ferret"
+          },
+          {
+            "health": 135,
             "templateId": "router_rooster",
-            "copies": 2,
-            "health": 30,
-            "level": 1
-          },
-          {
-            "level": 2,
-            "maxHealth": 55,
             "copies": 3,
-            "health": 55,
-            "templateId": "crypto_staker",
-            "attack": 60
-          },
-          {
-            "attack": 45,
-            "health": 50,
-            "copies": 3,
-            "templateId": "vanguard_feeder",
-            "maxHealth": 50,
+            "maxHealth": 135,
+            "attack": 135,
             "level": 2
           },
           {
-            "attack": 50,
-            "maxHealth": 55,
-            "copies": 6,
-            "health": 55,
-            "level": 3,
-            "templateId": "glitch_rat"
+            "copies": 2,
+            "level": 1,
+            "health": 150,
+            "templateId": "relay_proxy",
+            "maxHealth": 150,
+            "attack": 155
           },
           {
+            "attack": 140,
+            "templateId": "overclock_hub",
+            "maxHealth": 175,
+            "health": 175,
+            "level": 2,
+            "copies": 3
+          },
+          {
+            "health": 220,
+            "maxHealth": 220,
+            "copies": 4,
+            "attack": 265,
+            "level": 2,
+            "templateId": "glitch_rat"
+          }
+        ]
+      },
+      {
+        "totalAtk": 915,
+        "id": "team_r8_1797608789417_q1p810",
+        "timestamp": 1797608789417,
+        "slots": [
+          {
+            "copies": 1,
+            "maxHealth": 155,
+            "health": 155,
+            "level": 1,
+            "templateId": "cyber_pug",
+            "attack": 145
+          },
+          {
+            "attack": 140,
+            "maxHealth": 145,
+            "templateId": "siphon_leech",
+            "health": 145,
+            "copies": 3,
+            "level": 2
+          },
+          {
+            "level": 1,
+            "attack": 160,
+            "copies": 1,
+            "health": 190,
+            "templateId": "firmware_ferret",
+            "maxHealth": 190
+          },
+          {
+            "attack": 235,
+            "health": 210,
+            "copies": 6,
+            "level": 3,
+            "templateId": "overclock_hub",
+            "maxHealth": 210
+          },
+          {
+            "health": 225,
             "perks": [
-              "backup"
+              "rate_limit"
             ],
-            "attack": 100,
-            "maxHealth": 85,
-            "copies": 7,
-            "health": 85,
+            "maxHealth": 225,
+            "templateId": "glitch_rat",
+            "copies": 3,
+            "attack": 235,
             "mods": [
               {
-                "description": "Held Perk: On Crash, gives the back-most friendly unit +10 ATK and +10 HP.",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "name": "RateLimiter",
                 "bonusAttack": 0,
-                "id": "backup",
-                "name": "Back up",
                 "bonusHealth": 0
               }
             ],
-            "level": 3,
-            "templateId": "goldfish"
+            "level": 2
           }
         ],
-        "name": "Fluffy Pants",
-        "round": 7,
-        "timestamp": 1791812069669,
-        "totalAtk": 290,
-        "id": "team_r7_1791812069669_m4syxn"
-      }
-    ],
-    "8": [
+        "name": "Gigantic Chicken",
+        "round": 8,
+        "randomSeed": 0.4570764935600692,
+        "totalHp": 925
+      },
       {
         "name": "Blazing Sandwich",
         "id": "team_r8_1797597524038_49s99m",
@@ -46487,221 +46764,222 @@
         ],
         "timestamp": 1792000321858,
         "round": 8
-      },
-      {
-        "totalHp": 245,
-        "id": "team_r8_1791899584281_llgtg4",
-        "name": "Feral Meatball",
-        "slots": [
-          {
-            "maxHealth": 70,
-            "attack": 50,
-            "health": 70,
-            "copies": 1,
-            "level": 1,
-            "templateId": "priority_queue"
-          },
-          {
-            "templateId": "vanguard_feeder",
-            "level": 1,
-            "attack": 20,
-            "maxHealth": 30,
-            "health": 30,
-            "copies": 1
-          },
-          {
-            "health": 40,
-            "copies": 3,
-            "perks": [
-              "hardcoded"
-            ],
-            "maxHealth": 40,
-            "mods": [
-              {
-                "name": "Hardcoded",
-                "bonusHealth": 0,
-                "bonusAttack": 0,
-                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
-                "id": "hardcoded"
-              }
-            ],
-            "level": 2,
-            "attack": 25,
-            "templateId": "berserk_node"
-          },
-          {
-            "health": 60,
-            "copies": 6,
-            "templateId": "trojan_distributor",
-            "maxHealth": 60,
-            "level": 3,
-            "attack": 45
-          },
-          {
-            "copies": 3,
-            "health": 45,
-            "templateId": "relay_proxy",
-            "attack": 35,
-            "maxHealth": 45,
-            "level": 2
-          }
-        ],
-        "timestamp": 1791899584281,
-        "round": 8,
-        "randomSeed": 0.9244778286545052,
-        "totalAtk": 175
-      },
-      {
-        "teamFoilId": "foil_prismatic",
-        "round": 8,
-        "randomSeed": 0.9719312607000885,
-        "totalAtk": 280,
-        "slots": [
-          {
-            "level": 1,
-            "copies": 2,
-            "health": 65,
-            "foil": "foil_prismatic",
-            "attack": 80,
-            "templateId": "bsod",
-            "maxHealth": 65
-          },
-          {
-            "level": 1,
-            "templateId": "crash_dump_exe",
-            "attack": 35,
-            "maxHealth": 50,
-            "copies": 1,
-            "health": 50,
-            "foil": "foil_prismatic"
-          },
-          {
-            "templateId": "spam_pigeon",
-            "attack": 50,
-            "level": 2,
-            "copies": 4,
-            "health": 55,
-            "foil": "foil_prismatic",
-            "mods": [
-              {
-                "bonusAttack": 0,
-                "name": "Trojan Load",
-                "bonusHealth": 0,
-                "id": "trojan_load",
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
-              }
-            ],
-            "perks": [
-              "trojan_load"
-            ],
-            "maxHealth": 55
-          },
-          {
-            "maxHealth": 90,
-            "foil": "foil_prismatic",
-            "copies": 3,
-            "health": 90,
-            "level": 2,
-            "attack": 80,
-            "templateId": "trojan_exe"
-          },
-          {
-            "copies": 5,
-            "health": 40,
-            "foil": "foil_prismatic",
-            "templateId": "rootkit_loader",
-            "maxHealth": 40,
-            "level": 2,
-            "attack": 35
-          }
-        ],
-        "timestamp": 1792000131767,
-        "totalHp": 300,
-        "id": "team_r8_1792000131767_uy8i40",
-        "arenaSkinId": "arena_villa_straylight",
-        "name": "Turbo Waffle"
-      },
-      {
-        "round": 8,
-        "slots": [
-          {
-            "maxHealth": 100,
-            "templateId": "ddos_daemon",
-            "attack": 105,
-            "health": 100,
-            "copies": 1,
-            "level": 1
-          },
-          {
-            "maxHealth": 55,
-            "copies": 2,
-            "health": 55,
-            "level": 1,
-            "templateId": "bandwidth_spider",
-            "attack": 60
-          },
-          {
-            "copies": 3,
-            "health": 50,
-            "templateId": "weapon_proxy",
-            "level": 2,
-            "maxHealth": 50,
-            "attack": 75
-          },
-          {
-            "mods": [
-              {
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "name": "Trojan Load",
-                "bonusAttack": 0,
-                "bonusHealth": 0,
-                "id": "trojan_load"
-              }
-            ],
-            "copies": 3,
-            "health": 30,
-            "level": 2,
-            "templateId": "spam_pigeon",
-            "attack": 45,
-            "perks": [
-              "trojan_load"
-            ],
-            "maxHealth": 30
-          },
-          {
-            "health": 55,
-            "copies": 5,
-            "maxHealth": 55,
-            "perks": [
-              "trojan_load"
-            ],
-            "mods": [
-              {
-                "bonusAttack": 0,
-                "bonusHealth": 0,
-                "name": "Trojan Load",
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "id": "trojan_load"
-              }
-            ],
-            "level": 2,
-            "attack": 40,
-            "templateId": "glitch_rat"
-          }
-        ],
-        "totalAtk": 325,
-        "battlesCount": 1,
-        "totalHp": 290,
-        "losses": 0,
-        "name": "Psychic Marmot",
-        "lastBattleTime": 1791919966435,
-        "timestamp": 1791806883211,
-        "randomSeed": 0.9809948280453263,
-        "wins": 1,
-        "id": "team_r8_1791806883211_py3gbq"
       }
     ],
     "9": [
+      {
+        "slots": [
+          {
+            "copies": 3,
+            "templateId": "hard_freeze",
+            "maxHealth": 170,
+            "level": 2,
+            "health": 170,
+            "attack": 155
+          },
+          {
+            "health": 95,
+            "copies": 1,
+            "attack": 120,
+            "level": 1,
+            "templateId": "shield_proxy",
+            "maxHealth": 95
+          },
+          {
+            "level": 1,
+            "attack": 155,
+            "mods": [
+              {
+                "name": "Trojan Load",
+                "id": "trojan_load",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
+              }
+            ],
+            "copies": 1,
+            "perks": [
+              "trojan_load"
+            ],
+            "maxHealth": 125,
+            "health": 125,
+            "templateId": "overclock_hub"
+          },
+          {
+            "health": 200,
+            "maxHealth": 200,
+            "copies": 1,
+            "attack": 235,
+            "templateId": "relay_proxy",
+            "level": 1
+          },
+          {
+            "templateId": "glitch_rat",
+            "level": 1,
+            "attack": 175,
+            "maxHealth": 225,
+            "copies": 1,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded"
+              }
+            ],
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 225
+          }
+        ],
+        "round": 9,
+        "totalAtk": 840,
+        "totalHp": 815,
+        "id": "team_r9_1797604626070_bjjt8p",
+        "timestamp": 1797604626070,
+        "randomSeed": 0.9139499931898414,
+        "name": "Drunken Spatula"
+      },
+      {
+        "round": 9,
+        "totalAtk": 880,
+        "totalHp": 900,
+        "id": "team_r9_1797606553006_d27x32",
+        "timestamp": 1797606553006,
+        "name": "Furious Meatball",
+        "slots": [
+          {
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 135,
+            "health": 160,
+            "copies": 1,
+            "templateId": "firmware_ferret",
+            "maxHealth": 160,
+            "level": 1,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "hardcoded",
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ]
+          },
+          {
+            "copies": 4,
+            "templateId": "router_rooster",
+            "health": 140,
+            "level": 2,
+            "maxHealth": 140,
+            "attack": 140
+          },
+          {
+            "level": 1,
+            "templateId": "relay_proxy",
+            "maxHealth": 150,
+            "copies": 2,
+            "health": 150,
+            "attack": 155
+          },
+          {
+            "attack": 170,
+            "maxHealth": 215,
+            "health": 215,
+            "templateId": "overclock_hub",
+            "copies": 4,
+            "level": 2
+          },
+          {
+            "level": 2,
+            "attack": 280,
+            "maxHealth": 235,
+            "copies": 4,
+            "templateId": "glitch_rat",
+            "health": 235
+          }
+        ],
+        "randomSeed": 0.6872256365982349
+      },
+      {
+        "id": "team_r9_1797608861402_2fh4dn",
+        "randomSeed": 0.6610306948121664,
+        "round": 9,
+        "timestamp": 1797608861402,
+        "name": "Gigantic Chicken",
+        "totalHp": 1035,
+        "totalAtk": 1040,
+        "slots": [
+          {
+            "copies": 1,
+            "templateId": "cyber_pug",
+            "maxHealth": 175,
+            "health": 175,
+            "level": 1,
+            "attack": 165
+          },
+          {
+            "level": 2,
+            "maxHealth": 175,
+            "copies": 3,
+            "health": 175,
+            "templateId": "siphon_leech",
+            "attack": 175
+          },
+          {
+            "level": 1,
+            "copies": 1,
+            "health": 200,
+            "maxHealth": 200,
+            "templateId": "firmware_ferret",
+            "attack": 170
+          },
+          {
+            "health": 260,
+            "maxHealth": 260,
+            "templateId": "overclock_hub",
+            "perks": [
+              "rate_limit"
+            ],
+            "copies": 6,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "RateLimiter",
+                "id": "rate_limiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "attack": 265,
+            "level": 3
+          },
+          {
+            "maxHealth": 225,
+            "templateId": "glitch_rat",
+            "level": 2,
+            "attack": 265,
+            "copies": 3,
+            "perks": [
+              "rate_limit"
+            ],
+            "health": 225,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "name": "RateLimiter",
+                "id": "rate_limiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ]
+          }
+        ]
+      },
       {
         "id": "team_r9_1797597630112_nznogs",
         "round": 9,
@@ -53174,6 +53452,231 @@
       }
     ],
     "10": [
+      {
+        "round": 10,
+        "totalAtk": 875,
+        "randomSeed": 0.8808317450701225,
+        "id": "team_r10_1797604726563_24igib",
+        "totalHp": 865,
+        "timestamp": 1797604726563,
+        "name": "Drunken Spatula",
+        "slots": [
+          {
+            "level": 2,
+            "attack": 165,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Hardcoded"
+              }
+            ],
+            "templateId": "hard_freeze",
+            "copies": 3,
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 200,
+            "maxHealth": 200
+          },
+          {
+            "maxHealth": 95,
+            "health": 95,
+            "copies": 1,
+            "attack": 120,
+            "level": 1,
+            "templateId": "shield_proxy"
+          },
+          {
+            "copies": 1,
+            "health": 125,
+            "level": 1,
+            "perks": [
+              "trojan_load"
+            ],
+            "maxHealth": 125,
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "id": "trojan_load",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "overclock_hub",
+            "attack": 155
+          },
+          {
+            "templateId": "relay_proxy",
+            "level": 1,
+            "copies": 1,
+            "maxHealth": 200,
+            "health": 200,
+            "attack": 235
+          },
+          {
+            "level": 1,
+            "templateId": "glitch_rat",
+            "maxHealth": 245,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Hardcoded"
+              }
+            ],
+            "attack": 200,
+            "copies": 1,
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 245
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "timestamp": 1797606625214,
+        "id": "team_r10_1797606625214_m7d2j0",
+        "totalAtk": 930,
+        "slots": [
+          {
+            "maxHealth": 170,
+            "level": 1,
+            "templateId": "firmware_ferret",
+            "attack": 145,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "copies": 1,
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 170
+          },
+          {
+            "attack": 140,
+            "level": 2,
+            "health": 140,
+            "templateId": "router_rooster",
+            "maxHealth": 140,
+            "copies": 4
+          },
+          {
+            "level": 1,
+            "attack": 155,
+            "copies": 2,
+            "templateId": "relay_proxy",
+            "maxHealth": 150,
+            "health": 150
+          },
+          {
+            "health": 240,
+            "maxHealth": 240,
+            "copies": 6,
+            "level": 3,
+            "attack": 195,
+            "templateId": "overclock_hub"
+          },
+          {
+            "templateId": "glitch_rat",
+            "level": 2,
+            "attack": 295,
+            "maxHealth": 250,
+            "copies": 4,
+            "health": 250
+          }
+        ],
+        "totalHp": 950,
+        "name": "Furious Meatball",
+        "randomSeed": 0.18831185090700608
+      },
+      {
+        "name": "Gigantic Chicken",
+        "id": "team_r10_1797608960245_nrni2u",
+        "randomSeed": 0.7106468498093464,
+        "slots": [
+          {
+            "level": 1,
+            "attack": 165,
+            "maxHealth": 175,
+            "templateId": "cyber_pug",
+            "copies": 1,
+            "health": 175
+          },
+          {
+            "level": 2,
+            "templateId": "siphon_leech",
+            "attack": 175,
+            "maxHealth": 175,
+            "copies": 3,
+            "health": 175
+          },
+          {
+            "level": 1,
+            "attack": 180,
+            "copies": 1,
+            "maxHealth": 210,
+            "templateId": "firmware_ferret",
+            "health": 210
+          },
+          {
+            "level": 3,
+            "copies": 6,
+            "templateId": "overclock_hub",
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "name": "RateLimiter",
+                "bonusAttack": 0,
+                "id": "rate_limiter",
+                "bonusHealth": 0
+              }
+            ],
+            "health": 345,
+            "maxHealth": 345,
+            "attack": 335,
+            "perks": [
+              "rate_limit"
+            ]
+          },
+          {
+            "perks": [
+              "rate_limit"
+            ],
+            "attack": 265,
+            "templateId": "glitch_rat",
+            "health": 225,
+            "copies": 3,
+            "maxHealth": 225,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "name": "RateLimiter",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "rate_limiter"
+              }
+            ],
+            "level": 2
+          }
+        ],
+        "totalHp": 1130,
+        "timestamp": 1797608960245,
+        "totalAtk": 1120,
+        "round": 10
+      },
       {
         "id": "team_r10_1797597958963_6z9xj9",
         "randomSeed": 0.11642102272424448,
@@ -59841,6 +60344,255 @@
       }
     ],
     "11": [
+      {
+        "slots": [
+          {
+            "maxHealth": 200,
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 165,
+            "health": 200,
+            "templateId": "hard_freeze",
+            "copies": 3,
+            "level": 2,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ]
+          },
+          {
+            "copies": 1,
+            "templateId": "shield_proxy",
+            "health": 95,
+            "level": 1,
+            "perks": [
+              "frontload"
+            ],
+            "attack": 125,
+            "maxHealth": 95,
+            "mods": [
+              {
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Frontload"
+              }
+            ]
+          },
+          {
+            "level": 1,
+            "copies": 2,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Trojan Load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load"
+              }
+            ],
+            "health": 130,
+            "templateId": "overclock_hub",
+            "maxHealth": 130,
+            "attack": 165,
+            "perks": [
+              "trojan_load"
+            ]
+          },
+          {
+            "attack": 235,
+            "maxHealth": 200,
+            "health": 200,
+            "templateId": "relay_proxy",
+            "level": 1,
+            "copies": 1
+          },
+          {
+            "health": 250,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "hardcoded"
+              }
+            ],
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 1,
+            "attack": 210,
+            "level": 1,
+            "templateId": "glitch_rat",
+            "maxHealth": 250
+          }
+        ],
+        "totalHp": 875,
+        "totalAtk": 900,
+        "randomSeed": 0.7465919824502367,
+        "name": "Drunken Spatula",
+        "timestamp": 1797604822928,
+        "round": 11,
+        "id": "team_r11_1797604822928_q5mbrz"
+      },
+      {
+        "slots": [
+          {
+            "level": 2,
+            "copies": 3,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "hardcoded"
+              }
+            ],
+            "health": 200,
+            "templateId": "firmware_ferret",
+            "attack": 205,
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 200
+          },
+          {
+            "attack": 140,
+            "templateId": "router_rooster",
+            "maxHealth": 140,
+            "level": 2,
+            "health": 140,
+            "copies": 4
+          },
+          {
+            "copies": 2,
+            "health": 155,
+            "level": 1,
+            "templateId": "relay_proxy",
+            "maxHealth": 155,
+            "attack": 160
+          },
+          {
+            "level": 3,
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "bonusHealth": 0,
+                "name": "Trojan Load",
+                "bonusAttack": 0,
+                "id": "trojan_load"
+              }
+            ],
+            "copies": 6,
+            "maxHealth": 255,
+            "health": 255,
+            "templateId": "overclock_hub",
+            "attack": 225,
+            "perks": [
+              "trojan_load"
+            ]
+          },
+          {
+            "health": 265,
+            "copies": 4,
+            "attack": 310,
+            "maxHealth": 265,
+            "level": 2,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "totalHp": 1015,
+        "round": 11,
+        "id": "team_r11_1797606787790_bls6xl",
+        "randomSeed": 0.6414593993784623,
+        "totalAtk": 1040,
+        "timestamp": 1797606787790,
+        "name": "Furious Meatball"
+      },
+      {
+        "totalHp": 1225,
+        "randomSeed": 0.7663123995884105,
+        "totalAtk": 1175,
+        "slots": [
+          {
+            "attack": 190,
+            "maxHealth": 205,
+            "health": 205,
+            "templateId": "cyber_pug",
+            "copies": 3,
+            "level": 2
+          },
+          {
+            "level": 2,
+            "attack": 175,
+            "copies": 3,
+            "maxHealth": 175,
+            "health": 175,
+            "templateId": "siphon_leech"
+          },
+          {
+            "maxHealth": 225,
+            "level": 1,
+            "templateId": "firmware_ferret",
+            "copies": 2,
+            "health": 225,
+            "attack": 195
+          },
+          {
+            "level": 3,
+            "templateId": "overclock_hub",
+            "mods": [
+              {
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "copies": 6,
+            "maxHealth": 395,
+            "health": 395,
+            "attack": 350,
+            "perks": [
+              "rate_limit"
+            ]
+          },
+          {
+            "health": 225,
+            "perks": [
+              "rate_limit"
+            ],
+            "copies": 3,
+            "attack": 265,
+            "mods": [
+              {
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 225,
+            "level": 2,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "id": "team_r11_1797609068713_1llxoj",
+        "round": 11,
+        "timestamp": 1797609068713,
+        "name": "Gigantic Chicken"
+      },
       {
         "randomSeed": 0.33893838619379,
         "totalAtk": 515,
@@ -66855,6 +67607,255 @@
       }
     ],
     "12": [
+      {
+        "slots": [
+          {
+            "attack": 165,
+            "maxHealth": 200,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "hard_freeze",
+            "perks": [
+              "hardcoded"
+            ],
+            "level": 2,
+            "health": 200,
+            "copies": 3
+          },
+          {
+            "level": 1,
+            "maxHealth": 95,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "name": "Frontload"
+              }
+            ],
+            "attack": 125,
+            "templateId": "shield_proxy",
+            "copies": 1,
+            "health": 95,
+            "perks": [
+              "frontload"
+            ]
+          },
+          {
+            "copies": 2,
+            "health": 130,
+            "level": 1,
+            "maxHealth": 130,
+            "perks": [
+              "trojan_load"
+            ],
+            "mods": [
+              {
+                "name": "Trojan Load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "attack": 165,
+            "templateId": "overclock_hub"
+          },
+          {
+            "level": 1,
+            "attack": 270,
+            "copies": 1,
+            "maxHealth": 280,
+            "health": 280,
+            "templateId": "relay_proxy"
+          },
+          {
+            "health": 250,
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 1,
+            "templateId": "glitch_rat",
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "attack": 210,
+            "level": 1,
+            "maxHealth": 250
+          }
+        ],
+        "timestamp": 1797604883522,
+        "name": "Drunken Spatula",
+        "totalHp": 955,
+        "id": "team_r12_1797604883522_6mqpcd",
+        "totalAtk": 935,
+        "round": 12,
+        "randomSeed": 0.3748899228296284
+      },
+      {
+        "slots": [
+          {
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "health": 220,
+            "copies": 3,
+            "templateId": "firmware_ferret",
+            "perks": [
+              "hardcoded"
+            ],
+            "level": 2,
+            "attack": 225,
+            "maxHealth": 220
+          },
+          {
+            "health": 160,
+            "maxHealth": 160,
+            "copies": 4,
+            "attack": 175,
+            "level": 2,
+            "templateId": "router_rooster"
+          },
+          {
+            "level": 1,
+            "templateId": "relay_proxy",
+            "attack": 160,
+            "maxHealth": 155,
+            "copies": 2,
+            "health": 155
+          },
+          {
+            "level": 3,
+            "copies": 6,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load",
+                "name": "Trojan Load"
+              }
+            ],
+            "health": 300,
+            "templateId": "overclock_hub",
+            "attack": 285,
+            "maxHealth": 300,
+            "perks": [
+              "trojan_load"
+            ]
+          },
+          {
+            "level": 2,
+            "copies": 4,
+            "templateId": "glitch_rat",
+            "maxHealth": 300,
+            "health": 300,
+            "attack": 360
+          }
+        ],
+        "timestamp": 1797606892112,
+        "totalHp": 1135,
+        "totalAtk": 1205,
+        "name": "Furious Meatball",
+        "id": "team_r12_1797606892112_9al5zm",
+        "randomSeed": 0.26717276954507585,
+        "round": 12
+      },
+      {
+        "totalAtk": 1275,
+        "timestamp": 1797609136477,
+        "round": 12,
+        "id": "team_r12_1797609136477_n1a08g",
+        "name": "Gigantic Chicken",
+        "slots": [
+          {
+            "templateId": "cyber_pug",
+            "level": 2,
+            "attack": 190,
+            "copies": 3,
+            "health": 205,
+            "maxHealth": 205
+          },
+          {
+            "templateId": "siphon_leech",
+            "level": 2,
+            "attack": 175,
+            "maxHealth": 175,
+            "copies": 3,
+            "health": 175
+          },
+          {
+            "level": 2,
+            "maxHealth": 270,
+            "attack": 235,
+            "templateId": "firmware_ferret",
+            "copies": 3,
+            "health": 270
+          },
+          {
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "level": 3,
+            "copies": 6,
+            "maxHealth": 395,
+            "health": 395,
+            "attack": 350,
+            "templateId": "overclock_hub",
+            "perks": [
+              "rate_limit"
+            ]
+          },
+          {
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "name": "RateLimiter",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "health": 295,
+            "templateId": "glitch_rat",
+            "copies": 3,
+            "perks": [
+              "rate_limit"
+            ],
+            "level": 2,
+            "attack": 325,
+            "maxHealth": 295
+          }
+        ],
+        "randomSeed": 0.4924508083937915,
+        "totalHp": 1340
+      },
       {
         "timestamp": 1797598509941,
         "totalHp": 505,
@@ -74194,380 +75195,294 @@
             "maxHealth": 55
           }
         ]
-      },
+      }
+    ],
+    "13": [
       {
-        "totalHp": 445,
-        "timestamp": 1791918342677,
-        "id": "team_r12_1791918342677_226yv9",
+        "id": "team_r13_1797605117109_080sxx",
         "slots": [
           {
-            "maxHealth": 65,
-            "perks": [
-              "blockchain"
-            ],
-            "level": 1,
-            "copies": 1,
+            "level": 2,
             "mods": [
               {
-                "name": "Blockchain",
-                "bonusAttack": 0,
-                "id": "blockchain",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded",
                 "bonusHealth": 0,
-                "description": "Held Perk: At the end of each shop phase, permanently increases unit's recycle value by +15 Credits."
+                "bonusAttack": 0
               }
             ],
-            "attack": 65,
-            "health": 65,
-            "templateId": "defrag_otter"
+            "templateId": "hard_freeze",
+            "copies": 3,
+            "maxHealth": 200,
+            "health": 200,
+            "attack": 165,
+            "perks": [
+              "hardcoded"
+            ]
           },
           {
-            "attack": 70,
-            "health": 40,
-            "maxHealth": 40,
-            "copies": 2,
-            "templateId": "bandwidth_spider",
+            "templateId": "shield_proxy",
+            "perks": [
+              "frontload"
+            ],
+            "attack": 125,
+            "maxHealth": 95,
+            "health": 95,
+            "mods": [
+              {
+                "id": "frontload",
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "bonusHealth": 0,
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              }
+            ],
+            "copies": 1,
             "level": 1
           },
           {
+            "templateId": "overclock_hub",
+            "attack": 195,
+            "perks": [
+              "trojan_load"
+            ],
             "mods": [
               {
+                "id": "trojan_load",
                 "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "bonusHealth": 0,
                 "name": "Trojan Load",
-                "bonusAttack": 0,
-                "id": "trojan_load"
+                "bonusHealth": 0,
+                "bonusAttack": 0
               }
             ],
-            "level": 1,
-            "perks": [
-              "trojan_load"
-            ],
-            "maxHealth": 35,
-            "templateId": "glitch_rat",
-            "copies": 1,
-            "health": 35,
-            "attack": 65
+            "health": 155,
+            "level": 2,
+            "maxHealth": 155,
+            "copies": 4
           },
           {
-            "attack": 55,
-            "health": 55,
+            "health": 310,
+            "maxHealth": 310,
             "copies": 1,
-            "maxHealth": 55,
-            "templateId": "glitch_rat",
             "level": 1,
+            "templateId": "relay_proxy",
+            "attack": 280
+          },
+          {
+            "templateId": "glitch_rat",
+            "health": 250,
             "perks": [
-              "trojan_load"
+              "hardcoded"
             ],
+            "copies": 1,
+            "maxHealth": 250,
+            "attack": 210,
             "mods": [
               {
+                "bonusAttack": 0,
                 "bonusHealth": 0,
-                "name": "Trojan Load",
-                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
-                "id": "trojan_load",
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded"
+              }
+            ],
+            "level": 1
+          }
+        ],
+        "totalHp": 1010,
+        "timestamp": 1797605117109,
+        "name": "Drunken Spatula",
+        "randomSeed": 0.809677026968948,
+        "totalAtk": 975,
+        "round": 13
+      },
+      {
+        "name": "Furious Meatball",
+        "randomSeed": 0.8484341521340678,
+        "round": 13,
+        "id": "team_r13_1797607033232_gyu64e",
+        "totalAtk": 1395,
+        "slots": [
+          {
+            "copies": 3,
+            "health": 255,
+            "level": 2,
+            "templateId": "firmware_ferret",
+            "maxHealth": 255,
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 260,
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusHealth": 0,
                 "bonusAttack": 0
               }
             ]
           },
           {
-            "health": 250,
-            "attack": 300,
-            "templateId": "trex",
-            "copies": 9,
+            "health": 180,
+            "templateId": "router_rooster",
+            "copies": 4,
+            "attack": 195,
+            "level": 2,
+            "maxHealth": 180
+          },
+          {
+            "copies": 3,
+            "level": 2,
+            "health": 180,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "hardcoded",
+                "name": "Hardcoded"
+              }
+            ],
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 180,
+            "templateId": "relay_proxy",
+            "attack": 215
+          },
+          {
+            "perks": [
+              "trojan_load"
+            ],
+            "attack": 365,
+            "health": 335,
+            "maxHealth": 335,
+            "copies": 6,
+            "level": 3,
             "mods": [
               {
                 "bonusAttack": 0,
                 "bonusHealth": 0,
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload"
-              },
+                "name": "Trojan Load",
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
+              }
+            ],
+            "templateId": "overclock_hub"
+          },
+          {
+            "level": 2,
+            "maxHealth": 300,
+            "templateId": "glitch_rat",
+            "attack": 360,
+            "copies": 4,
+            "health": 300
+          }
+        ],
+        "timestamp": 1797607033232,
+        "totalHp": 1250
+      },
+      {
+        "name": "Gigantic Chicken",
+        "round": 13,
+        "id": "team_r13_1797609253157_0ba134",
+        "totalAtk": 1420,
+        "totalHp": 1500,
+        "slots": [
+          {
+            "attack": 190,
+            "maxHealth": 205,
+            "health": 205,
+            "level": 2,
+            "copies": 3,
+            "templateId": "cyber_pug"
+          },
+          {
+            "copies": 3,
+            "level": 2,
+            "mods": [
               {
-                "id": "frontload",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "name": "Cascade Trigger",
+                "id": "cascade_trigger",
                 "bonusAttack": 0,
-                "bonusHealth": 0,
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "name": "Frontload"
-              },
-              {
-                "bonusAttack": 0,
-                "name": "Frontload",
-                "id": "frontload",
-                "bonusHealth": 0,
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
-              },
-              {
-                "name": "Frontload",
-                "bonusAttack": 0,
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload",
-                "bonusHealth": 0
-              },
-              {
-                "name": "Frontload",
-                "bonusAttack": 0,
-                "id": "frontload",
-                "bonusHealth": 0,
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
-              },
-              {
-                "bonusHealth": 0,
-                "id": "frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "name": "Frontload",
-                "bonusAttack": 0
-              },
-              {
-                "bonusAttack": 0,
-                "bonusHealth": 0,
-                "name": "Frontload",
-                "id": "frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
-              },
-              {
-                "bonusHealth": 0,
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload",
-                "bonusAttack": 0
-              },
-              {
-                "bonusAttack": 0,
-                "id": "frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "name": "Frontload",
-                "bonusHealth": 0
-              },
-              {
-                "id": "frontload",
-                "bonusAttack": 0,
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusHealth": 0
-              },
-              {
-                "bonusHealth": 0,
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload",
-                "bonusAttack": 0
-              },
-              {
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusHealth": 0,
-                "bonusAttack": 0,
-                "name": "Frontload",
-                "id": "frontload"
-              },
-              {
-                "bonusHealth": 0,
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "name": "Frontload",
-                "id": "frontload",
-                "bonusAttack": 0
-              },
-              {
-                "bonusHealth": 0,
-                "id": "frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "name": "Frontload",
-                "bonusAttack": 0
-              },
-              {
-                "bonusAttack": 0,
-                "bonusHealth": 0,
-                "name": "Frontload",
-                "id": "frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
-              },
-              {
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload",
-                "bonusHealth": 0,
-                "bonusAttack": 0,
-                "name": "Frontload"
-              },
-              {
-                "bonusAttack": 0,
-                "id": "frontload",
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusHealth": 0
-              },
-              {
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusHealth": 0,
-                "bonusAttack": 0,
-                "id": "frontload"
-              },
-              {
-                "bonusAttack": 0,
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusHealth": 0,
-                "id": "frontload"
-              },
-              {
-                "bonusAttack": 0,
-                "name": "Frontload",
-                "bonusHealth": 0,
-                "id": "frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
-              },
-              {
-                "bonusAttack": 0,
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload",
-                "bonusHealth": 0
-              },
-              {
-                "id": "frontload",
-                "bonusAttack": 0,
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "name": "Frontload",
-                "bonusHealth": 0
-              },
-              {
-                "bonusHealth": 0,
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload",
-                "name": "Frontload",
-                "bonusAttack": 0
-              },
-              {
-                "bonusHealth": 0,
-                "id": "frontload",
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusAttack": 0
-              },
-              {
-                "id": "frontload",
-                "bonusAttack": 0,
-                "bonusHealth": 0,
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
-              },
-              {
-                "bonusAttack": 0,
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload",
-                "bonusHealth": 0
-              },
-              {
-                "id": "frontload",
-                "bonusAttack": 0,
-                "bonusHealth": 0,
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "name": "Frontload"
-              },
-              {
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusHealth": 0,
-                "id": "frontload",
-                "bonusAttack": 0,
-                "name": "Frontload"
-              },
-              {
-                "bonusHealth": 0,
-                "id": "frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusAttack": 0,
-                "name": "Frontload"
-              },
-              {
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "id": "frontload",
-                "bonusHealth": 0,
-                "name": "Frontload",
-                "bonusAttack": 0
-              },
-              {
-                "bonusHealth": 0,
-                "id": "frontload",
-                "name": "Frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "bonusAttack": 0
-              },
-              {
-                "bonusAttack": 0,
-                "id": "frontload",
-                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
-                "name": "Frontload",
                 "bonusHealth": 0
               }
             ],
+            "health": 255,
+            "maxHealth": 255,
+            "templateId": "siphon_leech",
             "perks": [
-              "frontload"
+              "cascade_trigger"
             ],
-            "level": 4,
-            "maxHealth": 250
+            "attack": 245
+          },
+          {
+            "health": 330,
+            "perks": [
+              "rate_limit"
+            ],
+            "copies": 3,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "id": "rate_limiter",
+                "bonusHealth": 0,
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "maxHealth": 330,
+            "attack": 290,
+            "templateId": "firmware_ferret",
+            "level": 2
+          },
+          {
+            "health": 395,
+            "perks": [
+              "rate_limit"
+            ],
+            "templateId": "overclock_hub",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "copies": 6,
+            "attack": 350,
+            "level": 3,
+            "maxHealth": 395
+          },
+          {
+            "perks": [
+              "rate_limit"
+            ],
+            "maxHealth": 315,
+            "templateId": "glitch_rat",
+            "attack": 345,
+            "health": 315,
+            "mods": [
+              {
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "copies": 3,
+            "level": 2
           }
         ],
-        "randomSeed": 0.029501770460120702,
-        "round": 12,
-        "totalAtk": 555,
-        "name": "Frenetic Spatula"
+        "randomSeed": 0.13543627100311328,
+        "timestamp": 1797609253157
       },
-      {
-        "totalHp": 1100,
-        "timestamp": 1791921053205,
-        "losses": 0,
-        "lastBattleTime": 1791974574376,
-        "wins": 2,
-        "totalAtk": 1170,
-        "id": "team_r12_1791921053205_cbkwjp",
-        "slots": [
-          {
-            "health": 80,
-            "attack": 190,
-            "copies": 9,
-            "maxHealth": 80,
-            "level": 4,
-            "templateId": "buffer_bug"
-          },
-          {
-            "templateId": "defrag_otter",
-            "level": 4,
-            "maxHealth": 245,
-            "copies": 9,
-            "attack": 85,
-            "health": 245
-          },
-          {
-            "maxHealth": 280,
-            "health": 280,
-            "level": 1,
-            "attack": 260,
-            "templateId": "berserk_node",
-            "copies": 1
-          },
-          {
-            "health": 145,
-            "templateId": "relay_proxy",
-            "attack": 190,
-            "copies": 1,
-            "level": 1,
-            "maxHealth": 145
-          },
-          {
-            "attack": 445,
-            "maxHealth": 350,
-            "health": 350,
-            "copies": 5,
-            "level": 2,
-            "templateId": "scrap_goat"
-          }
-        ],
-        "randomSeed": 0.04035580635388991,
-        "round": 12,
-        "battlesCount": 2,
-        "name": "Crunchy Telescope"
-      }
-    ],
-    "13": [
       {
         "id": "team_r13_1797598611432_43lcu0",
         "round": 13,
@@ -81615,6 +82530,316 @@
       }
     ],
     "14": [
+      {
+        "id": "team_r14_1797605210869_lzybns",
+        "totalHp": 1015,
+        "slots": [
+          {
+            "maxHealth": 200,
+            "health": 200,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 3,
+            "attack": 165,
+            "templateId": "hard_freeze",
+            "level": 2
+          },
+          {
+            "mods": [
+              {
+                "id": "frontload",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike."
+              }
+            ],
+            "health": 95,
+            "templateId": "shield_proxy",
+            "perks": [
+              "frontload"
+            ],
+            "copies": 1,
+            "attack": 125,
+            "level": 1,
+            "maxHealth": 95
+          },
+          {
+            "copies": 5,
+            "maxHealth": 160,
+            "level": 2,
+            "health": 160,
+            "templateId": "overclock_hub",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "trojan_load",
+                "bonusAttack": 0,
+                "name": "Trojan Load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
+              }
+            ],
+            "perks": [
+              "trojan_load"
+            ],
+            "attack": 200
+          },
+          {
+            "copies": 1,
+            "maxHealth": 310,
+            "health": 310,
+            "level": 1,
+            "perks": [
+              "trojan_load"
+            ],
+            "templateId": "relay_proxy",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "Trojan Load",
+                "bonusAttack": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load"
+              }
+            ],
+            "attack": 290
+          },
+          {
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "health": 250,
+            "templateId": "glitch_rat",
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 1,
+            "attack": 210,
+            "level": 1,
+            "maxHealth": 250
+          }
+        ],
+        "name": "Drunken Spatula",
+        "round": 14,
+        "randomSeed": 0.6290070651735774,
+        "totalAtk": 990,
+        "timestamp": 1797605210869
+      },
+      {
+        "name": "Furious Meatball",
+        "randomSeed": 0.6701763810089799,
+        "slots": [
+          {
+            "level": 2,
+            "attack": 280,
+            "templateId": "firmware_ferret",
+            "maxHealth": 275,
+            "copies": 3,
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 275,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ]
+          },
+          {
+            "attack": 195,
+            "maxHealth": 180,
+            "templateId": "router_rooster",
+            "level": 2,
+            "health": 180,
+            "copies": 4
+          },
+          {
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 230,
+            "templateId": "relay_proxy",
+            "health": 195,
+            "copies": 3,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "maxHealth": 195,
+            "level": 2
+          },
+          {
+            "templateId": "overclock_hub",
+            "level": 3,
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "id": "trojan_load",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "attack": 370,
+            "maxHealth": 340,
+            "copies": 7,
+            "perks": [
+              "trojan_load"
+            ],
+            "health": 340
+          },
+          {
+            "level": 2,
+            "attack": 375,
+            "templateId": "glitch_rat",
+            "maxHealth": 315,
+            "copies": 4,
+            "health": 315
+          }
+        ],
+        "id": "team_r14_1797607175707_izyxri",
+        "totalAtk": 1450,
+        "timestamp": 1797607175707,
+        "totalHp": 1305,
+        "round": 14
+      },
+      {
+        "randomSeed": 0.3907803093447182,
+        "name": "Gigantic Chicken",
+        "round": 14,
+        "id": "team_r14_1797609343459_b65vf6",
+        "slots": [
+          {
+            "copies": 3,
+            "maxHealth": 225,
+            "level": 2,
+            "perks": [
+              "shield"
+            ],
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "id": "pop_up_blocker",
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "templateId": "cyber_pug",
+            "shieldValue": 200,
+            "health": 225,
+            "attack": 205
+          },
+          {
+            "copies": 3,
+            "maxHealth": 300,
+            "templateId": "siphon_leech",
+            "health": 300,
+            "level": 2,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "mods": [
+              {
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "id": "cascade_trigger",
+                "bonusHealth": 0,
+                "name": "Cascade Trigger",
+                "bonusAttack": 0
+              }
+            ],
+            "attack": 300
+          },
+          {
+            "maxHealth": 350,
+            "health": 350,
+            "templateId": "firmware_ferret",
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "name": "RateLimiter",
+                "id": "rate_limiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "perks": [
+              "rate_limit"
+            ],
+            "copies": 3,
+            "attack": 310,
+            "level": 2
+          },
+          {
+            "maxHealth": 395,
+            "level": 3,
+            "attack": 350,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "name": "RateLimiter",
+                "id": "rate_limiter",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "overclock_hub",
+            "copies": 6,
+            "perks": [
+              "rate_limit"
+            ],
+            "health": 395
+          },
+          {
+            "attack": 345,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusAttack": 0,
+                "name": "RateLimiter",
+                "bonusHealth": 0,
+                "id": "rate_limiter"
+              }
+            ],
+            "perks": [
+              "rate_limit"
+            ],
+            "level": 2,
+            "maxHealth": 315,
+            "health": 315,
+            "copies": 3,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "totalAtk": 1510,
+        "totalHp": 1585,
+        "timestamp": 1797609343459
+      },
       {
         "round": 14,
         "slots": [
@@ -89133,6 +90358,316 @@
     ],
     "15": [
       {
+        "slots": [
+          {
+            "maxHealth": 200,
+            "templateId": "hard_freeze",
+            "level": 2,
+            "attack": 165,
+            "copies": 3,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusHealth": 0,
+                "name": "Hardcoded",
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 200
+          },
+          {
+            "copies": 1,
+            "templateId": "shield_proxy",
+            "level": 1,
+            "health": 95,
+            "maxHealth": 95,
+            "mods": [
+              {
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "frontload"
+              }
+            ],
+            "perks": [
+              "frontload"
+            ],
+            "attack": 125
+          },
+          {
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "bonusHealth": 0,
+                "id": "trojan_load",
+                "bonusAttack": 0,
+                "name": "Trojan Load"
+              }
+            ],
+            "attack": 200,
+            "maxHealth": 160,
+            "perks": [
+              "trojan_load"
+            ],
+            "level": 2,
+            "health": 160,
+            "templateId": "overclock_hub",
+            "copies": 5
+          },
+          {
+            "templateId": "relay_proxy",
+            "maxHealth": 330,
+            "level": 1,
+            "attack": 300,
+            "copies": 1,
+            "perks": [
+              "trojan_load"
+            ],
+            "health": 330,
+            "mods": [
+              {
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ]
+          },
+          {
+            "templateId": "glitch_rat",
+            "level": 1,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "attack": 240,
+            "copies": 1,
+            "maxHealth": 260,
+            "health": 260,
+            "perks": [
+              "hardcoded"
+            ]
+          }
+        ],
+        "name": "Drunken Spatula",
+        "timestamp": 1797605275030,
+        "id": "team_r15_1797605275030_u22zmu",
+        "randomSeed": 0.881869555925066,
+        "totalHp": 1045,
+        "totalAtk": 1030,
+        "round": 15
+      },
+      {
+        "round": 15,
+        "timestamp": 1797607288006,
+        "totalAtk": 1605,
+        "id": "team_r15_1797607288006_xfu3kw",
+        "randomSeed": 0.15998855868921324,
+        "totalHp": 1385,
+        "slots": [
+          {
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "level": 2,
+            "attack": 320,
+            "templateId": "firmware_ferret",
+            "copies": 4,
+            "maxHealth": 315,
+            "health": 315,
+            "perks": [
+              "hardcoded"
+            ]
+          },
+          {
+            "health": 180,
+            "copies": 4,
+            "templateId": "router_rooster",
+            "attack": 195,
+            "level": 2,
+            "maxHealth": 180
+          },
+          {
+            "level": 2,
+            "maxHealth": 215,
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "bonusHealth": 0
+              }
+            ],
+            "copies": 3,
+            "health": 215,
+            "templateId": "relay_proxy",
+            "attack": 300,
+            "perks": [
+              "hardcoded"
+            ]
+          },
+          {
+            "health": 360,
+            "templateId": "overclock_hub",
+            "perks": [
+              "trojan_load"
+            ],
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Trojan Load",
+                "bonusHealth": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load"
+              }
+            ],
+            "copies": 8,
+            "attack": 405,
+            "level": 3,
+            "maxHealth": 360
+          },
+          {
+            "health": 315,
+            "copies": 4,
+            "maxHealth": 315,
+            "attack": 385,
+            "templateId": "glitch_rat",
+            "level": 2
+          }
+        ],
+        "name": "Furious Meatball"
+      },
+      {
+        "randomSeed": 0.7306243610439467,
+        "totalHp": 1730,
+        "round": 15,
+        "name": "Gigantic Chicken",
+        "timestamp": 1797609454348,
+        "slots": [
+          {
+            "copies": 3,
+            "level": 2,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "pop_up_blocker",
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once."
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "shieldValue": 200,
+            "templateId": "cyber_pug",
+            "health": 265,
+            "maxHealth": 265,
+            "attack": 240
+          },
+          {
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Cascade Trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "id": "cascade_trigger"
+              }
+            ],
+            "health": 300,
+            "copies": 3,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "maxHealth": 300,
+            "level": 2,
+            "templateId": "siphon_leech",
+            "attack": 300
+          },
+          {
+            "copies": 6,
+            "health": 455,
+            "level": 3,
+            "perks": [
+              "rate_limit"
+            ],
+            "maxHealth": 455,
+            "templateId": "firmware_ferret",
+            "attack": 405,
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusAttack": 0,
+                "name": "RateLimiter",
+                "bonusHealth": 0
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "maxHealth": 395,
+            "attack": 350,
+            "templateId": "overclock_hub",
+            "copies": 6,
+            "health": 395,
+            "perks": [
+              "rate_limit"
+            ]
+          },
+          {
+            "attack": 345,
+            "perks": [
+              "rate_limit"
+            ],
+            "templateId": "glitch_rat",
+            "health": 315,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "level": 2,
+            "maxHealth": 315,
+            "copies": 3
+          }
+        ],
+        "id": "team_r15_1797609454348_iusi4u",
+        "totalAtk": 1640
+      },
+      {
         "id": "team_r15_1797598965907_0zgwq8",
         "round": 15,
         "slots": [
@@ -94952,6 +96487,316 @@
     ],
     "16": [
       {
+        "randomSeed": 0.434133202819482,
+        "name": "Drunken Spatula",
+        "slots": [
+          {
+            "copies": 3,
+            "level": 2,
+            "maxHealth": 200,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "hardcoded",
+                "name": "Hardcoded",
+                "bonusAttack": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "health": 200,
+            "templateId": "hard_freeze",
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 165
+          },
+          {
+            "mods": [
+              {
+                "id": "frontload",
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Frontload"
+              }
+            ],
+            "health": 95,
+            "templateId": "shield_proxy",
+            "copies": 1,
+            "perks": [
+              "frontload"
+            ],
+            "level": 1,
+            "attack": 125,
+            "maxHealth": 95
+          },
+          {
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "trojan_load"
+              }
+            ],
+            "attack": 200,
+            "templateId": "overclock_hub",
+            "perks": [
+              "trojan_load"
+            ],
+            "level": 2,
+            "health": 160,
+            "copies": 5,
+            "maxHealth": 160
+          },
+          {
+            "health": 340,
+            "templateId": "relay_proxy",
+            "perks": [
+              "trojan_load"
+            ],
+            "copies": 1,
+            "mods": [
+              {
+                "name": "Trojan Load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "attack": 360,
+            "maxHealth": 340,
+            "level": 1
+          },
+          {
+            "attack": 250,
+            "maxHealth": 260,
+            "mods": [
+              {
+                "description": "Held Perk: On Attack, discharges 50 direct bonus damage to the second enemy unit (index 1).",
+                "name": "SNAP",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "snap"
+              }
+            ],
+            "perks": [
+              "snap"
+            ],
+            "level": 1,
+            "templateId": "glitch_rat",
+            "health": 260,
+            "copies": 1
+          }
+        ],
+        "timestamp": 1797605360116,
+        "id": "team_r16_1797605360116_25jus6",
+        "totalAtk": 1100,
+        "totalHp": 1055,
+        "round": 16
+      },
+      {
+        "totalHp": 1445,
+        "round": 16,
+        "totalAtk": 1665,
+        "id": "team_r16_1797607360853_4nbj43",
+        "name": "Furious Meatball",
+        "timestamp": 1797607360853,
+        "randomSeed": 0.41006347378751573,
+        "slots": [
+          {
+            "mods": [
+              {
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "hardcoded"
+              }
+            ],
+            "level": 2,
+            "copies": 5,
+            "health": 355,
+            "templateId": "firmware_ferret",
+            "maxHealth": 355,
+            "attack": 360,
+            "perks": [
+              "hardcoded"
+            ]
+          },
+          {
+            "health": 180,
+            "copies": 4,
+            "templateId": "router_rooster",
+            "maxHealth": 180,
+            "attack": 195,
+            "level": 2
+          },
+          {
+            "templateId": "relay_proxy",
+            "health": 230,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "hardcoded",
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "maxHealth": 230,
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 3,
+            "attack": 315,
+            "level": 2
+          },
+          {
+            "attack": 410,
+            "perks": [
+              "trojan_load"
+            ],
+            "mods": [
+              {
+                "id": "trojan_load",
+                "name": "Trojan Load",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
+              }
+            ],
+            "maxHealth": 365,
+            "level": 4,
+            "health": 365,
+            "templateId": "overclock_hub",
+            "copies": 9
+          },
+          {
+            "maxHealth": 315,
+            "copies": 4,
+            "templateId": "glitch_rat",
+            "level": 2,
+            "health": 315,
+            "attack": 385
+          }
+        ]
+      },
+      {
+        "timestamp": 1797609617606,
+        "randomSeed": 0.3579779114955248,
+        "id": "team_r16_1797609617606_5lxiuf",
+        "totalAtk": 1730,
+        "slots": [
+          {
+            "templateId": "cyber_pug",
+            "maxHealth": 265,
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "copies": 3,
+            "level": 2,
+            "mods": [
+              {
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "bonusAttack": 0,
+                "id": "pop_up_blocker",
+                "bonusHealth": 0
+              }
+            ],
+            "health": 265,
+            "attack": 240
+          },
+          {
+            "templateId": "siphon_leech",
+            "level": 2,
+            "copies": 3,
+            "maxHealth": 300,
+            "mods": [
+              {
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "id": "cascade_trigger",
+                "name": "Cascade Trigger",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "health": 300,
+            "attack": 300,
+            "perks": [
+              "cascade_trigger"
+            ]
+          },
+          {
+            "level": 3,
+            "attack": 435,
+            "templateId": "firmware_ferret",
+            "copies": 6,
+            "perks": [
+              "rate_limit"
+            ],
+            "maxHealth": 485,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "rate_limiter",
+                "bonusAttack": 0,
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "health": 485
+          },
+          {
+            "level": 3,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "RateLimiter"
+              }
+            ],
+            "copies": 7,
+            "health": 460,
+            "maxHealth": 460,
+            "attack": 385,
+            "perks": [
+              "rate_limit"
+            ],
+            "templateId": "overclock_hub"
+          },
+          {
+            "perks": [
+              "rate_limit"
+            ],
+            "health": 345,
+            "templateId": "glitch_rat",
+            "copies": 3,
+            "maxHealth": 345,
+            "attack": 370,
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "level": 2
+          }
+        ],
+        "round": 16,
+        "name": "Gigantic Chicken",
+        "totalHp": 1855
+      },
+      {
         "randomSeed": 0.3278131748919697,
         "totalAtk": 865,
         "timestamp": 1797603047561,
@@ -99451,6 +101296,217 @@
       }
     ],
     "17": [
+      {
+        "id": "team_r17_1797607525872_0c25xq",
+        "randomSeed": 0.43320595448422583,
+        "totalHp": 1580,
+        "slots": [
+          {
+            "maxHealth": 405,
+            "templateId": "firmware_ferret",
+            "attack": 430,
+            "level": 3,
+            "copies": 6,
+            "perks": [
+              "hardcoded"
+            ],
+            "health": 405,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "name": "Hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ]
+          },
+          {
+            "copies": 4,
+            "health": 180,
+            "level": 2,
+            "templateId": "router_rooster",
+            "maxHealth": 180,
+            "attack": 195
+          },
+          {
+            "templateId": "relay_proxy",
+            "attack": 355,
+            "perks": [
+              "hardcoded"
+            ],
+            "mods": [
+              {
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "id": "hardcoded",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 250,
+            "health": 250,
+            "level": 2,
+            "copies": 3
+          },
+          {
+            "templateId": "overclock_hub",
+            "attack": 410,
+            "perks": [
+              "trojan_load"
+            ],
+            "maxHealth": 365,
+            "health": 365,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Trojan Load",
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]"
+              }
+            ],
+            "level": 4,
+            "copies": 9
+          },
+          {
+            "level": 2,
+            "mods": [
+              {
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "name": "Frontload",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 380,
+            "attack": 440,
+            "templateId": "glitch_rat",
+            "copies": 4,
+            "perks": [
+              "frontload"
+            ],
+            "health": 380
+          }
+        ],
+        "timestamp": 1797607525872,
+        "name": "Furious Meatball",
+        "round": 17,
+        "totalAtk": 1830
+      },
+      {
+        "round": 17,
+        "timestamp": 1797609703364,
+        "totalAtk": 1870,
+        "name": "Gigantic Chicken",
+        "totalHp": 1950,
+        "randomSeed": 0.5672777621593633,
+        "id": "team_r17_1797609703364_j145iz",
+        "slots": [
+          {
+            "templateId": "cyber_pug",
+            "copies": 3,
+            "shieldValue": 200,
+            "attack": 240,
+            "maxHealth": 265,
+            "mods": [
+              {
+                "id": "pop_up_blocker",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker"
+              }
+            ],
+            "perks": [
+              "shield"
+            ],
+            "level": 2,
+            "health": 265
+          },
+          {
+            "maxHealth": 300,
+            "mods": [
+              {
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "id": "cascade_trigger",
+                "name": "Cascade Trigger",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "attack": 300,
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "health": 300,
+            "templateId": "siphon_leech",
+            "copies": 3
+          },
+          {
+            "level": 3,
+            "copies": 6,
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "health": 515,
+            "maxHealth": 515,
+            "templateId": "firmware_ferret",
+            "attack": 465,
+            "perks": [
+              "rate_limit"
+            ]
+          },
+          {
+            "attack": 495,
+            "perks": [
+              "rate_limit"
+            ],
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "RateLimiter",
+                "bonusHealth": 0,
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter"
+              }
+            ],
+            "health": 525,
+            "level": 3,
+            "templateId": "overclock_hub",
+            "maxHealth": 525,
+            "copies": 7
+          },
+          {
+            "level": 2,
+            "attack": 370,
+            "templateId": "glitch_rat",
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusHealth": 0,
+                "name": "RateLimiter",
+                "bonusAttack": 0
+              }
+            ],
+            "copies": 3,
+            "maxHealth": 345,
+            "perks": [
+              "rate_limit"
+            ],
+            "health": 345
+          }
+        ]
+      },
       {
         "id": "team_r17_1797603274160_qawuyi",
         "round": 17,
@@ -103952,6 +106008,217 @@
     ],
     "18": [
       {
+        "timestamp": 1797607642795,
+        "slots": [
+          {
+            "copies": 6,
+            "maxHealth": 470,
+            "health": 470,
+            "level": 3,
+            "perks": [
+              "hardcoded"
+            ],
+            "templateId": "firmware_ferret",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded"
+              }
+            ],
+            "attack": 495
+          },
+          {
+            "attack": 285,
+            "health": 200,
+            "maxHealth": 200,
+            "level": 2,
+            "copies": 4,
+            "templateId": "router_rooster"
+          },
+          {
+            "copies": 3,
+            "health": 265,
+            "maxHealth": 265,
+            "level": 2,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "Hardcoded",
+                "bonusAttack": 0,
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "templateId": "relay_proxy",
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 370
+          },
+          {
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "Trojan Load",
+                "bonusAttack": 0,
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "id": "trojan_load"
+              }
+            ],
+            "health": 365,
+            "templateId": "overclock_hub",
+            "perks": [
+              "trojan_load"
+            ],
+            "copies": 9,
+            "level": 4,
+            "attack": 460,
+            "maxHealth": 365
+          },
+          {
+            "attack": 440,
+            "perks": [
+              "frontload"
+            ],
+            "health": 380,
+            "mods": [
+              {
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "id": "frontload",
+                "bonusAttack": 0,
+                "name": "Frontload",
+                "bonusHealth": 0
+              }
+            ],
+            "maxHealth": 380,
+            "level": 2,
+            "copies": 4,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "totalAtk": 2050,
+        "randomSeed": 0.2001332271983991,
+        "name": "Furious Meatball",
+        "totalHp": 1680,
+        "id": "team_r18_1797607642795_4k23vb",
+        "round": 18
+      },
+      {
+        "id": "team_r18_1797609778187_nbus4e",
+        "round": 18,
+        "totalHp": 2065,
+        "timestamp": 1797609778187,
+        "randomSeed": 0.8227860214431401,
+        "name": "Gigantic Chicken",
+        "totalAtk": 2000,
+        "slots": [
+          {
+            "copies": 3,
+            "templateId": "cyber_pug",
+            "level": 2,
+            "mods": [
+              {
+                "name": "Pop-up Blocker",
+                "description": "Shield: Prevents up to 200 damage once.",
+                "bonusHealth": 0,
+                "id": "pop_up_blocker",
+                "bonusAttack": 0
+              }
+            ],
+            "maxHealth": 265,
+            "shieldValue": 200,
+            "perks": [
+              "shield"
+            ],
+            "health": 265,
+            "attack": 240
+          },
+          {
+            "level": 2,
+            "templateId": "siphon_leech",
+            "copies": 3,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "id": "cascade_trigger",
+                "bonusAttack": 0,
+                "name": "Cascade Trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice."
+              }
+            ],
+            "maxHealth": 385,
+            "health": 385,
+            "attack": 400,
+            "perks": [
+              "cascade_trigger"
+            ]
+          },
+          {
+            "perks": [
+              "rate_limit"
+            ],
+            "attack": 495,
+            "templateId": "firmware_ferret",
+            "health": 545,
+            "maxHealth": 545,
+            "copies": 6,
+            "mods": [
+              {
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "rate_limiter"
+              }
+            ],
+            "level": 3
+          },
+          {
+            "mods": [
+              {
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "name": "RateLimiter",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "attack": 495,
+            "perks": [
+              "rate_limit"
+            ],
+            "level": 3,
+            "health": 525,
+            "maxHealth": 525,
+            "templateId": "overclock_hub",
+            "copies": 7
+          },
+          {
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "name": "RateLimiter",
+                "id": "rate_limiter",
+                "bonusAttack": 0,
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "level": 2,
+            "copies": 3,
+            "health": 345,
+            "maxHealth": 345,
+            "templateId": "glitch_rat",
+            "attack": 370,
+            "perks": [
+              "rate_limit"
+            ]
+          }
+        ]
+      },
+      {
         "id": "team_r18_1797603436136_kbf5f7",
         "totalAtk": 896,
         "round": 18,
@@ -107878,6 +110145,217 @@
       }
     ],
     "19": [
+      {
+        "round": 19,
+        "name": "Furious Meatball",
+        "timestamp": 1797607722940,
+        "slots": [
+          {
+            "level": 3,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0
+              }
+            ],
+            "attack": 540,
+            "templateId": "firmware_ferret",
+            "copies": 6,
+            "perks": [
+              "hardcoded"
+            ],
+            "maxHealth": 515,
+            "health": 515
+          },
+          {
+            "copies": 4,
+            "level": 2,
+            "health": 200,
+            "maxHealth": 200,
+            "templateId": "router_rooster",
+            "attack": 285
+          },
+          {
+            "maxHealth": 300,
+            "level": 2,
+            "copies": 3,
+            "templateId": "relay_proxy",
+            "health": 300,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "hardcoded",
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "attack": 425,
+            "perks": [
+              "hardcoded"
+            ]
+          },
+          {
+            "level": 4,
+            "attack": 500,
+            "templateId": "overclock_hub",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "trojan_load",
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load"
+              }
+            ],
+            "copies": 9,
+            "maxHealth": 415,
+            "perks": [
+              "trojan_load"
+            ],
+            "health": 415
+          },
+          {
+            "attack": 460,
+            "perks": [
+              "frontload"
+            ],
+            "maxHealth": 400,
+            "health": 400,
+            "mods": [
+              {
+                "description": "Held Perk (Single-Use): The very first attack in combat gains +200 bonus Attack! Consumed after the strike.",
+                "name": "Frontload",
+                "bonusAttack": 0,
+                "id": "frontload",
+                "bonusHealth": 0
+              }
+            ],
+            "level": 2,
+            "copies": 4,
+            "templateId": "glitch_rat"
+          }
+        ],
+        "randomSeed": 0.7381276482932265,
+        "totalHp": 1830,
+        "id": "team_r19_1797607722940_mhuowu",
+        "totalAtk": 2210
+      },
+      {
+        "totalAtk": 2130,
+        "totalHp": 2210,
+        "randomSeed": 0.6404419607463047,
+        "slots": [
+          {
+            "health": 265,
+            "perks": [
+              "shield"
+            ],
+            "maxHealth": 265,
+            "shieldValue": 200,
+            "attack": 240,
+            "level": 2,
+            "copies": 3,
+            "templateId": "cyber_pug",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Shield: Prevents up to 200 damage once.",
+                "name": "Pop-up Blocker",
+                "id": "pop_up_blocker"
+              }
+            ]
+          },
+          {
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "cascade_trigger",
+                "description": "Strikes twice per clash dealing 50% ATK each. Triggers on-attack & after-attack effects twice.",
+                "name": "Cascade Trigger"
+              }
+            ],
+            "attack": 400,
+            "templateId": "siphon_leech",
+            "perks": [
+              "cascade_trigger"
+            ],
+            "level": 2,
+            "health": 385,
+            "maxHealth": 385,
+            "copies": 3
+          },
+          {
+            "health": 575,
+            "mods": [
+              {
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "perks": [
+              "rate_limit"
+            ],
+            "copies": 6,
+            "templateId": "firmware_ferret",
+            "attack": 525,
+            "level": 3,
+            "maxHealth": 575
+          },
+          {
+            "level": 3,
+            "maxHealth": 620,
+            "mods": [
+              {
+                "id": "rate_limiter",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "RateLimiter",
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap)."
+              }
+            ],
+            "copies": 8,
+            "templateId": "overclock_hub",
+            "health": 620,
+            "attack": 550,
+            "perks": [
+              "rate_limit"
+            ]
+          },
+          {
+            "maxHealth": 365,
+            "perks": [
+              "rate_limit"
+            ],
+            "attack": 415,
+            "templateId": "glitch_rat",
+            "health": 365,
+            "copies": 3,
+            "level": 2,
+            "mods": [
+              {
+                "name": "RateLimiter",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "description": "Held Perk: Caps maximum incoming attack damage taken at 100 HP per hit, and caps maximum outgoing attack damage dealt at 50 HP per strike (abilities bypass cap).",
+                "id": "rate_limiter"
+              }
+            ]
+          }
+        ],
+        "id": "team_r19_1797609881266_j754w9",
+        "round": 19,
+        "timestamp": 1797609881266,
+        "name": "Gigantic Chicken"
+      },
       {
         "totalAtk": 730,
         "id": "team_r19_1795877939900_n12658",
