@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1797774292016,
-  "lastSyncDate": "2026-12-20",
-  "totalReadsPerformed": 10913,
+  "lastSyncTimestamp": 1797873020778,
+  "lastSyncDate": "2026-12-21",
+  "totalReadsPerformed": 11080,
   "rounds": {
     "1": [
       {
@@ -60341,6 +60341,73 @@
             "templateId": "scrap_goat"
           }
         ]
+      },
+      {
+        "losses": 1,
+        "totalHp": 610,
+        "totalAtk": 460,
+        "id": "team_r10_1791564190792_10n483",
+        "name": "Bionic Sock",
+        "battlesCount": 1,
+        "round": 10,
+        "lastBattleTime": 1791921019258,
+        "wins": 0,
+        "timestamp": 1791564190792,
+        "slots": [
+          {
+            "attack": 300,
+            "health": 310,
+            "level": 2,
+            "templateId": "scrap_goat",
+            "copies": 3,
+            "maxHealth": 310
+          },
+          {
+            "maxHealth": 75,
+            "health": 75,
+            "templateId": "vanguard_feeder",
+            "attack": 45,
+            "level": 1,
+            "copies": 2
+          },
+          {
+            "maxHealth": 95,
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 6,
+            "level": 3,
+            "health": 95,
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "templateId": "armor_pangolin",
+            "attack": 45
+          },
+          {
+            "attack": 35,
+            "health": 65,
+            "level": 1,
+            "templateId": "trojan_exe",
+            "maxHealth": 65,
+            "copies": 1
+          },
+          {
+            "copies": 3,
+            "templateId": "goldfish",
+            "maxHealth": 65,
+            "level": 2,
+            "health": 65,
+            "attack": 35
+          }
+        ],
+        "randomSeed": 0.23677284105529894
       }
     ],
     "11": [
@@ -90354,6 +90421,63 @@
           }
         ],
         "round": 14
+      },
+      {
+        "totalAtk": 410,
+        "teamFoilId": "foil_prismatic",
+        "round": 14,
+        "randomSeed": 0.2603510390495589,
+        "totalHp": 430,
+        "id": "team_r14_1791898614203_n03h3a",
+        "name": "Sarcastic Hamster",
+        "slots": [
+          {
+            "foil": "foil_prismatic",
+            "copies": 6,
+            "level": 3,
+            "attack": 40,
+            "templateId": "data_cow",
+            "health": 60,
+            "maxHealth": 60
+          },
+          {
+            "attack": 135,
+            "health": 165,
+            "templateId": "spawn_camper",
+            "maxHealth": 165,
+            "level": 3,
+            "copies": 6,
+            "foil": "foil_prismatic"
+          },
+          {
+            "templateId": "david_exe",
+            "copies": 9,
+            "foil": "foil_prismatic",
+            "level": 4,
+            "attack": 140,
+            "health": 140,
+            "maxHealth": 140
+          },
+          {
+            "attack": 35,
+            "health": 55,
+            "templateId": "goldfish",
+            "foil": "foil_prismatic",
+            "level": 2,
+            "maxHealth": 55,
+            "copies": 4
+          },
+          {
+            "level": 2,
+            "copies": 3,
+            "foil": "foil_prismatic",
+            "templateId": "plasma_microwave",
+            "maxHealth": 10,
+            "health": 10,
+            "attack": 60
+          }
+        ],
+        "timestamp": 1791898614203
       }
     ],
     "15": [
