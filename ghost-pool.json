@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1798295155085,
-  "lastSyncDate": "2026-12-26",
-  "totalReadsPerformed": 11805,
+  "lastSyncTimestamp": 1798382795276,
+  "lastSyncDate": "2026-12-27",
+  "totalReadsPerformed": 11900,
   "rounds": {
     "1": [
       {
@@ -110266,6 +110266,112 @@
           }
         ],
         "name": "Fluffy Pants"
+      },
+      {
+        "round": 18,
+        "totalHp": 535,
+        "timestamp": 1791809359903,
+        "name": "Sassy Lobster",
+        "slots": [
+          {
+            "level": 3,
+            "health": 130,
+            "perks": [
+              "hardcoded"
+            ],
+            "copies": 6,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Hardcoded",
+                "bonusHealth": 0,
+                "id": "hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "attack": 125,
+            "maxHealth": 130,
+            "templateId": "bandwidth_spider"
+          },
+          {
+            "maxHealth": 30,
+            "attack": 35,
+            "copies": 3,
+            "mods": [
+              {
+                "description": "Held Perk (Single-Use): On Crash, resurrects this unit on the spot as a 10/10 process! Consumed after use.",
+                "bonusHealth": 0,
+                "id": "self_replicating_code",
+                "bonusAttack": 0,
+                "name": "Self Replicating Code"
+              }
+            ],
+            "templateId": "spam_pigeon",
+            "perks": [
+              "self_replicating_code"
+            ],
+            "health": 30,
+            "level": 2
+          },
+          {
+            "copies": 6,
+            "templateId": "rootkit_loader",
+            "level": 3,
+            "attack": 145,
+            "maxHealth": 150,
+            "health": 150
+          },
+          {
+            "mods": [
+              {
+                "description": "Held Perk: On Crash, summon a 10/10 Tiny Trojan token into this unit's slot. [Warning: Recursive payload.]",
+                "name": "Trojan Load",
+                "bonusHealth": 0,
+                "id": "trojan_load",
+                "bonusAttack": 0
+              }
+            ],
+            "templateId": "glitch_rat",
+            "health": 60,
+            "maxHealth": 60,
+            "attack": 90,
+            "level": 3,
+            "copies": 6,
+            "perks": [
+              "trojan_load"
+            ]
+          },
+          {
+            "attack": 66,
+            "templateId": "golem",
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "name": "Monolith Refactor",
+                "bonusHealth": 0,
+                "description": "Held Perk: Giant Buster. Sets base ATK permanently to 1, deals 1 + 20% of target's Max Health as damage on attack, and caps incoming attack damage taken at 50 HP per hit (abilities bypass cap).",
+                "id": "monolith_refactor"
+              },
+              {
+                "description": "Held Perk: At combat start, grants +70 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "name": "Temp Buffer",
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "id": "temp_buffer"
+              }
+            ],
+            "copies": 2,
+            "maxHealth": 165,
+            "level": 1,
+            "perks": [
+              "temp_buffer"
+            ],
+            "health": 165
+          }
+        ],
+        "totalAtk": 461,
+        "id": "team_r18_1791809359903_rhp9t6",
+        "randomSeed": 0.002343394621351913
       }
     ],
     "19": [
