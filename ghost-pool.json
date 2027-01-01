@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastSyncTimestamp": 1798731729661,
-  "lastSyncDate": "2026-12-31",
-  "totalReadsPerformed": 12282,
+  "lastSyncTimestamp": 1798819273458,
+  "lastSyncDate": "2027-01-01",
+  "totalReadsPerformed": 12379,
   "rounds": {
     "1": [
       {
@@ -113448,6 +113448,218 @@
         "lastBattleTime": 1791773529312,
         "totalHp": 885,
         "timestamp": 1791767714826
+      },
+      {
+        "slots": [
+          {
+            "maxHealth": 90,
+            "copies": 3,
+            "health": 90,
+            "templateId": "data_cow",
+            "attack": 55,
+            "level": 2
+          },
+          {
+            "level": 3,
+            "templateId": "upload_toaster",
+            "attack": 265,
+            "copies": 6,
+            "maxHealth": 280,
+            "health": 280
+          },
+          {
+            "level": 3,
+            "copies": 6,
+            "health": 170,
+            "templateId": "bouncer_exe",
+            "maxHealth": 170,
+            "attack": 140
+          },
+          {
+            "level": 3,
+            "health": 45,
+            "copies": 6,
+            "maxHealth": 45,
+            "attack": 45,
+            "templateId": "david_exe"
+          },
+          {
+            "level": 3,
+            "maxHealth": 50,
+            "copies": 6,
+            "health": 50,
+            "templateId": "gandhi_exe",
+            "attack": 50
+          }
+        ],
+        "round": 19,
+        "name": "Flaming Sandwich",
+        "id": "team_r19_1790685643980_ljd59l",
+        "timestamp": 1790685643980
+      },
+      {
+        "name": "Caffeinated Otter",
+        "round": 19,
+        "timestamp": 1790703422814,
+        "lastBattleTime": 1791498135713,
+        "battlesCount": 1,
+        "wins": 0,
+        "id": "team_r19_1790703422814_h63g6w",
+        "losses": 1,
+        "slots": [
+          {
+            "mods": [
+              {
+                "description": "Held Perk: At combat start, grants +70 Temporary Health for battle. Resets to base Max HP in next shop phase.",
+                "name": "Temp Buffer",
+                "id": "temp_buffer",
+                "bonusHealth": 0,
+                "bonusAttack": 0
+              }
+            ],
+            "attack": 140,
+            "templateId": "shield_proxy",
+            "maxHealth": 150,
+            "perks": [
+              "temp_buffer"
+            ],
+            "copies": 2,
+            "health": 150,
+            "level": 1
+          },
+          {
+            "templateId": "drag_n_drop",
+            "maxHealth": 180,
+            "level": 1,
+            "health": 180,
+            "copies": 1,
+            "attack": 170
+          },
+          {
+            "maxHealth": 210,
+            "perks": [
+              "hardcoded"
+            ],
+            "attack": 150,
+            "templateId": "bouncer_exe",
+            "mods": [
+              {
+                "bonusHealth": 0,
+                "bonusAttack": 0,
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20).",
+                "name": "Hardcoded",
+                "id": "hardcoded"
+              }
+            ],
+            "health": 210,
+            "copies": 3,
+            "level": 2
+          },
+          {
+            "perks": [
+              "backup"
+            ],
+            "health": 150,
+            "copies": 2,
+            "attack": 140,
+            "mods": [
+              {
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Back up",
+                "id": "backup",
+                "description": "Held Perk: On Faint, gives the back-most friendly unit +10 ATK and +10 HP."
+              }
+            ],
+            "maxHealth": 150,
+            "level": 1,
+            "templateId": "relay_proxy"
+          },
+          {
+            "attack": 155,
+            "level": 4,
+            "maxHealth": 115,
+            "templateId": "plasma_microwave",
+            "health": 115,
+            "copies": 9
+          }
+        ]
+      },
+      {
+        "wins": 0,
+        "timestamp": 1790727015097,
+        "battlesCount": 1,
+        "round": 19,
+        "name": "Suspicious Baguette",
+        "slots": [
+          {
+            "attack": 15,
+            "level": 1,
+            "health": 90,
+            "copies": 2,
+            "maxHealth": 90,
+            "templateId": "echo_engine"
+          },
+          {
+            "maxHealth": 175,
+            "level": 3,
+            "health": 175,
+            "copies": 6,
+            "templateId": "tank",
+            "attack": 125
+          },
+          {
+            "templateId": "armor_pangolin",
+            "perks": [
+              "self_replicating_code"
+            ],
+            "copies": 9,
+            "health": 165,
+            "maxHealth": 165,
+            "attack": 110,
+            "mods": [
+              {
+                "name": "Self Replicating Code",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "id": "self_replicating_code",
+                "description": "Held Perk (Single-Use): On Faint, resurrects this unit on the spot as a 10/10 process! Consumed after use."
+              }
+            ],
+            "level": 4
+          },
+          {
+            "maxHealth": 180,
+            "level": 2,
+            "templateId": "recoil_mule",
+            "attack": 145,
+            "mods": [
+              {
+                "id": "hardcoded",
+                "bonusAttack": 0,
+                "bonusHealth": 0,
+                "name": "Hardcoded",
+                "description": "Held Perk: Before taking damage, mitigate incoming damage by 20 (cannot reduce damage below 20)."
+              }
+            ],
+            "copies": 5,
+            "health": 180,
+            "perks": [
+              "hardcoded"
+            ]
+          },
+          {
+            "maxHealth": 240,
+            "health": 240,
+            "copies": 1,
+            "templateId": "scrap_goat",
+            "attack": 215,
+            "level": 1
+          }
+        ],
+        "id": "team_r19_1790727015097_x52gib",
+        "losses": 1,
+        "lastBattleTime": 1790916581208
       }
     ],
     "20": [
